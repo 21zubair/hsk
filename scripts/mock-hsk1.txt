@@ -1,0 +1,49 @@
+// HSK 1 mock exam, original. Same number of questions and sections as the real paper; the question styles are our own.
+@Listening 1|Listen to the phrase and choose its meaning.
+Q |一杯热茶|a cup of hot tea;a glass of cold water;a cup of milk;two cups of tea|一杯 is one cup. 热 is hot, and 茶 is tea.
+Q |下午三点|3 p.m.;3 a.m.;2 p.m.;half past three|下午 is the afternoon. 三点 is three o'clock.
+Q |我的老师|my teacher;my classmate;the teacher's book;our school|我的 is "my", and 老师 is a teacher.
+Q |在桌子上|on the table;under the table;on the chair;in the room|上 means on. 桌子 is a table; a chair is 椅子.
+Q |坐出租车|to take a taxi;to drive a car;to take the train;to take a plane|坐 is to travel by. 出租车 is a taxi.
+@Listening 2|Listen, then decide whether the statement is right.
+Q He has two children.|我有一个儿子，一个女儿。|Right;Wrong|One son plus one daughter makes two children.
+Q She gets up at seven.|我七点半起床，八点吃早饭。|Wrong;Right|七点半 is half past seven, not seven.
+Q It is snowing.|今天很冷，外边下雪了。|Right;Wrong|下雪了 says it has started snowing.
+Q He wants to drink milk.|我不喜欢喝牛奶，我想喝水。|Wrong;Right|不喜欢喝牛奶 means he doesn't like milk. He wants water, 水.
+Q She works at a school.|我不是学生，我在学校工作。|Right;Wrong|在学校工作 means "work at a school".
+@Listening 3|Listen to the conversation and answer the question.
+Q What does the woman want to buy?|A:你想买什么？ B:我想买两件衣服。|Clothes;Books;Fruit;A phone|两件衣服 is two pieces of clothing.
+Q When are they going?|A:我们星期六去北京吗？ B:星期六我有课，我们星期天去吧。|Sunday;Saturday;Friday;Monday|She has class on Saturday (星期六), so she suggests 星期天.
+Q How much are the apples?|A:苹果多少钱？ B:八块五。 A:好，我要四个。|8.5 yuan;8 yuan;4 yuan;5.8 yuan|八块五 is short for 8.5 yuan. 四个 is how many he buys.
+Q Where is the father?|A:爸爸在家吗？ B:不在，他去超市买东西了。|At the supermarket;At home;At work;At the hospital|不在 means he isn't home. 去超市买东西了 says where he went.
+Q What is the boy doing?|A:你弟弟在做什么？ B:他在房间里写汉字呢。|Writing characters;Watching TV;Sleeping;Cooking|写汉字 is writing Chinese characters. 呢 shows it is happening now.
+@Listening 4|Listen and choose the best reply.
+Q |你好，请问王老师在吗？|他不在。;他是老师。;我叫小明。;再见！|在吗 asks if someone is there, so the reply is 在 or 不在.
+Q |谢谢你！|不客气。;对不起。;你好。;没有。|不客气 is the usual answer to 谢谢.
+Q |你女儿几岁了？|她六岁了。;她六点来。;她有六个。;她叫小雪。|几岁 asks for an age, so you need 岁.
+Q |你怎么去公司？|我开车去。;我八点去。;我去公司。;公司很大。|怎么 asks how. 开车去 is the way of travelling.
+Q |对不起，我来晚了。|没关系。;不客气。;谢谢。;再见。|没关系 (it's OK) answers an apology. 不客气 answers a thank-you.
+@Reading 1|Choose the meaning of the sentence.
+Q 我妹妹会开车。||My younger sister can drive.;My older sister can drive.;My younger sister is driving.;My younger sister has a car.|妹妹 is a younger sister. 会开车 is the skill of driving.
+Q 房间里没有椅子。||There are no chairs in the room.;There are no tables in the room.;There is a chair in the room.;The chair is not here.|没有 means there is none. 椅子 is a chair.
+Q 他昨天没去学校。||He didn't go to school yesterday.;He isn't going to school tomorrow.;He went to school yesterday.;He doesn't like school.|昨天 is yesterday, and 没去 means did not go.
+Q 这本书太贵了。||This book is too expensive.;This book is very good.;That book is too expensive.;This book is cheap.|太…了 means "too". 贵 is expensive.
+Q 我们都是大学生。||We are all university students.;They are all university students.;We are all secondary school students.;We are all teachers.|都 is "all". 大学生 is a university student; 中学生 is a secondary school student.
+@Reading 2|Read, then decide whether the statement is right.
+Q 小雪今年二十岁，她哥哥二十三岁。 → Her brother is three years older.||Right;Wrong|23 minus 20 is 3.
+Q 我每天坐车去上班，今天车很少，我八点到了公司。 → He went to work by train.||Wrong;Right|坐车 is by bus or car. A train would be 坐火车.
+Q 这个饭店的菜很好吃，也很便宜，我们都喜欢来这里。 → The restaurant is expensive.||Wrong;Right|便宜 means cheap, the opposite of 贵.
+Q 妈妈生病了，我今天在家给她做饭。 → The speaker is cooking today.||Right;Wrong|给她做饭 is "cook for her".
+Q 现在是十二月，北京非常冷，我想明年八月去。 → The speaker wants to go to Beijing in August.||Right;Wrong|明年八月 is August next year.
+@Reading 3|Choose the best reply.
+Q 你家有几口人？||三口人。;三点。;三岁。;三块钱。|口 counts family members.
+Q 你喜欢吃什么水果？||苹果。;米饭。;牛奶。;饺子。|水果 is fruit. Only 苹果 (apple) is a fruit.
+Q 她是谁？||她是我的同学。;她很漂亮。;她在家。;她二十岁。|谁 asks who someone is.
+Q 我们几点见？||下午两点。;在学校。;星期三。;坐车。|几点 asks for a clock time. 星期三 would answer 星期几.
+Q 这件衣服怎么样？||很漂亮。;三百块。;在桌子上。;是我的。|怎么样 asks for an opinion. 三百块 would answer 多少钱.
+@Reading 4|Choose the word that fits the gap.
+Q 我们现在去吃饭＿＿！||吧;吗;呢;的|吧 makes a suggestion.
+Q 他有两＿＿狗。||只;本;件;口|Many animals are counted with 只.
+Q 请＿＿我一杯水。||给;在;是;叫|给 + person + thing means "give someone something".
+Q 我＿＿学校学习中文。||在;有;是;去了|在 + place goes before the verb.
+Q 今天＿＿冷，多穿点儿衣服。||很;是;没;的|An adjective such as 冷 needs 很 in front, not 是.

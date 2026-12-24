@@ -25,6 +25,8 @@ It is a plain website with no account and no build step. Open `index.html` in a 
 - **Flashcards** with tone lines above each character. Start from the characters, the English or the sound. Words you know come back after 1, 3, 8 and 21 days.
 - **Sentences** you can read and hear one by one, or play as a set. Pinyin and English can each be shown, hidden, or revealed with a tap.
 - **Quiz** with six question types: characters to English, English to characters, pinyin and tones, listening to words, listening to sentences, and fill the gap. Missed words go back into your reviews.
+- **Practice test** with a timer: 40 new questions each time (32 at HSK 1), a score, and an explained solution for every question. A short preparation plan sits under it.
+- **HSK 1 course** (HSK 1 only for now): 12 units with a conversation, grammar and 72 practice questions with explained answers, plus a 40-question mock exam in the same size and time as the real paper.
 - **Word list** with search by character, pinyin or English, and a CSV download that opens in Excel or imports into Anki.
 - **Resources** for that level, with the exam format.
 
@@ -38,7 +40,9 @@ Open **Snow and sound** at the top of any page.
 - **Sentences:** show, hide or tap to see the pinyin and the English.
 - **Other sound:** right and wrong tones, and a soft winter wind.
 
-Your progress and settings are saved in your browser only. Clearing site data removes them.
+**My progress** shows your streak, words learnt by level and test scores. It is saved in your browser only, with no account, so clearing site data removes it. Use **Copy backup code** or **Save backup file** there to keep it or move it to another device.
+
+The course and all test questions are original. They are not copied from the *New HSK Course* textbooks or from past papers.
 
 ## Put it online with GitHub Pages
 
@@ -77,6 +81,7 @@ When you publish changes, raise `VERSION` in `sw.js` so installed apps refresh.
 |---|---|---|
 | A link | `assets/resources.js` | `node scripts/build_pages.mjs` |
 | Page layout | `index.html` | `node scripts/build_pages.mjs` |
+| The HSK 1 course or mock exam | `scripts/course-hsk1.txt`, `scripts/mock-hsk1.txt` | `python scripts/build_course.py src SPEECH_CACHE` (changed sentences need new sound) |
 | A definition, topic or sentence for HSK 1 to 3 | `scripts/curated.txt`, `scripts/sentences.txt`, `scripts/sentences-3-9.txt` | `python scripts/build_data.py src` (setup steps are at the top of that file; needs `pip install pypinyin jieba`). A changed sentence also needs new sound: see `scripts/build_audio.py` |
 
 ## Licence

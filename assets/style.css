@@ -83,3 +83,15 @@ footer{padding:48px 16px 40px;font-size:15px;color:var(--dim)}
 .sent .key{font-size:15px;color:var(--dim)}.round{border-radius:50%;width:48px;height:48px;padding:0;display:grid;place-items:center}
 .ex .py{font-size:18px;font-weight:400;min-height:0;color:var(--dim)}.ex .en{font-size:17px}
 .facts+.tabs{margin-top:0}#panel p{max-width:none}
+
+/* course, tests, progress */
+.zz{font-size:1.28em}.paper{justify-content:flex-start}.paper .ask{font-size:21px;font-weight:600}.paper .opts button.zh{font-size:24px}.opts .picked{border:2px solid var(--fruit);background:var(--card)}
+.sol{border-top:1px solid var(--line);padding-top:12px;width:min(640px,100%)}.sol p{margin:.4em auto}
+.line{min-height:64px;width:min(680px,100%);border-bottom:2px solid var(--fruit);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:8px 0}.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:56px}.chip{font-size:24px;background:var(--soft);min-height:50px}
+.sols{padding-left:26px;margin:0}.sols li{padding:14px 0;border-bottom:1px solid var(--line)}.sols p{margin:.3em 0}.sols.bad .ok{display:none}.g{color:var(--good)}.b{color:var(--bad)}
+.units{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.units button{display:grid;gap:4px;width:100%;height:100%;text-align:left;background:var(--soft);padding:14px 16px;align-content:start}.units b{font-size:18px}
+.gram{border-top:1px solid var(--line);padding-top:14px}.gram h4{margin:0;font-size:19px}.plan li{margin:.5em 0;max-width:72ch}
+.week{display:flex;gap:5px;align-items:end;height:160px;margin-top:10px}.week div{flex:1;display:grid;justify-items:center;gap:3px;font-size:13px}.week i{display:block;width:100%;max-width:26px;background:var(--fruit);border-radius:4px 4px 0 0;min-height:2px}.week small{font-size:13px;color:var(--dim)}
+.lv{display:grid;grid-template-columns:76px minmax(0,1fr) 118px;gap:12px;align-items:center;max-width:none}.lv .bar{margin:0}textarea{width:100%;font:15px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);color:var(--ink)}
+@media(max-width:760px){header nav a{padding:8px 10px}}
+[hidden]{display:none!important}
