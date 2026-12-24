@@ -2,11 +2,11 @@
 
 ## [▶ Study online: 21zubair.github.io/hsk](https://21zubair.github.io/hsk/)
 
-Free, no account needed. Works on phones and computers.
+Free. You can study without an account. Works on phones and computers.
 
 Flashcards, example sentences, quizzes, Mandarin sound and study links for the new HSK (HSK 3.0), levels 1 to 9. It covers all 11,000 entries of the syllabus published in November 2025. Every entry has recorded sound, an example sentence with sound, pinyin and an English translation.
 
-It is a plain website with no account and no build step. Open `index.html` in a browser, or put it online with GitHub Pages and install it as an app on a phone or computer.
+It is a plain website with no build step. Open `index.html` in a browser, or put it online with GitHub Pages and install it as an app on a phone or computer.
 
 | Page | New words | Study sets |
 |---|---:|---:|
@@ -40,9 +40,29 @@ Open **Snow and sound** at the top of any page.
 - **Sentences:** show, hide or tap to see the pinyin and the English.
 - **Other sound:** right and wrong tones, and a soft winter wind.
 
-**My progress** shows your streak, words learnt by level and test scores. It is saved in your browser only, with no account, so clearing site data removes it. Use **Copy backup code** or **Save backup file** there to keep it or move it to another device.
+**My progress** shows your streak, words learnt by level and test scores. It is saved in your browser only, with no account, so clearing site data removes it. Use **Copy backup code** or **Save backup file** there to keep it or move it to another device. If you turn on email sign-up (below), backup moves behind an account and saves online by itself.
 
 The course and all test questions are original. They are not copied from the *New HSK Course* textbooks or from past papers.
+
+## Email sign-up (optional)
+
+GitHub Pages only serves files, so accounts need a small database of your own. The code here is written for [Supabase](https://supabase.com). Until you finish these steps the site works without accounts.
+
+1. Create a Supabase project. Pick the region nearest your learners.
+2. Open **SQL Editor**, paste all of [`server/supabase.sql`](server/supabase.sql) and run it. It creates one table in which each person can reach only their own row.
+3. Open **Authentication**, then **URL Configuration**. Set the Site URL to `https://21zubair.github.io/hsk/` and add the same address under Redirect URLs.
+4. Set up **custom SMTP** in the Authentication email settings, using an email service such as Brevo or Resend. Without it Supabase only sends to members of your own project team, two emails an hour.
+5. In **Email Templates**, add `<p>Your code: {{ .Token }}</p>` to both "Confirm sign up" and "Magic link or OTP".
+6. Put the project URL and the **publishable** (or "anon public") key in [`assets/config.js`](assets/config.js). Both are public values. Never put a `secret` or `service_role` key in this repository.
+7. Sign up with your own address to test it.
+
+People tick a box if they want email updates. To get that list, run this in the SQL Editor:
+
+```sql
+select u.email, p.news_at from public.progress p join auth.users u on u.id = p.user_id where p.news;
+```
+
+Export a fresh list before each mailing, because people can untick the box at any time, and put an unsubscribe link in every email. You are responsible for the addresses you collect; check the privacy rules that apply to you. Supabase may pause free projects that go unused for about a week.
 
 ## Put it online with GitHub Pages
 

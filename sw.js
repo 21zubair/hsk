@@ -1,8 +1,8 @@
 /* Offline support. The site itself and all word data are saved on the first visit; sound is saved as you play it,
    or a whole level at a time from "Snow and sound". Raise VERSION when you publish changes. */
-const VERSION = 'v5', SHELL = 'hsk-shell-' + VERSION, SOUND = 'hsk-audio';
+const VERSION = 'v6', SHELL = 'hsk-shell-' + VERSION, SOUND = 'hsk-audio';
 const LV = ['1', '2', '3', '4', '5', '6', '7-9'];
-const FILES = ['./', 'index.html', 'resources.html', ...LV.map(n => `hsk${n}.html`), 'manifest.webmanifest', 'assets/style.css', 'assets/app.js', 'assets/snow.js', 'assets/sound.js', 'assets/resources.js',
+const FILES = ['./', 'index.html', 'resources.html', ...LV.map(n => `hsk${n}.html`), 'manifest.webmanifest', 'assets/style.css', 'assets/app.js', 'assets/account.js', 'assets/config.js', 'assets/snow.js', 'assets/sound.js', 'assets/resources.js',
   'icons/icon-192.png', 'icons/icon-512.png', ...LV.map(n => `data/hsk${n}.js`), ...LV.map(n => `audio/hsk${n}.js`), 'audio/tones.mp3', 'data/course1.js', 'audio/course1.mp3'];
 self.addEventListener('install', e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('hsk-shell-') && x !== SHELL).map(x => caches.delete(x)))).then(() => self.clients.claim())));

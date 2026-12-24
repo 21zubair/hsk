@@ -12,11 +12,11 @@ const LV = ['1', '2', '3', '4', '5', '6', '7-9'], label = n => 'HSK ' + n.replac
 const S = store.get('hsk-snow-settings', { mode: document.documentElement.dataset.mode, snow: calm ? 'still' : 'falling', amount: 50, voice: 'recorded', speed: 1, sentPy: 'show', sentEn: 'show', auto: false, effects: true, wind: false, volume: 70, front: 'zh', pinyin: false, order: 'list', kinds: ['meaning', 'word', 'pinyin'], count: 10 });
 const P = store.get('hsk-snow-progress', {});      // word id -> [box 0..4, day it is due]
 if (S.voice === '') S.voice = 'recorded';
-const saveS = () => store.set('hsk-snow-settings', S), saveP = () => store.set('hsk-snow-progress', P);
+const saveS = () => store.set('hsk-snow-settings', S), saveP = () => { store.set('hsk-snow-progress', P); Account.changed(); };
 const today = () => { const d = new Date(); return Math.floor((d - d.getTimezoneOffset() * 6e4) / 864e5); };
 const WAIT = [0, 1, 3, 8, 21];
 const LOG = store.get('hsk-snow-log', { days: {}, tests: [], course: {}, name: '' });
-const saveL = () => store.set('hsk-snow-log', LOG);
+const saveL = () => { store.set('hsk-snow-log', LOG); Account.changed(); };
 function did(k = 1) { const d = today(); LOG.days[d] = (LOG.days[d] || 0) + k; saveL(); }
 function mark(id, ok) { did(); const b = ok ? Math.min(4, (P[id] ? P[id][0] : 0) + 1) : 0; P[id] = [b, today() + WAIT[b]]; saveP(); }
 
@@ -380,19 +380,49 @@ function progress() {
   <div class="two"><section class="card"><h3>Last 14 days</h3><div class="week" role="img" aria-label="Answers per day over the last 14 days">${wk.map(d => `<div title="${dayName(d)}: ${LOG.days[d] || 0}"><span>${LOG.days[d] || ''}</span><i style="height:${Math.round(100 * (LOG.days[d] || 0) / top)}px"></i><small>${new Date(d * 864e5).getUTCDate()}</small></div>`).join('')}</div></section>
   <section class="card"><h3>Words learnt by level</h3>${LV.map(n => { const k = learnt(n), L = RES.levels[n]; return `<p class="lv"><a href="#hsk-${n}">${label(n)}</a><span class="bar"><i style="width:${100 * k / L.words}%"></i></span><span class="small">${k.toLocaleString('en')} of ${L.words.toLocaleString('en')}</span></p>`; }).join('')}<p class="small dim">HSK 1 course: ${Object.values(U).filter(x => x[0] / x[1] >= .6).length} of 12 units passed.</p></section>
   <section class="card"><h3>Tests</h3>${LOG.tests.length ? `<table><tbody>${LOG.tests.slice(-10).reverse().map(x => `<tr><td>${label(x.n)} ${x.kind === 'mock' ? 'mock exam' : 'practice test'}</td><td>${x.score} of ${x.total}</td><td>${dayName(x.day)}</td></tr>`).join('')}</tbody></table>` : '<p>No tests yet. Open a level and choose Practice test.</p>'}</section>
-  <section class="card study"><h3>Your name and backup</h3><label class="row"><span>Name</span><input id="who" type="search" maxlength="30" value="${esc(LOG.name)}" placeholder="Shown on this page only" autocomplete="off"></label><p class="small dim">Progress is saved in this browser only. Nobody else can see it, and there is no account. To move it to another device, save a backup here and open it there.</p>
-  <div class="row"><button id="exp" class="main">Copy backup code</button>${self === top ? '<button id="file">Save backup file</button>' : ''}<button id="imp">Restore a backup</button></div><div id="impbox" class="study" hidden><label>Paste a backup code, or choose a backup file<textarea id="code" rows="4"></textarea></label><input type="file" id="pickf" accept=".json,application/json"><div><button id="load" class="main">Add this backup</button></div></div><p id="msg" class="small" role="status"></p></section></div>`;
-  const pack = () => JSON.stringify({ app: 'hsk-snow', v: 1, progress: P, log: LOG }), say = m => { $('#msg').textContent = m; };
+  <section class="card study" id="acc">${Account.on ? account() : `<h3>Your name and backup</h3><label class="row"><span>Name</span><input id="who" type="search" maxlength="30" value="${esc(LOG.name)}" placeholder="Shown on this page only" autocomplete="off"></label><p class="small dim">Progress is saved in this browser only. Nobody else can see it, and there is no account. To move it to another device, save a backup here and open it there.</p>${tools()}`}</section></div>`;
+  wire();
+}
+const pack = () => JSON.stringify({ app: 'hsk-snow', v: 1, progress: P, log: LOG });
+const tools = () => `<div class="row"><button id="exp" class="main">Copy backup code</button>${self === top ? '<button id="file">Save backup file</button>' : ''}<button id="imp">Restore a backup</button></div><div id="impbox" class="study" hidden><label>Paste a backup code, or choose a backup file<textarea id="code" rows="4"></textarea></label><input type="file" id="pickf" accept=".json,application/json"><div><button id="load" class="main">Add this backup</button></div></div><p id="msg" class="small" role="status"></p>`;
+const WHAT = '<details><summary>What is stored</summary><p class="small">Your email address, the name you type, and your study progress: words, daily counts, course and test scores. They are kept in a Supabase database run by the owner of this site, and used only to sign you in, save your progress and, if you ask for it, send you updates. You can stop updates or delete the account on this page at any time. If you are under 16, ask a parent first.</p></details>';
+function account() {
+  const u = Account.user;
+  if (!u) return `<h3>Sign up to save your progress</h3><p>Use your email to back up your progress and carry on from any phone or computer. No password: we email you a code or a link each time you sign in.</p>
+  <form id="join" class="study"><label>Email<input id="mail" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></label><label class="row"><input type="checkbox" id="news"> Email me new lessons and updates</label><div><button class="main" id="send">Sign up or sign in</button></div></form>
+  <form id="enter" class="study" hidden><p id="sent"></p><label>Code from the email<input id="otp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,12}" required maxlength="12"></label><div class="row"><button class="main" id="ok">Continue</button><button type="button" id="other">Use another email</button></div></form>
+  <p id="msg" class="small" role="status">${esc(Account.status)}</p>${WHAT}`;
+  return `<h3>Your account</h3><p>Signed in as <b>${esc(u.email)}</b></p><p id="msg" class="small" role="status">${esc(Account.status)}</p><label class="row"><span>Name</span><input id="who" type="search" maxlength="30" value="${esc(LOG.name)}" placeholder="Only you see this" autocomplete="off"></label>
+  <label class="row"><input type="checkbox" id="news" ${u.news ? 'checked' : ''}> Email me new lessons and updates</label><div class="row"><button id="now" class="main">Save now</button><button id="out">Sign out</button></div>
+  <details><summary>Backup file</summary>${tools().replace(' class="main">Copy', '>Copy').replace('id="msg"', 'id="msg2"')}</details>${WHAT}<details><summary>Delete account</summary><p>This removes your email address and everything saved online. It cannot be undone. Progress in this browser stays.</p><button id="del">Delete my account</button></details>`;
+}
+const why = e => !e.code ? 'No connection to the sign-in service. Check your internet and try again.' : e.code === 429 ? 'Too many emails were asked for. Wait a few minutes, then try again.' : e.message === 'otp_expired' ? 'That code is wrong or has expired. Check it, or ask for a new one.' : e.message === 'email_address_invalid' || e.message === 'validation_failed' ? 'That email address was not accepted. Check it and try again.' : `Sign-in is not working right now (error ${e.code}). Try again later.`;
+function wireAccount(say) {
+  if ($('#join')) {
+    let mail = ''; const wait = (b, on) => { b.disabled = on; };
+    $('#join').onsubmit = async e => { e.preventDefault(); mail = $('#mail').value.trim(); wait($('#send'), true); say('Sending the email…'); try { await Account.send(mail, $('#news').checked); $('#join').hidden = true; $('#enter').hidden = false; $('#sent').textContent = `We sent an email to ${mail}. Type the code from it here, or open the link in it. Check the spam folder too.`; say(''); $('#otp').focus(); } catch (x) { say(why(x)); } wait($('#send'), false); };
+    $('#enter').onsubmit = async e => { e.preventDefault(); wait($('#ok'), true); say('Signing in…'); try { await Account.verify(mail, $('#otp').value.replace(/\s/g, '')); } catch (x) { say(why(x)); if ($('#ok')) wait($('#ok'), false); } };
+    $('#other').onclick = () => { $('#enter').hidden = true; $('#join').hidden = false; $('#otp').value = ''; say(''); $('#mail').focus(); };
+  }
+  if ($('#out')) {
+    $('#now').onclick = () => Account.sync();
+    $('#news').onchange = async e => { const v = e.target.checked; try { await Account.setNews(v); say(v ? 'You will get updates by email.' : 'You will not get any more updates.'); } catch (x) { e.target.checked = !v; say('That was not saved. Check your connection and try again.'); } };
+    $('#out').onclick = async () => { if (await Account.signOut()) { progress(); $('#msg').textContent = 'Signed out. Your progress is saved online and has been cleared from this browser.'; } else say('Not signed out, because your latest progress could not be saved online. Check your connection and try again.'); };
+    $('#del').onclick = async e => { const b = e.target; if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Yes, delete it for good'; return; } b.disabled = true; try { await Account.remove(); progress(); $('#msg').textContent = 'Your account was deleted. Your progress is still in this browser.'; } catch (x) { b.disabled = false; say('The account was not deleted. Check your connection and try again.'); } };
+  }
+}
+function wire() {
+  const say = m => { ($('#msg2') || $('#msg')).textContent = m; }; if (Account.on) wireAccount(m => { $('#msg').textContent = m; }); if (!$('#who')) return;
   $('#who').onchange = e => { LOG.name = e.target.value.trim(); saveL(); $('h1').textContent = LOG.name ? LOG.name + "'s progress" : 'My progress'; };
   $('#exp').onclick = () => navigator.clipboard.writeText(pack()).then(() => say('Backup code copied. Paste it into a note or a message to yourself.'), () => { $('#impbox').hidden = false; $('#code').value = pack(); $('#code').select(); say('Copying was blocked. The code is selected below, so you can copy it yourself.'); });
   if ($('#file')) $('#file').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([pack()], { type: 'application/json' })); a.download = `hsk-snow-backup-${new Date().toLocaleDateString('sv')}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5e3); say('Backup file saved to your downloads.'); };
   $('#imp').onclick = () => { $('#impbox').hidden = !$('#impbox').hidden; }; $('#pickf').onchange = async e => { const x = e.target.files[0]; if (x) $('#code').value = await x.text(); };
-  $('#load').onclick = () => { const r = restore($('#code').value); if (r) { progress(); $('#msg').textContent = 'Backup added. Where both devices had progress, the better result was kept.'; } else say('That is not an HSK Snow backup. Copy the whole code and try again.'); };
+  $('#load').onclick = () => { const r = restore($('#code').value); if (r) { progress(); $('#msg').textContent = 'Backup added. Where both had an answer for a word, the newer one was kept.'; } else say('That is not an HSK Snow backup. Copy the whole code and try again.'); };
 }
 function restore(text) {
   let b; try { b = JSON.parse(text); } catch (e) { return false; } if (!b || b.app !== 'hsk-snow' || typeof b.progress !== 'object') return false;
   const num = x => Number.isFinite(x);
-  for (const [k, x] of Object.entries(b.progress || {})) if (+k >= 1 && +k <= 11000 && Array.isArray(x) && num(x[0]) && num(x[1])) { const box = Math.max(0, Math.min(4, x[0] | 0)); if (!P[k] || box > P[k][0]) P[k] = [box, x[1] | 0]; }
+  for (const [k, x] of Object.entries(b.progress || {})) if (+k >= 1 && +k <= 11000 && Array.isArray(x) && num(x[0]) && num(x[1])) { const box = Math.max(0, Math.min(4, x[0] | 0)); const day = q => q[1] - WAIT[q[0]], y = [box, x[1] | 0]; if (!P[k] || day(y) > day(P[k])) P[k] = y; }   // the most recent answer wins
   const L = b.log || {}; for (const [k, x] of Object.entries(L.days || {})) if (/^\d{5}$/.test(k) && num(x)) LOG.days[k] = Math.max(LOG.days[k] || 0, x | 0);
   const key = t => [t.n, t.kind, t.score, t.total, t.day].join(), have = new Set(LOG.tests.map(key));
   for (const t of Array.isArray(L.tests) ? L.tests : []) if (t && LV.includes(t.n) && ['mock', 'gen'].includes(t.kind) && num(t.score) && num(t.total) && num(t.day) && !have.has(key(t))) LOG.tests.push({ n: t.n, kind: t.kind, score: t.score, total: t.total, day: t.day });
@@ -455,5 +485,10 @@ function route(first) {
   document.title = (m ? label(m[1]) + ' · ' : page === 'resources' ? 'Resources · ' : page === 'progress' ? 'My progress · ' : '') + 'HSK Snow';
   if (!first) { scrollTo(0, 0); main.focus({ preventScroll: true }); }
 }
+Account.start({
+  pack, merge: restore, status: s => { if ($('#acc') && $('#msg')) $('#msg').textContent = s; },
+  clear() { for (const k in P) delete P[k]; Object.assign(LOG, { days: {}, tests: [], course: {}, name: '' }); saveP(); saveL(); },
+  changed() { if ($('#acc') && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) || $('#enter') || $('.levels')) { route(true); if ($('#acc') && $('#msg')) $('#msg').textContent = Account.status; } }
+});
 addEventListener('hashchange', () => route()); route(true);
 }
