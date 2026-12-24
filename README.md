@@ -1,18 +1,22 @@
 # HSK Snow
 
+## [▶ Study online: 21zubair.github.io/hsk](https://21zubair.github.io/hsk/)
+
+Free, no account needed. Works on phones and computers.
+
 Flashcards, example sentences, quizzes, Mandarin sound and study links for the new HSK (HSK 3.0), levels 1 to 9. It covers all 11,000 entries of the syllabus published in November 2025. Every entry has recorded sound, an example sentence with sound, pinyin and an English translation.
 
 It is a plain website with no account and no build step. Open `index.html` in a browser, or put it online with GitHub Pages and install it as an app on a phone or computer.
 
 | Page | New words | Study sets |
 |---|---:|---:|
-| [HSK 1](hsk1.html) | 300 | 18 topics |
-| [HSK 2](hsk2.html) | 200 | 13 topics |
-| [HSK 3](hsk3.html) | 500 | 19 topics |
-| [HSK 4](hsk4.html) | 1,000 | 40 |
-| [HSK 5](hsk5.html) | 1,600 | 64 |
-| [HSK 6](hsk6.html) | 1,800 | 72 |
-| [HSK 7–9](hsk7-9.html) | 5,600 | 224 |
+| [HSK 1](https://21zubair.github.io/hsk/hsk1.html) | 300 | 18 topics |
+| [HSK 2](https://21zubair.github.io/hsk/hsk2.html) | 200 | 13 topics |
+| [HSK 3](https://21zubair.github.io/hsk/hsk3.html) | 500 | 19 topics |
+| [HSK 4](https://21zubair.github.io/hsk/hsk4.html) | 1,000 | 40 |
+| [HSK 5](https://21zubair.github.io/hsk/hsk5.html) | 1,600 | 64 |
+| [HSK 6](https://21zubair.github.io/hsk/hsk6.html) | 1,800 | 72 |
+| [HSK 7–9](https://21zubair.github.io/hsk/hsk7-9.html) | 5,600 | 224 |
 
 **Study links:** [RESOURCES.md](RESOURCES.md) lists the official syllabus and sample papers, textbooks, audio, grammar and practice tests for every level.
 
