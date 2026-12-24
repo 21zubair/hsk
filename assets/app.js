@@ -1,0 +1,303 @@
+/* One small app for every page. The page's data-start says which view opens first; links use #hsk-1, #hsk-1-quiz, #resources. */
+{
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const store = {
+  get(k, d) { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private window: keep going without saving */ } }
+};
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const LV = ['1', '2', '3', '4', '5', '6', '7-9'], label = n => 'HSK ' + n.replace('-', '–'), main = $('#main');
+const S = store.get('hsk-snow-settings', { mode: document.documentElement.dataset.mode, snow: calm ? 'still' : 'falling', amount: 50, voice: 'recorded', speed: 1, sentPy: 'show', sentEn: 'show', auto: false, effects: true, wind: false, volume: 70, front: 'zh', pinyin: false, order: 'list', kinds: ['meaning', 'word', 'pinyin'], count: 10 });
+const P = store.get('hsk-snow-progress', {});      // word id -> [box 0..4, day it is due]
+if (S.voice === '') S.voice = 'recorded';
+const saveS = () => store.set('hsk-snow-settings', S), saveP = () => store.set('hsk-snow-progress', P);
+const today = () => { const d = new Date(); return Math.floor((d - d.getTimezoneOffset() * 6e4) / 864e5); };
+const WAIT = [0, 1, 3, 8, 21];
+function mark(id, ok) { const b = ok ? Math.min(4, (P[id] ? P[id][0] : 0) + 1) : 0; P[id] = [b, today() + WAIT[b]]; saveP(); }
+
+/* ---------- settings panel ---------- */
+Sound.options(S);
+let windOn = false, redraw = null;
+const HELLO = { n: '1', id: 147, set: 0, zh: '你好' };
+function apply() {
+  document.documentElement.dataset.mode = S.mode; Snow.set(S.snow, +S.amount);
+  $$('.seg[data-set]').forEach(g => $$('button', g).forEach(b => b.setAttribute('aria-pressed', S[g.dataset.set] === b.dataset.v)));
+  $('#speed-now').textContent = Math.round(S.speed * 100) + '%';
+  const q = $('#quick'); if (q) q.textContent = S.mode === 'dark' ? 'Bright' : 'Dark';
+}
+function voices() {
+  const vs = Sound.voices(), sel = $('#s-voice'), was = S.voice;
+  sel.replaceChildren(new Option('Recorded audio', 'recorded', false, was === 'recorded'), ...vs.map(v => new Option(v.name.replace(/ - Chinese.*/, ''), v.voiceURI, false, v.voiceURI === was)));
+  $('#voice-note').textContent = was === 'recorded' ? 'Works on every device. No Chinese voice needed.' : 'Uses the Chinese voice on this device.';
+}
+$$('.seg[data-set] button').forEach(b => b.onclick = () => { S[b.parentNode.dataset.set] = b.dataset.v; saveS(); apply(); if (/^sent/.test(b.parentNode.dataset.set) && redraw) redraw(); });
+for (const k of ['amount', 'speed', 'volume', 'voice', 'auto', 'effects', 'wind']) {
+  const el = $('#s-' + k), box = el.type === 'checkbox'; if (box) el.checked = S[k]; else if (k !== 'voice') el.value = S[k];
+  el.addEventListener(k === 'amount' || k === 'volume' ? 'input' : 'change', () => {
+    S[k] = box ? el.checked : k === 'voice' ? el.value : +el.value; saveS();
+    if (k === 'amount' || k === 'speed') apply(); if (k === 'wind') { windOn = S.wind; Sound.setWind(S.wind); } if (k === 'volume' && S.wind) Sound.setWind(true);
+    if (k === 'voice') voices(); if (k === 'speed' || k === 'voice') hear(HELLO, 'w'); if (k === 'effects' && S.effects) Sound.fx('good');
+  });
+}
+addEventListener('pointerdown', () => { if (S.wind && !windOn) { windOn = true; Sound.setWind(true); } });
+Sound.onvoices(voices); voices();
+/* Play a word ('w') or its sentence ('s') from the recordings, or with the device voice if that is chosen or the file is missing. */
+const script = src => new Promise((ok, no) => { const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = () => { e.remove(); no(Error(src)); }; document.head.append(e); });
+const IDX = {}, index = n => IDX[n] ||= script(`audio/hsk${n}.js`).catch(e => { delete IDX[n]; throw e; });
+async function hear(w, what, onstart) {
+  const text = what === 's' ? w.ex : w.zh;
+  if (S.voice !== 'recorded') { const spoken = Sound.say(text); if (spoken) return spoken; }
+  try {
+    await index(w.n); const t = AUD[w.n].t[w.id], k = what === 's' ? 2 : 0; if (!t || !t[k + 1]) throw Error('no clip');
+    const p = AUD[w.n].p && AUD[w.n].p[w.set];          // optional: several sets joined in one file, as [file, offset]
+    return await Sound.clip(`audio/hsk${w.n}/${p ? 'p' + p[0] : String(w.set + 1).padStart(3, '0')}.mp3`, t[k] + (p ? p[1] : 0), t[k + 1], onstart);
+  } catch (e) {
+    if (e && e.name === 'NotAllowedError' || e && e.name === 'AbortError') return false;     // the browser wants a tap first
+    const spoken = Sound.say(text); if (spoken) return spoken;
+    toast('This sound could not be loaded. Check your connection and try again.'); return false;
+  }
+}
+let toastT; function toast(m) { const n = $('#off-note'); n.textContent = m; if ($('#panel').hidden) { $('#panel').hidden = false; $('#cfg').setAttribute('aria-expanded', true); } clearTimeout(toastT); toastT = setTimeout(() => n.textContent = '', 9000); }
+
+/* ---------- shared pieces ---------- */
+const TONE = { 1: 'M4 4H42', 2: 'M4 16Q24 15 42 4', 3: 'M4 8Q14 19 24 16T42 5', 4: 'M4 4Q26 7 42 17' };
+const contour = t => `<svg class="tone" viewBox="0 0 46 20" role="img" aria-label="${t < 5 ? 'tone ' + t : 'neutral tone'}">${TONE[t] ? `<path d="${TONE[t]}" fill="none" stroke="var(--t${t})" stroke-width="3.5" stroke-linecap="round"/>` : '<circle cx="23" cy="11" r="3.5" fill="var(--t5)"/>'}</svg>`;
+const glyphs = (w, tones) => { const ch = [...w.zh], n = w.num.split(' '); return `<div class="glyphs ${ch.length > 3 ? 'many' : ''}">${ch.map((c, i) => `<div class="glyph">${tones ? contour(+(n[i] || '5').slice(-1) || 5) : ''}<span class="cell" lang="zh">${c}</span></div>`).join('')}</div>`; };
+const TONECLIP = [[280, 919], [1479, 835], [2594, 983], [3858, 766]];
+const KNOW = {};                                         // words on screen, so a button can find its recording
+const sayBtn = (w, text = 'Listen', what = 'w', cls = 'say') => { KNOW[w.id] = w; return `<button class="${cls}" data-id="${w.id}" data-what="${what}">${text}</button>`; };
+const ICON = '<svg width="20" height="20" viewBox="0 0 18 18" role="img" aria-label="Listen"><path d="M2 6h3l4-4v14l-4-4H2z" fill="currentColor"/><path d="M12 5q3 4 0 8M14 3q5 6 0 12" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>';
+const veil = (mode, cls, html, label) => mode === 'show' ? `<p class="${cls}">${html}</p>` : mode === 'hide' ? '' : `<p class="${cls}" hidden>${html}</p><button class="peek">${label}</button>`;
+const mark1 = w => esc(w.ex).replaceAll(w.zh, '<mark>$&</mark>');
+const lines = w => `<p class="zh" lang="zh">${mark1(w)}</p>${veil(S.sentPy, 'py', esc(w.exPy), 'Show pinyin')}${veil(S.sentEn, 'en', esc(w.exEn), 'Show English')}`;
+const example = w => w.ex ? `<div class="ex">${lines(w)}<div class="row" style="justify-content:center">${sayBtn(w, 'Hear the sentence', 's')}</div></div>` : '';
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-id]'); if (b) hear(KNOW[b.dataset.id], b.dataset.what);
+  const p = e.target.closest('.peek'); if (p) { p.previousElementSibling.hidden = false; p.remove(); }
+  const t = e.target.closest('[data-tone]'); if (t) { const [a, l] = TONECLIP[t.dataset.tone]; Sound.clip('audio/tones.mp3', a, l).catch(() => Sound.say(t.dataset.zh)); }
+});
+const LVL = {};
+function load(n) {
+  return LVL[n] ||= new Promise((ok, no) => {
+    const go = () => { const d = HSK[n]; d.list = d.words.map(r => ({ n, id: r[0], zh: r[1], py: r[2], num: r[3], pos: r[4], en: r[5], set: r[6], tr: r[7], ex: r[8], exPy: r[9], exEn: r[10] })); ok(d); };
+    if (window.HSK && HSK[n]) return go();
+    const s = document.createElement('script'); s.src = `data/hsk${n}.js`; s.onload = go; s.onerror = () => { delete LVL[n]; no(); }; document.head.append(s);
+  });
+}
+const RANGE = { 1: [1, 300], 2: [301, 500], 3: [501, 1000], 4: [1001, 2000], 5: [2001, 3600], 6: [3601, 5400], '7-9': [5401, 11000] };
+const learnt = n => Object.keys(P).filter(i => +i >= RANGE[n][0] && +i <= RANGE[n][1] && P[i][0] > 0).length;
+const TAG = { official: 'official', account: 'account needed', old: 'old HSK 2.0 format', vpn: 'Google/YouTube' };
+const resList = a => `<ul class="res">${a.map(([t, u, note, tag]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>${tag ? `<span class="tag ${tag === 'official' ? 'of' : ''}">${TAG[tag]}</span>` : ''}<p>${esc(note)}</p></li>`).join('')}</ul>`;
+const VPN = '<p class="small dim">Links marked Google/YouTube do not open in mainland China without a VPN. Each paper there is also available from the practice pack or the official ZIP.</p>';
+
+/* ---------- home ---------- */
+const fruit = (x, y, r) => `<g transform="translate(${x} ${y}) scale(${r})"><path d="M0-22V-40" stroke="#5b4034" stroke-width="4"/><path d="M-34 4C-36-22-14-26 0-24S36-22 34 4 14 32 0 32-32 28-34 4Z" fill="#e2571e"/><path d="M-26 10C-22 24-8 28 2 28" stroke="#ff9b62" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-16-22L0-15 16-22 8-28H-8Z" fill="#54703f"/><path d="M-32-6C-32-32-12-36 0-35S32-32 32-6C26-14 20-4 13-11S-1-4-8-11-24-2-32-6Z" fill="#fff"/></g>`;
+const art = `<svg viewBox="0 0 560 250" role="img" aria-label="Persimmons on a snowy branch"><path d="M560 62C450 74 380 50 270 92S110 118 20 96" stroke="#5b4034" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M400 66C386 30 350 16 330 4M214 108C196 150 150 168 120 176M470 68C480 110 500 130 520 148" stroke="#5b4034" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M560 48C450 60 380 36 270 78S110 104 20 84C60 88 90 96 130 94 200 98 240 84 276 84 380 52 450 74 560 57Z" fill="#fff"/>${fruit(424, 120, 1.35)}${fruit(312, 146, 1.6)}${fruit(196, 166, 1.2)}${fruit(82, 148, 1.05)}${fruit(520, 184, .9)}</svg>`;
+function home() {
+  main.innerHTML = `<section class="hero"><div><h1>The new HSK, levels 1 to 9</h1><p>All 11,000 words of the HSK 3.0 syllabus with Mandarin sound and an example sentence for each, as flashcards, quizzes and lists. Plus the best study links for each level. New to Chinese? Start with HSK 1.</p><p class="row"><a class="btn main" href="#hsk-1">Start HSK 1</a><a class="btn" href="#resources">Browse resources</a></p></div>${art}</section>
+  <h2>Choose a level</h2><ul class="levels">${LV.map(n => { const L = RES.levels[n], k = learnt(n); return `<li><a href="#hsk-${n}"><b>${label(n)}</b><span>${L.words.toLocaleString('en')} new words${n === '1' ? '' : `, ${L.total.toLocaleString('en')} in total`}<br><span class="dim small">${n < '4' ? 'Elementary' : n === '7-9' ? 'Advanced' : 'Intermediate'}</span></span><span class="prog small">${k.toLocaleString('en')} learnt<span class="bar" style="display:block"><i style="width:${100 * k / L.words}%"></i></span></span></a></li>`; }).join('')}</ul>
+  <div class="two"><section><h2>A simple daily routine</h2><div class="card"><p><b>Flashcards, 10 minutes.</b> Take one set. Say each word aloud before you turn the card.</p><p><b>Sentences, 5 minutes.</b> Hide the pinyin, listen, and repeat each sentence aloud.</p><p><b>Quiz, 5 minutes.</b> Quiz the same set. Missed words go back into your reviews.</p><p><b>Review.</b> Words you know return after 1, 3, 8 and 21 days. Choose “Due for review” in the set menu.</p><p><b>Read or listen, 10 minutes.</b> Use a story or a sample paper from the level's Resources tab.</p></div>
+  <h2>How to read the tone lines</h2><div class="card"><p>The line above each character shows how your voice moves.</p><div class="glyphs" style="justify-content:start;gap:18px">${[['妈', 1, 'mā, high'], ['麻', 2, 'má, rising'], ['马', 3, 'mǎ, low'], ['骂', 4, 'mà, falling'], ['吗', 5, 'ma, light']].map(([c, t, d]) => `<div class="glyph" style="--c:62px">${contour(t)}<span class="cell" style="--c:62px" lang="zh">${c}</span><span class="small">${d}</span>${t < 5 ? `<button class="say" data-tone="${t - 1}" data-zh="${c}">Listen</button>` : sayBtn({ n: '1', id: 115, set: 13, zh: '吗' })}</div>`).join('')}</div></div></section>
+  <section><h2>Exam dates in 2027</h2><div class="card"><table><thead><tr><th>Test date</th><th>Paper sign-up ends</th><th>Computer sign-up ends</th></tr></thead><tbody>${RES.dates.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table><p class="small dim">HSK 1 to 6 unless marked. All 2027 tests use HSK 3.0. Dates collected by <a href="https://hsk3prep.com/hsk-3-0-exam-2026/" target="_blank" rel="noopener">HSK Prep</a>; confirm on the <a href="https://www.chinesetest.cn/news/51619013" target="_blank" rel="noopener">official calendar</a>, as your centre may not run every date.</p></div></section></div>`;
+}
+function resources() {
+  main.innerHTML = `<h1 style="margin-top:28px">Resources for the new HSK</h1><p>General links first, then each level. Links collected in December 2026.</p>${VPN}<div class="two">${RES.general.map(g => `<section class="card"><h3>${g.name}</h3>${resList(g.items)}</section>`).join('')}</div>${LV.map(n => `<h2>${label(n)}</h2><section class="card"><p>${RES.levels[n].exam}</p>${resList(RES.byLevel[n])}</section>`).join('')}`;
+}
+
+/* ---------- level pages ---------- */
+let keys = null, chosen = {};
+async function level(n, tab) {
+  const L = RES.levels[n], f = (v, t) => `<div><b>${v.toLocaleString('en')}</b>${t}</div>`;
+  main.innerHTML = `<h1 style="margin-top:28px">${label(n)}</h1><div class="facts">${f(L.words, 'new words')}${f(L.total, 'words in total')}${f(L.chars, 'characters to read')}${L.write ? f(L.write, 'characters to write') : ''}${f(L.grammar, 'grammar points')}</div>
+  <nav class="tabs" aria-label="${label(n)} sections">${[['cards', 'Flashcards'], ['sentences', 'Sentences'], ['quiz', 'Quiz'], ['words', 'Word list'], ['resources', 'Resources']].map(([k, t]) => `<a href="#hsk-${n}${k === 'cards' ? '' : '-' + k}" ${tab === k ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav><div id="view"><p class="card">Loading words…</p></div>`;
+  const v = $('#view');
+  if (tab === 'resources') { v.innerHTML = `<section class="card"><h3>The exam</h3><p>${L.exam}</p></section><section class="card" style="margin-top:16px"><h3>Books, papers and practice</h3>${resList(RES.byLevel[n])}${VPN}</section>`; return; }
+  let d; try { d = await load(n); } catch (e) { v.innerHTML = `<p class="card">The word file data/hsk${n}.js did not load. Keep the data folder next to this page, then reload.</p>`; return; }
+  if (!v.isConnected) return;
+  index(n).catch(() => {}); ({ cards, sentences, quiz: quizSetup, words })[tab](n, d, v);
+}
+const due = d => d.list.filter(w => P[w.id] && P[w.id][1] <= today());
+const setMenu = (n, d, extra = '') => `<label class="row"><span>Words</span><select id="set">${extra}<option value="due">Due for review (${due(d).length})</option>${d.sets.map((s, i) => `<option value="${i}">${n < '4' ? `${i + 1}. ` : ''}${esc(s)}</option>`).join('')}</select></label>`;
+const pick = (d, v) => v === 'all' ? d.list : v === 'due' ? due(d) : d.list.filter(w => w.set === +v);
+const note = n => n < '3' ? 'Definitions and sentences are written for beginners.' : n === '3' ? 'Definitions are written for beginners. Some sentences come from an open collection.' : 'Sets run from the most common words to the rarest. Definitions and many sentences come from open data and have not been checked by hand, so a few read oddly.';
+
+function cards(n, d, v) {
+  let cur = chosen[n] ?? '0', deck = [], back = false, known = 0, total = 0;
+  v.innerHTML = `<div class="study"><div class="row">${setMenu(n, d)}<label class="row"><span>Front</span><select id="front"><option value="zh">Characters</option><option value="en">English</option><option value="audio">Sound only</option></select></label><label class="row"><span>Order</span><select id="order"><option value="list">As listed</option><option value="mix">Shuffled</option></select></label><label class="row"><input type="checkbox" id="pinyin"> Show pinyin on the front</label></div><div id="flash" class="card flash" aria-live="polite"></div><div id="acts" class="acts"></div><p class="small dim">Keys: space turns the card, 1 = again, 2 = know it, S = hear the word, E = hear the sentence. Choose how sentence pinyin and English appear under “Snow and sound”. ${note(n)}</p></div>`;
+  $('#set').value = cur; $('#front').value = S.front; $('#order').value = S.order; $('#pinyin').checked = S.pinyin;
+  $('#set').onchange = e => { chosen[n] = cur = e.target.value; start(); };
+  $('#front').onchange = e => { S.front = e.target.value; saveS(); back = false; show(); };
+  $('#order').onchange = e => { S.order = e.target.value; saveS(); start(); };
+  $('#pinyin').onchange = e => { S.pinyin = e.target.checked; saveS(); show(); };
+  function start(list) { deck = list || pick(d, cur); if (S.order === 'mix') deck = shuffle(deck); deck = [...deck]; total = deck.length; known = 0; back = false; show(); }
+  function show() {
+    const w = deck[0], F = $('#flash'), A = $('#acts');
+    if (!w) {
+      const next = +cur + 1;
+      F.innerHTML = total ? `<h2 style="margin:0">Set finished</h2><p>You went through ${total} word${total > 1 ? 's' : ''}. They will come back when they are due.</p>` : '<h2 style="margin:0">Nothing to review</h2><p>No words are due today. Pick a set to learn new ones.</p>';
+      A.innerHTML = (total ? `<a class="btn main" href="#hsk-${n}-quiz">Quiz these words</a><button id="redo">Go again</button>` : '') + (d.sets[next] ? '<button id="next">Next set</button>' : '');
+      if ($('#redo')) $('#redo').onclick = () => start(); if ($('#next')) $('#next').onclick = () => { chosen[n] = cur = String(next); $('#set').value = cur; start(); };
+      return;
+    }
+    const front = S.front, zhUp = back || front === 'zh';
+    F.innerHTML = `<div class="small dim">${known + 1} of ${total}</div>${zhUp ? glyphs(w, back || S.pinyin) : ''}${!back && front === 'en' ? `<div class="en" style="font-size:30px">${esc(w.en)}</div><div class="dim small">${esc(w.pos)}</div>` : ''}${!back && front === 'audio' ? `<p>Listen, then say what it means.</p>${sayBtn(w, 'Play the word')}` : ''}<div class="py">${back || (S.pinyin && front !== 'audio') ? esc(w.py) : ''}</div>${back ? `<div class="en">${esc(w.en)}</div><div class="dim small">${esc([w.pos, w.tr && 'traditional ' + w.tr].filter(Boolean).join(' · '))}</div>${sayBtn(w)}${example(w)}` : ''}`;
+    A.innerHTML = back ? '<button id="no">Again</button><button id="yes" class="main">Know it</button>' : `<button id="turn" class="main">Show answer</button>${front === 'zh' ? sayBtn(w) : ''}`;
+    if (!back) { $('#turn').onclick = flip; if (S.auto && front !== 'en' || front === 'audio') hear(w, 'w'); }
+    else { $('#no').onclick = () => rate(false); $('#yes').onclick = () => rate(true); if (S.auto && front === 'en') hear(w, 'w'); }
+  }
+  function flip() { back = true; Sound.fx('tick'); show(); }
+  function rate(ok) { const w = deck.shift(); mark(w.id, ok); if (ok) known++; else deck.splice(Math.min(4, deck.length), 0, w); back = false; show(); }
+  keys = k => { if (!deck[0]) return; if (k === ' ') { if (back) rate(true); else flip(); return true; } if (back && k === '1') rate(false); if (back && k === '2') rate(true); if (k === 's') hear(deck[0], 'w'); if (k === 'e' && back) hear(deck[0], 's'); };
+  redraw = show; start();
+}
+
+/* ---------- quiz ---------- */
+const KINDS = { meaning: 'Characters to English', word: 'English to characters', pinyin: 'Pinyin and tones', listen: 'Listening: words', dictate: 'Listening: sentences', gap: 'Fill the gap' };
+const VOW = ['āáǎà', 'ēéěè', 'īíǐì', 'ōóǒò', 'ūúǔù', 'ǖǘǚǜ'];
+function toneSlips(py) {
+  const spots = [...py].map((c, i) => [i, VOW.find(v => v.includes(c.toLowerCase()))]).filter(x => x[1]), out = new Set();
+  for (let tries = 0; spots.length && out.size < 3 && tries < 40; tries++) { const c = [...py], [i, v] = spots[Math.random() * spots.length | 0]; c[i] = v[Math.random() * 4 | 0]; const t = c.join(''); if (t !== py) out.add(t); }
+  return [...out];
+}
+const senses = w => w.en.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,]/).map(x => x.trim().replace(/^(to|a|an|the) /, '')).filter(Boolean);
+function others(w, list, key) {
+  const mine = senses(w), pos = w.pos.split('/')[0], seen = new Set([w[key]]), out = [];
+  const pool = shuffle(list); pool.sort((a, b) => (b.pos.split('/')[0] === pos) - (a.pos.split('/')[0] === pos));
+  for (const o of pool) { if (seen.has(o[key]) || o.zh === w.zh || o.zh.includes(w.zh) || w.zh.includes(o.zh) || senses(o).some(s => mine.includes(s))) continue; seen.add(o[key]); out.push(o); if (out.length === 3) break; }
+  return out;
+}
+function question(w, kinds, list) {
+  const can = kinds.filter(k => k !== 'gap' || w.ex && w.ex.includes(w.zh)).filter(k => k !== 'pinyin' || toneSlips(w.py).length > 2), kind = can[Math.random() * can.length | 0] || 'meaning';
+  const key = kind === 'meaning' ? 'en' : kind === 'dictate' ? 'exEn' : 'zh', wrong = kind === 'pinyin' ? toneSlips(w.py) : others(w, list, key).map(o => o[key]), answer = kind === 'pinyin' ? w.py : w[key];
+  return { w, kind, answer, opts: shuffle([answer, ...wrong]) };
+}
+function quizSetup(n, d, v) {
+  const cur = chosen[n] ?? '0';
+  v.innerHTML = `<div class="card study"><h3>Set up your quiz</h3><div class="row">${setMenu(n, d, `<option value="all">All ${label(n)} words</option>`)}<label class="row"><span>Questions</span><select id="count"><option>10</option><option>20</option><option>40</option></select></label></div><div class="checks">${Object.entries(KINDS).map(([k, t]) => `<label><input type="checkbox" value="${k}" ${S.kinds.includes(k) ? 'checked' : ''}> ${t}</label>`).join('')}</div><p id="warn" class="small" role="status"></p><div><button id="go" class="main">Start quiz</button></div><p class="small dim">Keys: 1 to 4 choose, Enter goes on. ${note(n)}</p></div>`;
+  $('#set').value = cur; $('#count').value = S.count;
+  $('#set').onchange = e => { chosen[n] = e.target.value; }; $('#count').onchange = e => { S.count = +e.target.value; saveS(); };
+  $('#go').onclick = () => {
+    const kinds = $$('.checks input:checked').map(i => i.value); S.kinds = kinds; saveS();
+    if (!kinds.length) { $('#warn').textContent = 'Choose at least one question type.'; return; }
+    const words = pick(d, $('#set').value); if (!words.length) { $('#warn').textContent = 'No words are due for review. Choose a set.'; return; }
+    run(n, d, v, shuffle(words).slice(0, S.count).map(w => question(w, kinds, d.list)));
+  };
+  keys = null;
+}
+function run(n, d, v, qs) {
+  let i = 0, score = 0, done = false; const missed = [];
+  function show() {
+    const { w, kind, opts } = qs[i]; done = false;
+    const ask = { meaning: 'What does this mean?', word: 'Which word means this?', pinyin: 'How do you say it? Watch the tones.', listen: 'Which word do you hear?', dictate: 'What does the sentence mean?', gap: 'Which word fits the gap?' }[kind];
+    const body = kind === 'meaning' || kind === 'pinyin' ? glyphs(w) : kind === 'word' ? `<div class="en" style="font-size:28px">${esc(w.en)}</div><div class="dim small">${esc(w.pos)}</div>` : kind === 'listen' ? sayBtn(w, 'Play the word') : kind === 'dictate' ? sayBtn(w, 'Play the sentence', 's') : `<div class="ex" style="border:0"><p class="zh" lang="zh">${esc(w.ex).replaceAll(w.zh, '＿＿')}</p><p>${esc(w.exEn)}</p></div>`;
+    v.innerHTML = `<div class="card flash"><div class="small dim">Question ${i + 1} of ${qs.length}, ${score} right so far</div><p><b>${ask}</b></p>${body}<div class="opts">${opts.map((o, k) => `<button data-k="${k}" ${kind !== 'meaning' && kind !== 'pinyin' && kind !== 'dictate' ? 'class="zh" lang="zh"' : ''}>${esc(o)}</button>`).join('')}</div><div id="fb" aria-live="polite"></div></div>`;
+    $$('.opts button').forEach(b => b.onclick = () => choose(+b.dataset.k));
+    if (kind === 'listen') hear(w, 'w'); if (kind === 'dictate') hear(w, 's');
+  }
+  function choose(k) {
+    const q = qs[i]; if (done || k >= q.opts.length) return; done = true;
+    const ok = q.opts[k] === q.answer; if (ok) score++; else missed.push(q); mark(q.w.id, ok); Sound.fx(ok ? 'good' : 'bad');
+    $$('.opts button').forEach((b, j) => { b.disabled = true; if (q.opts[j] === q.answer) b.className += ' right'; else if (j === k) b.className += ' wrong'; });
+    $('#fb').innerHTML = `<p><b>${ok ? 'Right.' : 'Not quite.'}</b> <span lang="zh">${esc(q.w.zh)}</span> ${esc(q.w.py)}: ${esc(q.w.en)}</p>${q.w.ex && (q.kind === 'gap' || q.kind === 'dictate') ? `<p lang="zh" style="font-size:22px">${mark1(q.w)}</p><p class="dim">${esc(q.w.exPy)}</p>` : ''}<div class="acts">${sayBtn(q.w)}<button id="on" class="main">${i + 1 < qs.length ? 'Next question' : 'See result'}</button></div>`;
+    $('#on').onclick = on; $('#on').focus({ preventScroll: true }); $('#on').scrollIntoView({ block: 'nearest' }); if (S.auto) hear(q.w, 'w');
+  }
+  function on() { if (++i < qs.length) return show(); end(); }
+  function end() {
+    keys = null;
+    v.innerHTML = `<div class="card study"><h2 style="margin:0">${score} of ${qs.length} right</h2><p>${missed.length ? 'These words are due for review again today.' : 'No mistakes. Try a harder question type or the next set.'}</p>${missed.length ? table(missed.map(q => q.w)) : ''}<div class="row">${missed.length ? '<button id="again" class="main">Retry the missed words</button>' : ''}<button id="new">New quiz</button><a class="btn" href="#hsk-${n}">Flashcards</a></div></div>`;
+    if ($('#again')) $('#again').onclick = () => run(n, d, v, shuffle(missed).map(q => question(q.w, [q.kind], d.list))); $('#new').onclick = () => quizSetup(n, d, v);
+  }
+  keys = k => { if (!done && '1234'.includes(k)) choose(k - 1); };
+  show();
+}
+
+/* ---------- sentences ---------- */
+function sentences(n, d, v) {
+  const seg = (k, t) => `<div class="row"><span>${t}</span><div class="seg" data-pick="${k}">${[['show', 'Show'], ['tap', 'Tap to see'], ['hide', 'Hide']].map(([x, l]) => `<button data-v="${x}">${l}</button>`).join('')}</div></div>`;
+  let max = 50, playing = false;
+  v.innerHTML = `<div class="card study"><div class="row">${setMenu(n, d, `<option value="all">All ${label(n)} sentences</option>`)}<button id="play" class="main">Play all</button></div><div class="row" style="gap:10px 28px">${seg('sentPy', 'Pinyin')}${seg('sentEn', 'English')}</div><ul id="sent" class="sent"></ul><button id="more">Show 50 more</button><p class="small dim">${note(n)}</p></div>`;
+  $('#set').value = chosen[n] ?? '0';
+  const list = () => pick(d, $('#set').value).filter(w => w.ex);
+  const draw = () => {
+    $$('[data-pick]').forEach(g => $$('button', g).forEach(b => b.setAttribute('aria-pressed', S[g.dataset.pick] === b.dataset.v)));
+    const l = list(); $('#sent').innerHTML = l.slice(0, max).map(w => `<li id="s${w.id}">${sayBtn(w, ICON, 's', 'round')}<div>${lines(w)}<p class="key"><span lang="zh">${esc(w.zh)}</span> ${esc(w.py)}: ${esc(w.en)}</p></div></li>`).join('') || '<li><span></span><p>No words are due for review. Choose a set.</p></li>';
+    $('#more').hidden = l.length <= max; $('#play').disabled = !l.length;
+  };
+  const halt = () => { playing = false; if ($('#play')) $('#play').textContent = 'Play all'; $$('.sent .on').forEach(e => e.classList.remove('on')); };
+  $$('[data-pick] button').forEach(b => b.onclick = () => { S[b.parentNode.dataset.pick] = b.dataset.v; saveS(); apply(); draw(); });
+  $('#set').onchange = e => { if (e.target.value !== 'all') chosen[n] = e.target.value; max = 50; halt(); Sound.stop(); draw(); };
+  $('#more').onclick = () => { max += 50; draw(); };
+  $('#sent').addEventListener('click', e => { if (e.target.closest('[data-id]')) halt(); });
+  $('#play').onclick = async () => {
+    if (playing) { halt(); Sound.stop(); return; }
+    playing = true; $('#play').textContent = 'Stop';
+    for (const w of list().slice(0, max)) {
+      const li = $('#s' + w.id); if (!playing || !li) break;
+      li.classList.add('on'); li.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
+      const ok = await hear(w, 's'); li.classList.remove('on'); if (!ok) break;
+      await new Promise(f => setTimeout(f, 900));
+    }
+    halt();
+  };
+  keys = null; redraw = draw; draw();
+}
+
+/* ---------- installing and working offline ---------- */
+let prompt = null, desk = null, level0 = null;
+const web = /^https?:$/.test(location.protocol) && self === top && 'serviceWorker' in navigator, standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+if (web) { navigator.serviceWorker.register('sw.js').catch(() => {}); addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e; appBox(level0); }); }
+if (self.claude && claude.use) claude.use('desktop').then(async d => { if (!d) return; if (d.app) d.app.dock.setIcon(appIcon()).catch(() => {}); const st = d.install ? await d.install.state() : ''; if (st === 'available' || st === 'installed' && d.install.open) { desk = { d, st }; appBox(level0); } }).catch(() => {});
+function appIcon() { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); g.fillStyle = '#b5dcf0'; g.beginPath(); g.roundRect(0, 0, 256, 256, 56); g.fill(); g.fillStyle = '#e2571e'; g.beginPath(); g.ellipse(128, 146, 84, 76, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(46, 130); g.bezierCurveTo(50, 60, 90, 62, 128, 62); g.bezierCurveTo(166, 62, 206, 60, 210, 130); g.bezierCurveTo(196, 108, 178, 134, 160, 116); g.bezierCurveTo(140, 98, 124, 134, 106, 116); g.bezierCurveTo(88, 100, 70, 138, 46, 130); g.fill(); return c.toDataURL('image/png'); }
+function appBox(n) {
+  level0 = n; const b = $('#install'), o = $('#offline');
+  b.hidden = !(prompt || desk); b.textContent = desk && desk.st === 'installed' ? 'Open app' : 'Install app';
+  $('#app-note').textContent = standalone ? 'You are using the installed app.' : prompt || desk ? 'Opens in its own window, with its own icon.' : web ? 'To install: on iPhone or iPad, use Share, then Add to Home Screen. In Edge or Chrome, use the install icon in the address bar.' : 'To install it as an app, open it from its web address in Edge, Chrome or Safari.';
+  o.hidden = !(web && n); if (n) o.textContent = `Save ${label(n)} sound for offline`;
+}
+$('#install').onclick = async () => {
+  if (desk) { const r = await desk.d.install[desk.st === 'installed' ? 'open' : 'request']().catch(() => 'failed'); if (r === 'installed') desk.st = r; return appBox(level0); }
+  if (prompt) { prompt.prompt(); await prompt.userChoice; prompt = null; appBox(level0); }
+};
+$('#offline').onclick = async () => {
+  const n = level0, out = $('#off-note'), b = $('#offline'); b.disabled = true;
+  try {
+    await index(n); const d = await load(n), files = d.sets.map((_, i) => `audio/hsk${n}/${String(i + 1).padStart(3, '0')}.mp3`), c = await caches.open('hsk-audio'); let done = 0;
+    for (const f of files) { if (!await c.match(f)) await c.add(f); out.textContent = `Saving ${label(n)} sound: ${++done} of ${files.length} files (${AUD[n].mb} MB in all)`; }
+    out.textContent = `${label(n)} sound is saved on this device.`;
+  } catch (e) { out.textContent = 'Saving stopped. Check your connection and free space, then try again.'; }
+  b.disabled = false;
+};
+
+/* ---------- word list ---------- */
+const table = (list, ex) => `<table class="words"><thead><tr><th>Word</th><th>Pinyin</th><th>English</th><th></th></tr></thead><tbody>${list.map(w => `<tr class="${P[w.id] && P[w.id][0] ? 'known' : ''}"><td class="h" lang="zh">${w.zh}</td><td>${esc(w.py)}</td><td>${esc(w.en)}${ex && w.ex ? `<div class="ex" style="width:auto">${lines(w)}${sayBtn(w, 'Hear the sentence', 's')}</div>` : ''}</td><td class="s">${sayBtn(w, ICON)}</td></tr>`).join('')}</tbody></table>`;
+function words(n, d, v) {
+  let max = 100; const bare = s => s.normalize('NFD').replace(/[\u0300-\u036f’'\s-]/g, '').toLowerCase();
+  v.innerHTML = `<div class="card study"><div class="row"><input type="search" id="q" placeholder="Search characters, pinyin or English" aria-label="Search words">${setMenu(n, d, `<option value="all">All ${label(n)} words</option>`)}<label class="row"><input type="checkbox" id="withs" ${S.withs ? 'checked' : ''}> Show sentences</label>${self === top ? `<a class="btn" href="csv/hsk${n}.csv" download>CSV file</a>` : ''}</div><p id="found" class="small dim" role="status"></p><div id="tab"></div><button id="more">Show 100 more</button><p class="small dim">Green words are ones you have marked as known. ${note(n)}</p></div>`;
+  const draw = () => {
+    const q = $('#q').value.trim().toLowerCase(), b = bare(q);
+    const hit = pick(d, $('#set').value).filter(w => !q || w.zh.includes(q) || w.tr.includes(q) || w.en.toLowerCase().includes(q) || w.ex && w.ex.includes(q) || b && bare(w.py).includes(b));
+    $('#found').textContent = hit.length ? `${hit.length.toLocaleString('en')} words` : 'No word matches. Try pinyin without tone marks, such as “pengyou”.'; $('#tab').innerHTML = hit.length ? table(hit.slice(0, max), S.withs) : ''; $('#more').hidden = hit.length <= max;
+  };
+  $('#q').oninput = $('#set').onchange = () => { max = 100; draw(); }; $('#withs').onchange = e => { S.withs = e.target.checked; saveS(); draw(); }; $('#more').onclick = () => { max += 100; draw(); }; keys = null; redraw = draw; draw();
+}
+
+/* ---------- routing ---------- */
+addEventListener('keydown', e => {
+  if (!keys || e.ctrlKey || e.metaKey || e.altKey || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || e.key === ' ' && e.target.closest('a,button')) return;
+  if (keys(e.key.toLowerCase())) e.preventDefault();
+});
+function route(first) {
+  const h = location.hash.slice(1) || document.body.dataset.start, m = h.match(/^hsk-(7-9|[1-6])(?:-(quiz|words|sentences|resources))?$/); keys = null; redraw = null; Sound.stop(); appBox(m && m[1]);
+  const page = m ? m[1] : h === 'resources' ? 'resources' : 'home';
+  $('#nav').innerHTML = `<a class="brand" href="#home">HSK Snow</a>${LV.map(n => `<a href="#hsk-${n}" ${page === n ? 'aria-current="page"' : ''} aria-label="${label(n)}">${n.replace('-', '–')}</a>`).join('')}<a href="#resources" ${page === 'resources' ? 'aria-current="page"' : ''}>Resources</a><span class="tools"><button id="quick" aria-label="Switch between bright and dark"></button><button id="cfg" aria-controls="panel" aria-expanded="${!$('#panel').hidden}">Snow and sound</button></span>`;
+  $('#quick').onclick = () => { S.mode = S.mode === 'dark' ? 'light' : 'dark'; saveS(); apply(); };
+  $('#cfg').onclick = e => { const p = $('#panel'); p.hidden = !p.hidden; e.target.setAttribute('aria-expanded', !p.hidden); voices(); };
+  apply();
+  if (m) level(m[1], m[2] || 'cards'); else if (page === 'resources') resources(); else home();
+  document.title = (m ? label(m[1]) + ' · ' : page === 'resources' ? 'Resources · ' : '') + 'HSK Snow';
+  if (!first) { scrollTo(0, 0); main.focus({ preventScroll: true }); }
+}
+addEventListener('hashchange', () => route()); route(true);
+}

@@ -1,0 +1,2675 @@
+# Sentences for single entries of HSK 3 to 9. "syllabus number|sentence|English", or "=word|..." to replace the open-data sentence of a word.
+=老是|他老是忘记带钥匙。|He is always forgetting his keys.
+=总和|这三个数的总和是一百。|The sum of these three numbers is one hundred.
+=真是|你真是太客气了。|You really are too kind.
+=一路|我们一路说说笑笑。|We chatted and laughed all the way.
+=一体|这台机器集打印和复印于一体。|This machine prints and copies in one.
+=掠夺|他们掠夺了那里的资源。|They plundered the resources there.
+=一经|商品一经售出，不能退换。|Once sold, goods cannot be returned or exchanged.
+=一举|他一举拿下了三个冠军。|He won three titles in one go.
+=一揽子|双方签了一揽子协议。|The two sides signed a package of agreements.
+=一度|他一度想放弃学业。|At one time he wanted to give up his studies.
+=动静|楼上有动静。|There is some noise upstairs.
+=千钧一发|千钧一发之际，他救了孩子。|At the critical moment, he saved the child.
+=拳头|他握紧了拳头。|He clenched his fist.
+=早晨|早晨的空气很新鲜。|The morning air is fresh.
+=关系|我和他的关系很好。|He and I get along well.
+=树干|这棵树的树干很粗。|This tree has a thick trunk.
+=空洞|他的发言很空洞。|His speech had no substance.
+=升华|这次经历让他的思想得到了升华。|This experience raised his thinking to a new level.
+=一代|年轻一代喜欢网购。|The younger generation likes shopping online.
+=小气|他很小气，从不请客。|He is stingy and never treats anyone.
+535|孩子们最爱吃冰激凌。|Children love ice cream most.
+595|我用平板看电子书。|I read e-books on my tablet.
+670|前面有红绿灯。|There are traffic lights ahead.
+699|请到三号口检票。|Please have your ticket checked at gate three.
+825|请给我一个勺子。|Please give me a spoon.
+1001|啊，原来是你！|Oh, so it's you!
+1006|请按一下这个按钮。|Please press this button.
+1013|你做得真棒！|You did great!
+1018|妈妈抱着孩子。|Mum is holding the child.
+1020|他背着一个大书包。|He is carrying a big schoolbag on his back.
+1023|今年的人数是去年的两倍。|There are twice as many people this year as last year.
+1026|他不笨，只是有点儿懒。|He isn't stupid, just a bit lazy.
+1033|我的表慢了五分钟。|My watch is five minutes slow.
+1039|这件事并不难。|This is not difficult at all.
+1055|再走几步就到了。|A few more steps and we're there.
+1056|这部电影很感人。|This film is very moving.
+1059|请把桌子擦干净。|Please wipe the table clean.
+1060|你猜他今年多大？|Guess how old he is.
+1072|他在一家汽车厂工作。|He works at a car factory.
+1073|昨晚下了一场大雪。|There was a heavy snowfall last night.
+1080|城里的房子很贵。|Homes in the city are expensive.
+1081|我们乘地铁去吧。|Let's go by metro.
+1085|对不起，我来迟了。|Sorry I'm late.
+1086|这个字写错了，请重写。|This character is wrong, please write it again.
+1095|请把窗关上。|Please close the window.
+1097|外面吹着冷风。|A cold wind is blowing outside.
+1099|此事以后再说。|Let's talk about this matter later.
+1105|这根绳子太粗了。|This rope is too thick.
+1107|我们村有两百多人。|There are over two hundred people in our village.
+1108|我想存点儿钱。|I want to save some money.
+1113|这道题我答错了。|I answered this question wrong.
+1130|我在家待了一天。|I stayed at home all day.
+1133|他戴着一副眼镜。|He wears glasses.
+1135|我长大了想当医生。|I want to be a doctor when I grow up.
+1137|小心，这把刀很快。|Careful, this knife is sharp.
+1141|请给我倒杯水。|Please pour me a glass of water.
+1142|这道菜有点儿咸。|This dish is a bit salty.
+1147|我买了苹果、香蕉等水果。|I bought apples, bananas and other fruit.
+1149|今天的气温很低。|The temperature is very low today.
+1153|鱼在河底游。|The fish are swimming at the bottom of the river.
+1162|他的手机掉在地上了。|His phone fell on the ground.
+1163|我订了两张机票。|I booked two plane tickets.
+1164|时间定在下午三点。|The time is set for three in the afternoon.
+1166|坐动车去上海要多久？|How long does it take to get to Shanghai by high-speed train?
+1173|我们队赢了比赛。|Our team won the match.
+1179|我请你吃顿饭吧。|Let me treat you to a meal.
+1184|这个房间大而明亮。|This room is big and bright.
+1187|这种写法不对。|This way of writing it is wrong.
+1190|别烦我，我在工作。|Don't bother me, I'm working.
+1199|每个月的电费是多少？|How much is the electricity bill each month?
+1203|我要一份炒饭。|I'd like one portion of fried rice.
+1208|墙上挂着一幅画。|There is a painting on the wall.
+1213|我来付钱吧。|Let me pay.
+1218|会议时间改了。|The meeting time has been changed.
+1220|衣服已经干了。|The clothes are already dry.
+1222|快走，我们要赶火车。|Hurry, we have a train to catch.
+1226|我不敢一个人去。|I don't dare go alone.
+1227|他很有责任感。|He has a strong sense of responsibility.
+1244|各国的文化不一样。|Every country's culture is different.
+1258|我们班共有三十个学生。|There are thirty students in our class in total.
+1262|这些菜够吃了。|This is enough food.
+1268|请把衣服挂起来。|Please hang up your clothes.
+1272|这件事不归我管。|This isn't my responsibility.
+1274|房间里的光太暗了。|The light in the room is too dim.
+1277|周末我们去逛街吧。|Let's go window-shopping at the weekend.
+1287|有人在外面喊你。|Someone is calling you outside.
+1288|他跑得满头是汗。|He ran until his head was covered in sweat.
+1297|冬天要穿厚衣服。|You should wear thick clothes in winter.
+1311|这条鱼还活着。|This fish is still alive.
+1314|小心火！|Be careful of the fire!
+1315|这家店的货很全。|This shop has a wide range of goods.
+1330|她既聪明又努力。|She is both clever and hard-working.
+1333|我要寄一封信。|I want to post a letter.
+1345|这个消息是假的。|This news is false.
+1349|十减三等于七。|Ten minus three is seven.
+1355|这条江很长。|This river is very long.
+1356|会议将在明天举行。|The meeting will be held tomorrow.
+1359|他得了一个大奖。|He won a big prize.
+1362|晚上气温会降到零度。|The temperature will drop to zero tonight.
+1367|请把作业交给老师。|Please hand your homework to the teacher.
+1385|服务员，结账！|Waiter, the bill please!
+1388|仅三天他就完成了工作。|He finished the work in only three days.
+1409|会的同学请举手。|If you know the answer, please raise your hand.
+1416|周末我们聚一聚吧。|Let's get together this weekend.
+1417|公司周五晚上聚餐。|The company is having a group dinner on Friday night.
+1423|我喜欢吃烤鸭。|I like eating roast duck.
+1426|院子里有一棵树。|There is a tree in the yard.
+1427|他咳了几声。|He coughed a few times.
+1430|我买了五百克牛肉。|I bought five hundred grams of beef.
+1436|盒子是空的。|The box is empty.
+1439|你明天有空吗？|Are you free tomorrow?
+1441|这种药很苦。|This medicine is very bitter.
+1445|我困了，想睡觉。|I'm sleepy and want to go to bed.
+1448|请把门拉开。|Please pull the door open.
+1449|四川菜很辣。|Sichuan food is very spicy.
+1452|他太懒了，不想做饭。|He is too lazy to cook.
+1455|老虎在睡觉。|The tiger is sleeping.
+1468|我们俩是同学。|The two of us are classmates.
+1469|他连早饭都没吃。|He didn't even eat breakfast.
+1471|饭菜都凉了。|The food has gone cold.
+1472|我来量一下你的身高。|Let me measure your height.
+1473|我要三两饺子。|I'd like three liang (150 g) of dumplings.
+1474|灯亮了。|The light came on.
+1475|这列火车开往北京。|This train is bound for Beijing.
+1480|请给我另一杯。|Please give me another cup.
+1482|他给我留了一张纸条。|He left me a note.
+1484|眼泪流了下来。|Tears flowed down.
+1492|你的房间太乱了。|Your room is too messy.
+1493|叶子都落了。|The leaves have all fallen.
+1496|杯子已经满了。|The cup is already full.
+1500|这里的风景真美。|The scenery here is really beautiful.
+1505|昨晚我做了一个梦。|I had a dream last night.
+1511|一分钟有六十秒。|There are sixty seconds in a minute.
+1513|我们月末考试。|Our exam is at the end of the month.
+1528|请在三天内回复。|Please reply within three days.
+1534|嗯，我知道了。|Mm, I see.
+1538|你在弄什么？|What are you doing there?
+1542|他拍了很多照片。|He took a lot of photos.
+1543|我们坐在第一排。|We are sitting in the first row.
+1546|这是什么牌的手机？|What brand of phone is this?
+1549|我陪你去医院吧。|I'll go to the hospital with you.
+1554|我写了一篇文章。|I wrote an article.
+1555|请给我一片面包。|Please give me a slice of bread.
+1558|我的鞋破了。|My shoes have a hole in them.
+1564|这一期的杂志很好看。|This issue of the magazine is good.
+1570|房间里都是香气。|The room is filled with a nice smell.
+1579|他的学习能力很强。|He is a very able learner.
+1580|有人在敲门。|Someone is knocking at the door.
+1581|过了桥就是我家。|My home is just over the bridge.
+1582|真巧，我也去那儿！|What a coincidence, I'm going there too!
+1585|她每天练琴。|She practises the piano every day.
+1587|这个箱子很轻。|This suitcase is very light.
+1593|他住在老城区。|He lives in the old town.
+1595|我去银行取钱。|I'm going to the bank to withdraw money.
+1598|我们全家都来了。|Our whole family has come.
+1603|我们还缺一把椅子。|We are still one chair short.
+1606|我等了很久，他却没来。|I waited a long time, but he didn't come.
+1615|别乱扔垃圾。|Don't throw rubbish around.
+1616|他病了，仍坚持上班。|He is ill but still insists on going to work.
+1622|请排队入场。|Please queue to enter.
+1627|请扫码付款。|Please scan the code to pay.
+1633|请稍等一下。|Please wait a moment.
+1642|他转过身来。|He turned around.
+1644|这条河很深。|This river is very deep.
+1646|她生了一个女儿。|She gave birth to a daughter.
+1647|这肉还是生的。|This meat is still raw.
+1650|中国有很多省。|China has many provinces.
+1651|还剩多少钱？|How much money is left?
+1666|这个消息使我很高兴。|This news made me happy.
+1667|我去使馆办签证。|I'm going to the embassy to get a visa.
+1681|这首歌很好听。|This song sounds lovely.
+1686|售票员正在卖票。|The ticket seller is selling tickets.
+1687|我们队输了。|Our team lost.
+1688|西瓜熟了吗？|Is the watermelon ripe?
+1692|这个数太大了。|This number is too big.
+1695|你哥哥真帅！|Your brother is really handsome!
+1703|这棵树死了。|This tree has died.
+1706|这个苹果有点儿酸。|This apple is a bit sour.
+1708|请帮我算一下多少钱。|Please work out how much it comes to.
+1711|爷爷有两个孙女。|Grandpa has two granddaughters.
+1714|我买了一台新电脑。|I bought a new computer.
+1715|我们一起抬桌子。|Let's lift the table together.
+1718|我们谈谈工作吧。|Let's talk about work.
+1719|他会弹钢琴。|He can play the piano.
+1720|这个汤很好喝。|This soup is very tasty.
+1721|他躺在床上看书。|He is lying in bed reading.
+1722|我想去一趟超市。|I want to make a trip to the supermarket.
+1726|他提了一个问题。|He raised a question.
+1739|雨停了。|The rain has stopped.
+1743|这条路不通。|This road is blocked.
+1749|桶里没有水了。|There is no water left in the bucket.
+1750|我的头很痛。|My head hurts badly.
+1752|请看下面的图。|Please look at the picture below.
+1754|鞋上都是土。|There is dirt all over the shoes.
+1755|请推门。|Please push the door.
+1758|进门请脱鞋。|Please take off your shoes when you come in.
+1765|她喜欢网购。|She likes shopping online.
+1771|他被选为班长。|He was chosen as class monitor.
+1773|这是什么味？|What is this smell?
+1779|你闻，花真香！|Smell this, the flowers are so fragrant!
+1781|此路无人知道。|Nobody knows this road.
+1789|这里不能吸烟。|You can't smoke here.
+1791|这根线太细了。|This thread is too thin.
+1794|这条鱼很鲜。|This fish tastes very fresh.
+1796|海水是咸的。|Sea water is salty.
+1799|我们在线上开会。|We hold our meetings online.
+1800|线下的课更有意思。|Face-to-face classes are more interesting.
+1806|这花真香。|This flower smells lovely.
+1808|电话响了。|The phone rang.
+1810|这项工作很重要。|This piece of work is very important.
+1818|他的手流血了。|His hand is bleeding.
+1819|她的心很好。|She has a kind heart.
+1827|我六点就醒了。|I woke up at six.
+1829|这项工作的重要性很高。|The importance of this work is high.
+1833|森林里有熊。|There are bears in the forest.
+1834|我的车修好了。|My car has been repaired.
+1839|别压坏了鸡蛋。|Don't crush the eggs.
+1843|他不抽烟。|He doesn't smoke cigarettes.
+1848|菜里少放点儿盐。|Put a little less salt in the dish.
+1851|她在电影里演妈妈。|She plays the mother in the film.
+1863|夜很静。|The night is very quiet.
+1867|时间已到。|Time is up.
+1874|你们赢了吗？|Did you win?
+1885|这件事由他负责。|He is in charge of this matter.
+1887|锅里放点儿油。|Put a little oil in the pan.
+1897|我与他是老朋友。|He and I are old friends.
+1906|我约了朋友吃饭。|I arranged to have a meal with a friend.
+1911|天上有很多云。|There are many clouds in the sky.
+1924|我晚上睡不着。|I can't get to sleep at night.
+1926|他是一名教育工作者。|He is an educator.
+1928|现在八点整。|It is exactly eight o'clock.
+1935|我的学生证丢了。|I've lost my student card.
+1938|三分之一的人没来。|One third of the people didn't come.
+1947|这本书值五十块钱。|This book is worth fifty yuan.
+1952|请给我一张纸巾。|Please give me a tissue.
+1953|他指着墙上的地图。|He is pointing at the map on the wall.
+1959|爷爷种了很多花。|Grandpa has planted a lot of flowers.
+1960|这个包很重。|This bag is very heavy.
+1965|祝你生日快乐！|I wish you a happy birthday!
+1970|前面右转。|Turn right ahead.
+1971|我把消息转发给你。|I'll forward the message to you.
+1973|他赚了不少钱。|He has earned quite a lot of money.
+1974|我家装了空调。|We've had air conditioning installed at home.
+1975|这个表很准。|This watch is very accurate.
+1980|他来自一个小城市。|He comes from a small city.
+1982|晚上我在教室自习。|I study by myself in the classroom in the evening.
+1986|我想租一间房子。|I want to rent a place.
+1987|我们分成三个组。|We are divided into three groups.
+1997|这座山很高。|This mountain is very high.
+2001|哎，你看那边！|Hey, look over there!
+2003|唉，又下雨了。|Oh dear, it's raining again.
+2005|祝你们一路平安。|Have a safe trip.
+2006|请系好安全带。|Please fasten your seat belt.
+2009|天慢慢暗了。|It is slowly getting dark.
+2012|她穿着一件白衬衫。|She is wearing a white shirt.
+2019|这本书很薄。|This book is very thin.
+2020|孩子是父母的宝。|Children are their parents' treasure.
+2023|这个杯子能保温。|This cup keeps drinks hot.
+2036|我的背有点儿疼。|My back hurts a little.
+2040|我本想去，可是没时间。|I had meant to go, but had no time.
+2049|他每天必喝咖啡。|He always drinks coffee every day.
+2057|他吃完饭便走了。|He left as soon as he had eaten.
+2066|她把花别在衣服上。|She pinned the flower to her clothes.
+2067|奶奶做的饼很香。|The flatbread Grandma makes smells great.
+2083|他很有口才。|He is a gifted speaker.
+2092|小猫藏在床下。|The kitten is hiding under the bed.
+2094|这本书分上下两册。|This book comes in two volumes.
+2095|护士给我测了体温。|The nurse took my temperature.
+2097|我曾在上海住过。|I once lived in Shanghai.
+2102|请把卡插进去。|Please insert the card.
+2103|他拆开了礼物。|He unwrapped the present.
+2104|这里产苹果。|Apples are grown here.
+2117|他的车超速了。|His car went over the speed limit.
+2121|窗户朝南。|The window faces south.
+2122|外面太吵了。|It's too noisy outside.
+2123|妈妈在炒菜。|Mum is stir-frying vegetables.
+2130|这个箱子太沉了。|This suitcase is too heavy.
+2132|人们称他为英雄。|People call him a hero.
+2133|请称一下这些苹果。|Please weigh these apples.
+2153|这些橙子很甜。|These oranges are very sweet.
+2154|池里有几条鱼。|There are a few fish in the pond.
+2158|他冲了一杯咖啡。|He made a cup of coffee.
+2167|他从书架上抽出一本书。|He pulled a book from the shelf.
+2168|这只狗有点儿丑，但是很可爱。|This dog is a bit ugly, but very cute.
+2169|这是什么？真臭！|What is this? It stinks!
+2175|他们月初见过面。|They met at the beginning of the month.
+2179|他们俩处得很好。|The two of them get along well.
+2182|停车处在楼下。|The parking area is downstairs.
+2183|请把这张纸传给他。|Please pass this paper to him.
+2189|我每周换一次床单。|I change the bed sheets once a week.
+2207|别催我，马上就好。|Don't rush me, it'll be ready in a moment.
+2233|请代我向他问好。|Please say hello to him for me.
+2239|这是您的账单。|Here is your bill.
+2244|这个菜的味道有点儿淡。|This dish tastes a bit bland.
+2249|你挡住我了。|You are in my way.
+2250|我把他当朋友。|I think of him as a friend.
+2255|自行车倒了。|The bike has fallen over.
+2260|我们登上了长城。|We climbed the Great Wall.
+2267|这里的风景的确很美。|The scenery here is indeed beautiful.
+2275|请把盐递给我。|Please pass me the salt.
+2277|谢谢你给我点赞。|Thank you for liking my post.
+2281|他在一家电商公司上班。|He works at an e-commerce company.
+2284|请把声音调小一点儿。|Please turn the volume down a little.
+2291|河水冻住了。|The river has frozen.
+2292|墙上有一个洞。|There is a hole in the wall.
+2299|路上很堵。|The traffic is very heavy.
+2300|今天最高气温三十度。|Today's high is thirty degrees.
+2303|绳子断了。|The rope has snapped.
+2304|桌上有一堆书。|There is a pile of books on the desk.
+2310|这辆车重两吨。|This vehicle weighs two tons.
+2311|他送我一朵花。|He gave me a flower.
+2312|孩子躲在门后。|The child is hiding behind the door.
+2324|他停错了地方，被罚了款。|He parked in the wrong place and was fined.
+2328|请翻到第二十页。|Please turn to page twenty.
+2330|你的衣服穿反了。|You have your top on back to front.
+2338|桌子是方的。|The table is square.
+2340|这件衣服能防水。|This jacket is waterproof.
+2347|他去过非洲三次。|He has been to Africa three times.
+2366|他扶着老人过马路。|He helped the old man cross the road.
+2368|能认识你是我的福气。|Knowing you is my good fortune.
+2373|我新买了一副眼镜。|I bought a new pair of glasses.
+2374|他家很富。|His family is rich.
+2379|改天我请你吃饭。|I'll treat you to a meal another day.
+2381|请把锅盖上。|Please put the lid on the pot.
+2392|你在搞什么？|What are you up to?
+2397|两家隔着一条河。|The two homes are separated by a river.
+2401|各行各业都需要人才。|Every trade needs talented people.
+2403|树根很深。|The tree's roots are deep.
+2422|这是一座古城。|This is an ancient city.
+2425|他在学打鼓。|He is learning to play the drums.
+2430|这个味道很怪。|This tastes strange.
+2439|他的知识面很广。|He has a wide range of knowledge.
+2447|请问您贵姓？|May I ask your surname?
+2448|水滚了。|The water is boiling.
+2449|锅里有汤。|There is soup in the pot.
+2459|哈，我猜对了！|Ha, I guessed right!
+2463|橙子含有很多维生素。|Oranges contain a lot of vitamins.
+2467|请看第三行。|Please look at the third line.
+2472|他从小就好学。|He has loved learning since childhood.
+2474|请把书合上。|Please close your books.
+2482|外面天很黑。|It's very dark outside.
+2483|她的脸红了。|Her face turned red.
+2489|老北京有很多胡同。|Old Beijing has many alleys.
+2490|湖里有很多鸭子。|There are many ducks on the lake.
+2495|我们在湖上划船。|We rowed a boat on the lake.
+2496|下雪了，路很滑。|It has snowed and the road is slippery.
+2497|雪化了。|The snow has melted.
+2507|桌子上有一层灰。|There is a layer of dust on the table.
+2509|他挥手跟我们再见。|He waved goodbye to us.
+2515|一伙年轻人在唱歌。|A group of young people are singing.
+2525|老师及学生都来了。|The teachers and the students all came.
+2527|他通过了四级考试。|He passed the level four exam.
+2534|这部电视剧有三十集。|This TV series has thirty episodes.
+2538|地铁上很挤。|The metro is very crowded.
+2549|请系好鞋带。|Please tie your shoelaces.
+2558|我住在甲楼，他住在乙楼。|I live in Building A and he lives in Building B.
+2563|书架上放满了书。|The bookshelf is full of books.
+2566|他在路上捡到一个钱包。|He picked up a wallet on the road.
+2568|我想去剪头发。|I want to get my hair cut.
+2572|这里要建一所学校。|A school will be built here.
+2578|请按数字键。|Please press the number keys.
+2586|今年的降水比去年多。|There has been more rain and snow this year than last year.
+2590|她每天给花浇水。|She waters the flowers every day.
+2593|今年冬天较冷。|This winter is relatively cold.
+2601|他们结了婚。|They got married.
+2605|这是第一届运动会。|This is the first sports meeting.
+2609|这双鞋太紧了。|These shoes are too tight.
+2626|教室里很静。|It is very quiet in the classroom.
+2629|医生救了他的命。|The doctor saved his life.
+2641|据我所知，他已经走了。|As far as I know, he has already left.
+2643|学校距我家两公里。|The school is two kilometres from my home.
+2644|他把旧衣服捐了出去。|He donated his old clothes.
+2657|奶奶在家看孩子。|Grandma is at home looking after the child.
+2660|他靠在墙上。|He is leaning against the wall.
+2663|天上有一颗星星。|There is a star in the sky.
+2676|车停在车库里。|The car is parked in the garage.
+2677|这条路很宽。|This road is very wide.
+2679|这次生意我们亏了。|We lost money on this deal.
+2692|她流下了泪。|She shed tears.
+2694|我喜欢看这类书。|I like reading this kind of book.
+2700|这个梨很甜。|This pear is very sweet.
+2704|这药很有效力。|This medicine is powerful.
+2719|他的工作量很大。|His workload is heavy.
+2724|上课铃响了。|The class bell rang.
+2725|他领我们参观了学校。|He showed us around the school.
+2731|这个消息令人高兴。|This news is pleasing.
+2736|他是属龙的。|He was born in the year of the dragon.
+2737|水管漏水了。|The water pipe is leaking.
+2740|我把他的话录下来了。|I recorded what he said.
+2748|别骂孩子。|Don't scold the child.
+2762|他很迷足球。|He is crazy about football.
+2767|我想吃碗面。|I want a bowl of noodles.
+2779|他救了我一命。|He saved my life.
+2781|别摸，很烫！|Don't touch it, it's hot!
+2785|某天晚上，他突然来了。|One evening, he suddenly came.
+2793|孩子们闹了一晚上。|The children made noise all evening.
+2801|请把课文念一遍。|Please read the text aloud once.
+2805|这杯茶太浓了。|This tea is too strong.
+2807|哦，我明白了。|Oh, I see.
+2812|公司派他去上海工作。|The company sent him to work in Shanghai.
+2813|他去派出所报案了。|He went to the police station to report it.
+2818|东西坏了要赔。|If you break it, you must pay for it.
+2819|这双鞋配这条裙子很好看。|These shoes go well with this skirt.
+2822|我买了一盆花。|I bought a pot of flowers.
+2823|我在路上碰到了老同学。|I ran into an old classmate on the street.
+2825|我们收到了一批新书。|We received a batch of new books.
+2826|这批货明天到。|This batch of goods arrives tomorrow.
+2828|草地上有两匹马。|There are two horses on the grass.
+2829|你别骗我。|Don't lie to me.
+2830|我们拼车去机场吧。|Let's share a car to the airport.
+2832|这家店卖的都是二手品。|Everything this shop sells is second-hand.
+2837|这条路很平。|This road is flat.
+2843|他被评为好老师。|He was named a good teacher.
+2845|请凭票入场。|Entry is by ticket only.
+2852|人都到齐了吗？|Is everyone here?
+2853|三个人中，其一是我弟弟。|Of the three people, one is my younger brother.
+2859|请在这里签名。|Please sign here.
+2867|这条河很浅。|This river is shallow.
+2868|他欠我一百块钱。|He owes me a hundred yuan.
+2873|墙上有一张地图。|There is a map on the wall.
+2874|他们在抢票。|They are rushing to grab tickets.
+2877|请把西瓜切开。|Please cut the watermelon open.
+2878|他是我的亲弟弟。|He is my own younger brother.
+2886|山青水绿，风景很美。|Green hills and clear water, what lovely scenery.
+2888|他说话不知轻重。|He doesn't think before he speaks.
+2894|他小时候家里很穷。|His family was poor when he was little.
+2898|你有权知道这件事。|You have the right to know about this.
+2904|我劝他早点儿休息。|I advised him to rest early.
+2909|草地上有一群羊。|There is a flock of sheep on the grass.
+2912|前面修路，我们绕过去吧。|There are roadworks ahead, let's go around.
+2919|他很会处理人际关系。|He is good at handling relationships.
+2928|他忍着疼没有哭。|He bore the pain and didn't cry.
+2929|这个字我认得。|I recognise this character.
+2931|我去超市买日用品。|I'm going to the supermarket for daily necessities.
+2932|我喜欢运动，如跑步、游泳。|I like sports, such as running and swimming.
+2938|这张床很软。|This bed is very soft.
+2940|他的身体比较弱。|His health is rather weak.
+2941|别把水洒在地上。|Don't spill water on the floor.
+2946|别做傻事。|Don't do anything silly.
+2947|我在外面晒太阳。|I am sunning myself outside.
+2949|我不小心删了照片。|I accidentally deleted the photo.
+2951|他用书扇风。|He is fanning himself with a book.
+2956|他的腿伤了。|His leg is injured.
+2962|我们一起去赏花吧。|Let's go and enjoy the flowers together.
+2963|请把照片上传到网上。|Please upload the photos.
+2967|水烧开了。|The water has boiled.
+2969|我最怕蛇。|I am most afraid of snakes.
+2971|我不舍得扔这件衣服。|I can't bear to throw this away.
+2979|请把手伸出来。|Please hold out your hand.
+2989|太阳升起来了。|The sun has risen.
+2996|你的生肖是什么？|What is your Chinese zodiac animal?
+2998|坐地铁又快又省钱。|Taking the metro is fast and saves money.
+3000|西安是陕西的省会。|Xi'an is the capital of Shaanxi province.
+3001|我们队以三比一胜了。|Our team won three to one.
+3007|他喜欢写诗。|He likes writing poetry.
+3009|我的衣服都湿了。|My clothes are all wet.
+3011|北京和伦敦有八个小时的时差。|There is an eight-hour time difference between Beijing and London.
+3029|我喜欢中式早餐。|I like Chinese-style breakfast.
+3052|狗在门口守着家。|The dog is guarding the house at the door.
+3065|孩子会从一数到十了。|The child can count from one to ten now.
+3066|他送了她一束花。|He gave her a bunch of flowers.
+3069|他不小心摔了一下。|He slipped and fell by accident.
+3072|公司每年都要交税。|Companies have to pay tax every year.
+3074|顺着这条路走。|Go along this road.
+3084|你可以上网搜一下。|You can search for it online.
+3088|请随我来。|Please follow me.
+3093|杯子碎了。|The cup has shattered.
+3098|这所医院很有名。|This hospital is famous.
+3099|别忘了锁门。|Don't forget to lock the door.
+3105|这个桃很甜。|This peach is very sweet.
+3106|他买了一套房子。|He bought a flat.
+3123|我替你去吧。|Let me go in your place.
+3126|饭后我们吃甜品。|We have dessert after the meal.
+3127|请填一下这张表。|Please fill in this form.
+3128|你帮我挑一件衣服吧。|Help me pick something to wear.
+3130|他们的关系需要调一调。|Their relationship needs some mending.
+3136|他把照片贴在墙上。|He stuck the photo on the wall.
+3141|我们同一天生日。|We have the same birthday.
+3147|这件事有想头。|This matter is worth thinking about.
+3148|他投进了三个球。|He scored three baskets.
+3156|我们参加了一个旅游团。|We joined a tour group.
+3162|这件衣服可以退吗？|Can I return this?
+3164|请退还多收的钱。|Please refund the money you overcharged.
+3172|这条路很弯。|This road is very winding.
+3183|他以此为乐。|He takes this as his pleasure.
+3186|大家围着桌子坐下。|Everyone sat down around the table.
+3197|我的胃不太舒服。|My stomach doesn't feel good.
+3198|她在喂猫。|She is feeding the cat.
+3204|他们握了握手。|They shook hands.
+3220|今天早上有大雾。|There was thick fog this morning.
+3225|这场戏很精彩。|This play is wonderful.
+3227|他是中文系的学生。|He is a student in the Chinese department.
+3233|他一天也闲不住。|He can't stay idle for even a day.
+3237|他老家在一个小县。|His home town is in a small county.
+3246|他从乡下来。|He comes from the countryside.
+3259|这是我小时候的相册。|This is a photo album from my childhood.
+3269|王小姐，您的咖啡好了。|Miss Wang, your coffee is ready.
+3274|这幅画挂斜了。|This picture is hanging crooked.
+3304|进门需刷卡。|You need to swipe a card to enter.
+3315|夏天我爱吃雪糕。|I love ice cream bars in summer.
+3320|过年时孩子们能收到压岁钱。|Children receive lucky money at New Year.
+3321|你快来呀！|Come quickly!
+3327|我们沿着河边走。|We walked along the river.
+3330|他看了我一眼。|He glanced at me.
+3335|我的腰有点儿疼。|My lower back hurts a bit.
+3336|他摇了摇头。|He shook his head.
+3337|小心，狗会咬人。|Careful, the dog bites.
+3357|请把椅子移过来。|Please move the chair over here.
+3361|甲队和乙队在比赛。|Team A and Team B are playing.
+3362|我们以茶代酒。|Let's drink tea instead of wine.
+3365|中国有十四亿人。|China has 1.4 billion people.
+3378|我们到门口迎客人。|We go to the door to welcome guests.
+3386|这个面包太硬了。|This bread is too hard.
+3407|他早上吃豆浆油条。|He has soy milk and fried dough sticks in the morning.
+3419|语文是我最喜欢的课。|Chinese is my favourite class.
+3430|他原是一名老师。|He was originally a teacher.
+3433|今晚的月亮很圆。|The moon is very round tonight.
+3434|愿你天天开心。|May you be happy every day.
+3437|这些货要运到上海。|These goods are to be shipped to Shanghai.
+3448|糟了，我忘带钥匙了！|Oh no, I forgot my keys!
+3453|他们在造一座桥。|They are building a bridge.
+3455|今年人数增了一倍。|The number of people doubled this year.
+3458|买一赠一。|Buy one, get one free.
+3460|炸鸡很好吃，但是不健康。|Fried chicken is tasty but unhealthy.
+3461|别摘公园里的花。|Don't pick the flowers in the park.
+3462|这条街很窄。|This street is very narrow.
+3468|桌子占了很多地方。|The table takes up a lot of space.
+3469|他的电话一直占线。|His phone is always busy.
+3471|水果涨价了。|Fruit has gone up in price.
+3477|多穿点儿，别着凉。|Wrap up, don't catch a cold.
+3487|刚才下了一阵雨。|There was a shower just now.
+3488|孩子们争着回答问题。|The children competed to answer the question.
+3498|他每个月挣八千块。|He earns eight thousand yuan a month.
+3499|我买了两支笔。|I bought two pens.
+3502|请一直走，路很直。|Go straight ahead, the road is straight.
+3506|血终于止住了。|The bleeding finally stopped.
+3508|商店营业至晚上十点。|The shop is open until ten at night.
+3516|这种病能治好。|This illness can be cured.
+3536|爷爷养了三头猪。|Grandpa keeps three pigs.
+3548|我煮了一碗面。|I cooked a bowl of noodles.
+3554|猫抓到了一只老鼠。|The cat caught a mouse.
+3564|两辆车撞在一起了。|Two cars crashed into each other.
+3565|狗在追猫。|The dog is chasing the cat.
+3573|她喜欢紫颜色。|She likes the colour purple.
+3589|中国有五十六个民族，汉族人最多。|China has 56 ethnic groups; the Han are the largest.
+3597|他喝醉了。|He is drunk.
+3601|船靠岸了。|The boat has reached the shore.
+3610|请把碗筷摆好。|Please set out the bowls and chopsticks.
+3613|他们队败给了我们。|Their team lost to us.
+3616|这是这本书的第三版。|This is the third edition of this book.
+3617|请下载最新版本。|Please download the latest version.
+3631|自行车的轮胎爆了。|The bike tyre burst.
+3638|加拿大在北美洲。|Canada is in North America.
+3641|今年公司的收入倍增。|The company's income doubled this year.
+3648|别逼孩子学钢琴。|Don't force the child to learn the piano.
+3652|请闭上眼睛。|Please close your eyes.
+3653|我们进去避避雨吧。|Let's go in to get out of the rain.
+3654|她在编一个故事。|She is making up a story.
+3660|他当过两年兵。|He was a soldier for two years.
+3662|电视上在播新闻。|The news is on TV.
+3667|这件衣服需要补一下。|This garment needs mending.
+3672|他们出海捕鱼。|They go out to sea to fish.
+3688|这块布很软。|This cloth is very soft.
+3706|你踩到我的脚了。|You stepped on my foot.
+3711|他侧着身子睡觉。|He sleeps on his side.
+3717|请给我一把叉子。|Please give me a fork.
+3719|插座在桌子下面。|The socket is under the table.
+3726|他的肠胃不太好。|He has a weak digestion.
+3732|电影今天有五个场次。|There are five showings of the film today.
+3740|请把这个句子抄三遍。|Please copy this sentence three times.
+3751|趁热吃吧。|Eat it while it's hot.
+3755|他撑着一把伞。|He is holding up an umbrella.
+3756|这件事办成了。|This has been done successfully.
+3766|三乘五等于十五。|Three times five is fifteen.
+3767|请给我盛碗饭。|Please fill me a bowl of rice.
+3771|这张桌子三尺长。|This table is three chi (one metre) long.
+3779|这酒味道很冲。|This liquor has a strong kick.
+3782|别愁，会有办法的。|Don't worry, there will be a way.
+3786|大家都为这次活动出力。|Everyone put in effort for this event.
+3794|十除以二等于五。|Ten divided by two is five.
+3809|我买了一串葡萄。|I bought a bunch of grapes.
+3811|别闯红灯。|Don't run a red light.
+3817|这条项链是纯银的。|This necklace is pure silver.
+3821|手上扎了一根刺。|There is a thorn in my hand.
+3826|吃饺子要蘸醋。|Dumplings are eaten dipped in vinegar.
+3827|这个苹果又甜又脆。|This apple is sweet and crisp.
+3830|这部手机能存储很多照片。|This phone can store a lot of photos.
+3831|这台电视有五十寸。|This TV is fifty inches.
+3833|孩子们在搭积木。|The children are building with blocks.
+3853|澳大利亚在大洋洲。|Australia is in Oceania.
+3855|他呆呆地看着窗外。|He stared blankly out of the window.
+3860|他待人很好。|He treats people well.
+3877|这个岛很美。|This island is beautiful.
+3888|水一滴一滴地往下落。|The water falls drop by drop.
+3904|天花板上吊着一盏灯。|A lamp hangs from the ceiling.
+3907|他不小心跌倒了。|He accidentally fell over.
+3908|山顶上有雪。|There is snow on the mountain top.
+3918|弟弟喜欢看动漫。|My younger brother likes watching anime.
+3921|这栋楼有二十层。|This building has twenty floors.
+3923|他很会逗孩子笑。|He is good at making children laugh.
+3925|这种蘑菇有毒。|This kind of mushroom is poisonous.
+3926|我们坐船渡江。|We crossed the river by boat.
+3927|服务员端来了一碗汤。|The waiter brought a bowl of soup.
+3930|两艘飞船成功对接。|The two spacecraft docked successfully.
+3934|他蹲在地上看蚂蚁。|He is squatting on the ground watching ants.
+3936|她多才多艺，会唱歌也会画画。|She has many talents; she can sing and paint.
+3941|他们夺得了冠军。|They won the championship.
+3947|她戴着一对漂亮的耳环。|She is wearing a pretty pair of earrings.
+3959|国庆节是法定假日。|National Day is a public holiday.
+3962|他又解释了一番。|He explained it once more.
+3968|他犯了一个错误。|He made a mistake.
+3970|太阳能帮我们辨别方位。|The sun can help us find our direction.
+3977|孩子们在放飞风筝。|The children are flying kites.
+3979|这条裤子太肥了。|These trousers are too loose.
+3982|抽烟对肺不好。|Smoking is bad for the lungs.
+3985|这些图书按难度分级。|These books are graded by difficulty.
+3986|我分期付款买了电脑。|I bought the computer in instalments.
+3989|药片被磨成了粉。|The tablet was ground into powder.
+3998|这种药要饭后服。|This medicine should be taken after meals.
+4001|树叶浮在水面上。|Leaves are floating on the water.
+4009|他是公司的副经理。|He is the deputy manager of the company.
+4013|该公司成立于2010年。|The company was founded in 2010.
+4021|喝酒伤肝。|Alcohol harms the liver.
+4041|农民在田里割草。|The farmer is cutting grass in the field.
+4052|这是一只公鸡。|This is a cock.
+4067|北京有一座故宫。|Beijing has a palace museum, the Forbidden City.
+4070|路边有一条沟。|There is a ditch beside the road.
+4081|冰是固体，水是液体。|Ice is a solid and water is a liquid.
+4083|他只顾工作，忘了吃饭。|He thought only of work and forgot to eat.
+4085|到路口往左拐。|Turn left at the crossing.
+4092|他是一位好官。|He is a good official.
+4096|我买了一罐可乐。|I bought a can of cola.
+4098|这本书归你了。|This book is yours now.
+4105|他跪在地上找钥匙。|He is kneeling on the floor looking for his keys.
+4106|他手里拿着一根木棍。|He is holding a wooden stick.
+4121|抽烟对身体有害。|Smoking is harmful to health.
+4123|寒冬里，大家都不想出门。|In the cold winter, nobody wants to go out.
+4131|过年时，街上好不热闹。|At New Year the streets are ever so lively.
+4143|嘿，等等我！|Hey, wait for me!
+4145|他对自己很狠。|He is very hard on himself.
+4146|我恨自己没有早点儿来。|I hate myself for not coming earlier.
+4147|请在这里画一条横线。|Please draw a horizontal line here.
+4158|我泡了一壶茶。|I made a pot of tea.
+4160|村里有五十户人家。|There are fifty households in the village.
+4164|飞机在跑道上滑行。|The plane is taxiing on the runway.
+4168|老师划出了重点。|The teacher marked the key points.
+4171|他怀里抱着一只猫。|He is holding a cat in his arms.
+4176|这是很重要的一环。|This is a very important link.
+4178|他患了感冒。|He has caught a cold.
+4181|秋天，树叶都黄了。|In autumn the leaves all turn yellow.
+4187|我给家里汇了钱。|I sent money home.
+4193|别把药和酒混在一起。|Don't mix medicine with alcohol.
+4202|他们击败了上届冠军。|They defeated last year's champions.
+4219|他急切地想知道结果。|He is eager to know the result.
+4225|他得了季军。|He came third.
+4228|我们要加倍努力。|We must work twice as hard.
+4232|他用筷子夹菜。|He picks up food with chopsticks.
+4233|我最爱吃妈妈做的家常菜。|I love Mum's home cooking best.
+4235|这家店卖家居用品。|This shop sells household goods.
+4239|她嫁给了一位医生。|She married a doctor.
+4240|这支铅笔很尖。|This pencil is very sharp.
+4260|他从小学剑。|He has studied the sword since childhood.
+4263|他射了一支箭。|He shot an arrow.
+4268|饺子要不要加点儿酱？|Would you like some sauce with the dumplings?
+4279|今年冬天较为暖和。|This winter is relatively warm.
+4281|树上结了很多苹果。|The tree has borne a lot of apples.
+4292|这道题我解不开。|I can't solve this problem.
+4306|我会尽力帮你。|I'll do my best to help you.
+4322|村里有一口老井。|There is an old well in the village.
+4323|长时间低头对颈椎不好。|Looking down for long is bad for your neck.
+4327|把手洗净再吃饭。|Wash your hands clean before you eat.
+4341|我们下了一局棋。|We played a game of chess.
+4342|他在邮局工作。|He works at the post office.
+4353|他把地图卷了起来。|He rolled up the map.
+4354|老师在改试卷。|The teacher is marking the exam papers.
+4366|别乱砍树。|Don't cut down trees carelessly.
+4379|你应该去看眼科。|You should see the eye department.
+4389|他不肯说原因。|He won't say why.
+4392|你空闲的时候做什么？|What do you do in your free time?
+4397|请扣好扣子。|Please do up your buttons.
+4399|你的新车真酷！|Your new car is really cool!
+4400|老师夸她写得好。|The teacher praised her for writing well.
+4405|这款手机卖得很好。|This model of phone sells very well.
+4410|我把书包落在车上了。|I left my schoolbag in the car.
+4412|下雪啦！|It's snowing!
+4415|这件事不能赖他。|You can't blame him for this.
+4416|爷爷喜欢养兰花。|Grandpa likes growing orchids.
+4417|别拦着我。|Don't stop me.
+4418|请填写这一栏。|Please fill in this column.
+4419|苹果都烂了。|The apples have all gone rotten.
+4420|山里有狼。|There are wolves in the mountains.
+4423|请记牢这个密码。|Please remember this password well.
+4428|外面在打雷。|It is thundering outside.
+4430|你说得有理。|What you say makes sense.
+4437|今年的雪比历年都大。|This year's snow is heavier than in past years.
+4438|门口立着一块牌子。|A sign stands at the entrance.
+4442|碗里还有几粒米。|There are still a few grains of rice in the bowl.
+4448|地球的两极非常冷。|The Earth's two poles are extremely cold.
+4449|她在阳台上晾衣服。|She is hanging clothes to dry on the balcony.
+4450|这道菜的料很足。|This dish is full of good ingredients.
+4451|我没料到他会来。|I didn't expect him to come.
+4452|他淋了一身雨。|He got soaked in the rain.
+4462|他笑的时候会露出牙齿。|His teeth show when he smiles.
+4469|草上有露水。|There is dew on the grass.
+4473|这里的出生率很低。|The birth rate here is low.
+4475|这辆车有三个轮子。|This vehicle has three wheels.
+4486|别生气嘛！|Come on, don't be angry!
+4487|狗把骨头埋在地下。|The dog buried the bone in the ground.
+4488|他向前迈了一步。|He took a step forward.
+4489|请对着麦克风说话。|Please speak into the microphone.
+4493|锅里冒着热气。|Steam is rising from the pot.
+4498|这里产煤。|Coal is mined here.
+4502|这里的树很密。|The trees here are dense.
+4506|我喜欢穿棉衣服。|I like wearing cotton clothes.
+4507|学生可以免票。|Students get in free.
+4508|机场里有免税店。|There are duty-free shops at the airport.
+4516|这个办法真妙。|This idea is really clever.
+4517|灯灭了。|The light went out.
+4521|我们住在一家民宿。|We are staying at a homestay.
+4538|这只母鸡会下蛋。|This hen lays eggs.
+4543|南极洲有很多企鹅。|There are many penguins in Antarctica.
+4544|巴西在南美洲。|Brazil is in South America.
+4555|鞋上都是泥。|The shoes are covered in mud.
+4559|他扭头看了我一眼。|He turned his head and looked at me.
+4563|屋里很暖。|It is warm in the room.
+4570|我们点了一盘饺子。|We ordered a plate of dumplings.
+4573|他把球抛给了我。|He threw the ball to me.
+4574|我泡了一杯茶。|I made a cup of tea.
+4581|她喷了一点儿香水。|She sprayed on a little perfume.
+4582|他双手捧着一杯热茶。|He is holding a cup of hot tea in both hands.
+4584|他披着一件大衣。|He has a coat draped over his shoulders.
+4585|香蕉皮别乱扔。|Don't throw banana peel around.
+4590|小船漂在湖上。|The little boat is drifting on the lake.
+4591|雪花从天上飘下来。|Snowflakes float down from the sky.
+4604|这个坡很陡。|This slope is steep.
+4605|他把水泼在地上。|He threw the water on the ground.
+4608|孩子扑进妈妈怀里。|The child threw herself into her mother's arms.
+4610|床上铺着新床单。|There is a new sheet on the bed.
+4633|妈妈牵着孩子的手。|Mum is holding the child's hand.
+4640|警察带着枪。|The police officer carries a gun.
+4646|你瞧，下雪了！|Look, it's snowing!
+4656|河水很清。|The river water is very clear.
+4661|他们在清扫街道。|They are sweeping the streets.
+4668|求你帮帮我。|Please help me, I beg you.
+4675|她唱了一首小曲。|She sang a little tune.
+4677|他娶了一位老师。|He married a teacher.
+4679|他每天在公园走三圈。|He walks three laps of the park every day.
+4682|这张优惠券还能用吗？|Can this coupon still be used?
+4687|她把头发染成了棕色。|She dyed her hair brown.
+4693|这件事引起了网友热议。|This sparked a heated discussion online.
+4697|节日里，公园人山人海。|On holidays the park is packed with people.
+4723|他在汤里撒了点儿盐。|He sprinkled some salt in the soup.
+4724|包里塞满了东西。|The bag is stuffed full.
+4725|他喜欢看足球赛事。|He likes watching football competitions.
+4726|他的鞋带散了。|His shoelace has come undone.
+4728|会开完了，大家都散了。|The meeting ended and everyone left.
+4733|高温可以杀菌。|High heat kills germs.
+4740|天上闪了一下。|There was a flash in the sky.
+4742|这扇门打不开。|This door won't open.
+4749|他是个上进的学生。|He is a student who wants to do better.
+4757|他参加了学校的文学社。|He joined the school's literature club.
+4758|他一脚把球射进了球门。|He shot the ball into the goal.
+4762|路口有摄像头。|There is a camera at the crossing.
+4765|他今天很没精神，眼里没有神。|He has no energy today and his eyes look dull.
+4769|我买了两升牛奶。|I bought two litres of milk.
+4774|汉语有四个声调。|Chinese has four tones.
+4777|奶奶喜欢读古代诗词。|Grandma likes reading classical poetry.
+4787|这个字我不识。|I don't know this character.
+4793|他拾起地上的钱包。|He picked up the wallet from the ground.
+4818|这里正在展出中国书画。|Chinese calligraphy and paintings are on show here.
+4824|我属马。|I was born in the year of the horse.
+4827|先写横，再写竖。|Write the horizontal stroke first, then the vertical.
+4842|鞋带太松了。|The shoelaces are too loose.
+4844|海上有一艘大船。|There is a big ship at sea.
+4849|他年纪虽小，却很懂事。|Though he is young, he is very sensible.
+4854|这正是我所需要的。|This is exactly what I need.
+4856|山上有一座塔。|There is a tower on the hill.
+4868|小心，汤很烫。|Careful, the soup is very hot.
+4869|他从口袋里掏出手机。|He pulled his phone out of his pocket.
+4870|鸟从笼子里逃走了。|The bird escaped from the cage.
+4875|这家店的菜特好吃。|The food here is especially good.
+4893|给您添麻烦了。|Sorry for the trouble.
+4895|农民在田里工作。|The farmers are working in the field.
+4901|他的听觉很好。|His hearing is very good.
+4912|这个杯子是铜的。|This cup is made of copper.
+4916|我的自行车被偷了。|My bike was stolen.
+4922|雨水透过了衣服。|The rain soaked through my clothes.
+4934|别往地上吐东西。|Don't spit on the ground.
+4935|孩子吐了两次。|The child threw up twice.
+4942|外国游客可以在机场退税。|Foreign tourists can get a tax refund at the airport.
+4943|他把药吞了下去。|He swallowed the medicine.
+4944|这件行李需要托运。|This piece of luggage has to be checked in.
+4945|别把工作拖到明天。|Don't put the work off until tomorrow.
+4947|他们在挖一口井。|They are digging a well.
+4948|哇，太漂亮了！|Wow, it's so beautiful!
+4950|你的帽子戴歪了。|Your hat is on crooked.
+4956|我外甥今年上小学。|My nephew (sister's son) starts primary school this year.
+4961|他们用网捕鱼。|They catch fish with a net.
+4965|他望着窗外的雪。|He is gazing at the snow outside the window.
+4972|爷爷每天下围棋。|Grandpa plays Go every day.
+4979|工作还未完成。|The work is not finished yet.
+4982|感冒会影响味觉。|A cold can affect your sense of taste.
+4994|乌龟走得很慢。|Tortoises walk slowly.
+5000|快走吧，别误了火车。|Hurry, don't miss the train.
+5013|我昨晚在网上下单了。|I placed an order online last night.
+5015|我要下线睡觉了。|I'm logging off and going to bed.
+5017|你吓了我一跳！|You gave me a fright!
+5022|他嫌房间太小。|He complains that the room is too small.
+5023|她很显年轻。|She looks young for her age.
+5025|这条山路很险。|This mountain road is dangerous.
+5026|这是现存最古老的桥。|This is the oldest bridge still in existence.
+5027|这款手机有现货吗？|Is this phone in stock?
+5028|每人限买两张票。|Each person can buy only two tickets.
+5031|请在线上签名。|Please sign on the line.
+5055|累了就歇一会儿吧。|If you're tired, take a break.
+5068|他在一家新媒体公司工作。|He works for a new media company.
+5069|新能源汽车越来越多。|There are more and more electric and hybrid cars.
+5080|请深呼吸，挺起胸。|Breathe in deeply and lift your chest.
+5094|你是什么血型？|What is your blood type?
+5101|大雨淹了马路。|Heavy rain flooded the road.
+5106|老师对我们很严。|The teacher is very strict with us.
+5120|他仰着头看星星。|He tilted his head back to look at the stars.
+5124|我的背很痒。|My back itches.
+5125|这两样东西我都要。|I want both of these things.
+5131|山上开满了野花。|The hill is covered in wild flowers.
+5134|他在旅游业工作。|He works in the tourism industry.
+5159|我姨住在上海。|My aunt (mother's sister) lives in Shanghai.
+5172|这种材料易于清洗。|This material is easy to clean.
+5174|航班因大雾取消了。|The flight was cancelled because of thick fog.
+5176|她戴着银耳环。|She is wearing silver earrings.
+5178|他的话引得大家都笑了。|What he said made everyone laugh.
+5185|请把文件印两份。|Please print two copies of the document.
+5204|他浑身有劲。|He is full of energy.
+5206|他生于1990年。|He was born in 1990.
+5233|我一坐船就晕。|I get dizzy as soon as I'm on a boat.
+5238|桌上的东西很杂。|The things on the desk are all mixed up.
+5239|他们村受了灾。|Their village was hit by a disaster.
+5253|北方冷，南方则很暖和。|The north is cold, whereas the south is warm.
+5254|护士给我扎了一针。|The nurse gave me an injection.
+5255|气球突然炸了。|The balloon suddenly burst.
+5256|米饭粘在锅上了。|The rice stuck to the pot.
+5257|请把照片粘贴在这里。|Please stick your photo here.
+5259|女生的占比超过一半。|Girls make up more than half.
+5265|这本书一共有十章。|This book has ten chapters in all.
+5269|这家公司正在招人。|This company is hiring.
+5275|树枝被风吹折了。|The branch was snapped by the wind.
+5276|她在找针和线。|She is looking for a needle and thread.
+5280|下午有阵雨。|There will be showers in the afternoon.
+5281|他住在一个小镇上。|He lives in a small town.
+5287|请睁开眼睛。|Please open your eyes.
+5295|用木头支住门。|Prop the door with a piece of wood.
+5298|桌上放着一枝花。|There is a single flower on the table.
+5300|我侄子今年五岁。|My nephew (brother's son) is five this year.
+5314|这张图是用电脑制成的。|This picture was made on a computer.
+5327|我的脚肿了。|My foot is swollen.
+5328|他猜中了答案。|He guessed the answer correctly.
+5331|天太热，小心中暑。|It's too hot, be careful of heatstroke.
+5334|他的父母在农村种地。|His parents farm in the countryside.
+5336|美国有五十个州。|The United States has fifty states.
+5340|早上我喝了一碗粥。|I had a bowl of rice porridge this morning.
+5342|院子里有两株玫瑰。|There are two rose plants in the yard.
+5345|她是一名网络主播。|She is a live streamer.
+5358|他去看了专科医生。|He went to see a specialist.
+5363|这座房子是用砖盖的。|This house is built of brick.
+5369|地球绕着太阳转。|The Earth goes round the sun.
+5374|孩子们在捉蝴蝶。|The children are catching butterflies.
+5379|他很自律，每天早起。|He is self-disciplined and gets up early every day.
+5380|预防自杀需要全社会的关心。|Preventing suicide needs the care of the whole of society.
+5386|他穿着一双棕色的鞋。|He is wearing brown shoes.
+5393|我们的时间很足。|We have plenty of time.
+5399|他在墙上钻了一个洞。|He drilled a hole in the wall.
+5400|他没有罪。|He is not guilty.
+5402|他挨个儿跟大家握手。|He shook hands with everyone one by one.
+5404|他小时候挨过饿。|He went hungry as a child.
+5405|他爷爷得了癌。|His grandfather has cancer.
+5409|他深受人民爱戴。|He is deeply loved by the people.
+5410|他一直爱慕着她。|He has always admired and loved her.
+5413|他们的关系有点儿暧昧。|Their relationship is a little ambiguous.
+5419|老人安详地睡着了。|The old man fell asleep peacefully.
+5423|按理他应该到了。|He should have arrived by now.
+5429|这块地中间凹下去了。|The ground sinks in the middle here.
+5430|他昨晚又熬夜了。|He stayed up late again last night.
+5431|他有点儿傲，不爱理人。|He is a bit proud and ignores people.
+5434|他八成不来了。|Most likely he isn't coming.
+5437|他总是巴结领导。|He is always sucking up to the boss.
+5438|他一巴掌拍在桌子上。|He slapped his palm on the table.
+5439|他把橘子皮扒了。|He peeled the orange.
+5441|他脸上有一道疤。|He has a scar on his face.
+5442|医生给他拔了一颗牙。|The dentist pulled out one of his teeth.
+5447|河上建了一座坝。|A dam was built on the river.
+5452|他做事太霸道了。|He is too overbearing in how he acts.
+5454|他把面包掰成两半。|He broke the bread in half.
+5463|这种行为败坏了公司的名声。|This behaviour ruined the company's reputation.
+5467|他用力扳动开关。|He pulled the switch hard.
+5472|过马路要走斑马线。|Use the zebra crossing to cross the road.
+5479|手机里有很多半导体。|There are many semiconductors in a phone.
+5481|这个圆的半径是五厘米。|The radius of this circle is five centimetres.
+5485|他在晚会上扮圣诞老人。|He dressed up as Santa at the party.
+5486|音乐伴我度过每一天。|Music keeps me company every day.
+5489|请把沙拉拌一下。|Please toss the salad.
+5490|他被石头绊了一下。|He tripped over a stone.
+5491|骄傲是进步的绊脚石。|Pride is an obstacle to progress.
+5493|他用绳子把箱子绑好。|He tied up the box with rope.
+5495|他体重一百五十磅。|He weighs 150 pounds.
+5496|他包庇了犯错的朋友。|He covered up for a friend who had done wrong.
+5498|这本书的内容包罗万象。|This book covers everything under the sun.
+5502|请帮我剥几个鸡蛋。|Please peel a few eggs for me.
+5503|妈妈煲了一锅鸡汤。|Mum slow-cooked a pot of chicken soup.
+5504|大家对他褒贬不一。|Opinions of him are mixed.
+5506|他有一张饱经沧桑的脸。|He has the face of someone who has been through a lot.
+5520|请报一下您的姓名。|Please give your name.
+5521|钱包丢了，快去报案。|Your wallet is gone, go and report it to the police.
+5529|豹跑得非常快。|Leopards run extremely fast.
+5537|他的出身很卑微。|He comes from a very humble background.
+5538|他背负着巨大的压力。|He carries enormous pressure.
+5543|广场上立着一座碑。|A monument stands in the square.
+5545|家里要常备一些药。|You should always keep some medicine at home.
+5548|双方签署了备忘录。|The two sides signed a memorandum.
+5549|球队正在积极备战。|The team is preparing hard for the match.
+5556|马在草原上奔驰。|Horses gallop across the grassland.
+5565|他直奔火车站。|He headed straight for the station.
+5570|别把神经绷得太紧。|Don't be so tense.
+5572|他的眼中迸发出喜悦。|Joy burst from his eyes.
+5573|孩子高兴得又蹦又跳。|The child jumped up and down with joy.
+5580|这件事不值得浪费笔墨。|This isn't worth wasting ink on.
+5590|两国消除了贸易壁垒。|The two countries removed trade barriers.
+5592|请避让救护车。|Please give way to ambulances.
+5599|他在学习编程。|He is learning programming.
+5610|盒子被压扁了。|The box was squashed flat.
+5617|做事要懂得变通。|You need to know how to adapt.
+5621|这是一台便携式电脑。|This is a portable computer.
+5625|真理越辩越明。|The more truth is debated, the clearer it becomes.
+5629|我们要辩证地看问题。|We should look at problems from both sides.
+5631|请标出重点。|Please mark the key points.
+5634|这里少了一个标点。|There is a punctuation mark missing here.
+5637|请注意路上的标识。|Please note the signs on the road.
+5648|他憋不住笑了出来。|He couldn't hold back his laughter.
+5659|昨天下了一场冰雹。|There was a hailstorm yesterday.
+5661|这只是问题的冰山一角。|This is only the tip of the iceberg.
+5662|东北的冬天是冰天雪地。|Winter in the north-east is a world of ice and snow.
+5663|甲、乙、丙三人一起去。|A, B and C are going together.
+5669|他们并肩走在雪地里。|They walked side by side in the snow.
+5672|请带上您的病历。|Please bring your medical records.
+5674|他拨了一个电话号码。|He dialled a phone number.
+5688|中国文化博大精深。|Chinese culture is broad and profound.
+5689|他是一位博学的教授。|He is a learned professor.
+5696|猫头鹰在夜里捕食。|Owls hunt at night.
+5698|鲸是哺乳动物。|Whales are mammals.
+5706|他投资了不动产。|He invested in real estate.
+5707|他们当中不乏优秀的人才。|There is no lack of talent among them.
+5712|我的中文不及你。|My Chinese is not as good as yours.
+5721|他不愧是冠军。|He truly deserves to be champion.
+5722|经理因管理不力被批评了。|The manager was criticised for poor management.
+5725|情况有点儿不妙。|Things don't look good.
+5731|参加的人不下一千。|No fewer than a thousand people took part.
+5733|你这样做太不像话了！|The way you behaved is outrageous!
+5734|他觉得自己是个不肖子孙。|He feels he is an unworthy descendant.
+5738|结果不言而喻。|The result speaks for itself.
+5739|老师不厌其烦地给我们讲解。|The teacher patiently explained it to us again and again.
+5745|对这个问题，他不予回答。|He refuses to answer this question.
+5747|他是个不折不扣的球迷。|He is a football fan through and through.
+5759|他是个有才干的年轻人。|He is a capable young man.
+5763|她把布裁成了两块。|She cut the cloth into two pieces.
+5765|裁缝给我做了一条裙子。|The tailor made me a skirt.
+5768|他们上山采药。|They went up the mountain to gather herbs.
+5775|这只狗腿残了，但很快乐。|This dog has a crippled leg but is happy.
+5781|他输得很惨。|He lost badly.
+5787|他脸色苍白。|His face is pale.
+5790|他买了一张头等舱的票。|He bought a first-class ticket.
+5796|士兵们每天早上操练。|The soldiers drill every morning.
+5811|他的衣服蹭上了油漆。|His clothes brushed against some paint.
+5814|这部电影的插曲很好听。|The songs in this film are lovely.
+5819|警方查获了一批假货。|The police seized a batch of fakes.
+5823|前面有个三岔路口。|There is a three-way junction ahead.
+5824|灯在一刹那全灭了。|All the lights went out in an instant.
+5827|这辆车用柴油。|This car runs on diesel.
+5828|牛奶里掺了水。|Water was mixed into the milk.
+5829|她搀着奶奶上楼。|She helped Grandma up the stairs by the arm.
+5830|一看到蛋糕我就馋了。|My mouth waters as soon as I see cake.
+5831|护士给他的手缠上了纱布。|The nurse wrapped gauze round his hand.
+5832|藤蔓缠绕着大树。|Vines wind around the big tree.
+5833|这套房子的产权归他。|The ownership of this flat is his.
+5835|这个城市有完整的汽车产业链。|This city has a complete car supply chain.
+5837|他在门前铲雪。|He is shovelling snow in front of the door.
+5838|老师阐释了这首诗的意思。|The teacher explained the meaning of this poem.
+5862|南方的春天很潮。|Spring in the south is damp.
+5863|潮水慢慢退了。|The tide slowly went out.
+5866|他扯了扯我的衣服。|He tugged at my clothes.
+5868|服务员把盘子撤走了。|The waiter cleared away the plates.
+5884|他找到了称心如意的工作。|He found a job he is completely happy with.
+5889|他三十岁就成家立业了。|He had a family and a career by thirty.
+5892|谢谢你成全我们。|Thank you for making it possible for us.
+5895|他成心气我。|He is annoying me on purpose.
+5897|病情呈好转的趋势。|The illness is showing signs of improvement.
+5902|我们公司承接装修工程。|Our company takes on decorating projects.
+5907|他用秤称了称鱼。|He weighed the fish on the scales.
+5919|老人行动迟缓。|The old man moves slowly.
+5922|请持票入场。|Please enter with your ticket.
+5923|今年的销量与去年持平。|This year's sales are level with last year's.
+5928|赤道附近天气很热。|It is very hot near the equator.
+5934|手机要充电了。|The phone needs charging.
+5938|我们的时间很充裕。|We have plenty of time.
+5950|爷爷很宠孙子。|Grandpa spoils his grandson.
+5952|老师抽查了几本作业。|The teacher checked a few homework books at random.
+5955|我们做了抽样调查。|We did a sample survey.
+5956|他们两家有仇。|There is bad blood between the two families.
+5959|这碗粥太稠了。|This porridge is too thick.
+5962|他们在筹钱盖学校。|They are raising money to build a school.
+5971|你瞅什么呢？|What are you looking at?
+5986|他望着窗外出神。|He was lost in thought looking out of the window.
+5992|运动员们准备出征奥运会。|The athletes are getting ready to go to the Olympics.
+5999|农民在田里锄草。|The farmer is hoeing weeds in the field.
+6000|商店的橱窗很漂亮。|The shop window is beautiful.
+6004|他处事很冷静。|He handles things calmly.
+6014|他把手揣在口袋里。|He keeps his hands in his pockets.
+6017|他一脚踹开了门。|He kicked the door open.
+6019|汽车在城市里穿梭。|Cars shuttle through the city.
+6022|有人在街上发传单。|Someone is handing out leaflets in the street.
+6029|他跑得直喘气。|He ran until he was gasping for breath.
+6035|他创下了新的纪录。|He set a new record.
+6040|柳枝垂到水面上。|The willow branches hang down to the water.
+6042|她给奶奶捶背。|She is gently pounding Grandma's back.
+6043|请递给我一把锤子。|Please hand me a hammer.
+6047|这里的人很淳朴。|The people here are simple and honest.
+6049|我真蠢，又忘了密码。|How stupid of me, I forgot the password again.
+6050|别用手指戳人。|Don't poke people with your finger.
+6052|他辞了工作去旅行。|He quit his job to go travelling.
+6059|冰箱上有很多磁铁。|There are many magnets on the fridge.
+6060|这是一只雌性大熊猫。|This is a female giant panda.
+6063|次品不能卖给顾客。|Faulty goods can't be sold to customers.
+6065|请按次序上车。|Please board in order.
+6066|钱是次要的，健康最重要。|Money is secondary; health matters most.
+6072|请赐教。|Please give me your advice.
+6074|汤里放点儿葱。|Put some spring onion in the soup.
+6078|花丛里有几只蝴蝶。|There are a few butterflies among the flowers.
+6080|我们凑钱买了礼物。|We chipped in to buy a present.
+6090|一只猫从房顶上窜了过去。|A cat darted across the roof.
+6093|花朵被暴雨摧残了。|The flowers were ravaged by the storm.
+6096|山上是一片翠绿的竹林。|There is an emerald bamboo forest on the hill.
+6097|很多动物无法在沙漠里存活。|Many animals cannot survive in the desert.
+6098|商店正在清理存货。|The shop is clearing its stock.
+6101|他冷得直搓手。|He was so cold that he kept rubbing his hands.
+6103|他从不害怕挫败。|He is never afraid of setbacks.
+6114|打那天起，他开始学中文。|From that day on, he started learning Chinese.
+6117|我跟你打赌他会来。|I bet you he'll come.
+6125|他一直在打喷嚏。|He keeps sneezing.
+6126|我在厨房给妈妈打下手。|I help Mum out in the kitchen.
+6127|他打消了辞职的念头。|He gave up the idea of resigning.
+6128|大不了从头再来。|At worst, we start over.
+6143|城市面貌大为改观。|The look of the city has greatly improved.
+6150|猫逮住了一只老鼠。|The cat caught a mouse.
+6153|这个明星代言了很多产品。|This star endorses many products.
+6160|出了事由我来担。|If anything goes wrong, I'll take the blame.
+6167|这种苹果的单价是五元。|The unit price of these apples is five yuan.
+6170|她胆量很大。|She has a lot of courage.
+6172|你真是个胆小鬼。|You are such a coward.
+6174|他挑着一担水上山。|He carried a load of water up the hill.
+6179|湖里是淡水。|The lake is fresh water.
+6180|他当机立断，报了警。|He made a quick decision and called the police.
+6188|他是一名党员。|He is a Party member.
+6205|他吓得倒退了几步。|He was so scared that he took a few steps back.
+6206|他的账号被盗了。|His account was hacked.
+6210|他没道别就走了。|He left without saying goodbye.
+6220|她弹起钢琴来得心应手。|She plays the piano with great ease.
+6221|他的进步得益于老师的帮助。|His progress is thanks to his teacher's help.
+6224|公司需要德才兼备的人。|The company needs people of both ability and character.
+6226|主角终于登场了。|The main character finally came on stage.
+6227|登山队成功登顶。|The climbing team reached the summit.
+6229|他用力蹬自行车。|He pedalled the bike hard.
+6231|妈妈瞪了他一眼。|Mum glared at him.
+6235|他最近情绪很低落。|He has been feeling down lately.
+6238|河边有一道长堤。|There is a long embankment by the river.
+6241|不要敌视别人。|Don't be hostile to others.
+6244|他用椅子抵住门。|He pushed a chair against the door.
+6267|会员人数逐年递增。|Membership is increasing year by year.
+6269|山路颠簸，我有点儿晕车。|The mountain road is bumpy and I feel carsick.
+6271|你不能颠倒黑白。|You can't twist right and wrong.
+6284|他在桌腿下垫了一张纸。|He put some paper under the table leg.
+6292|小狗叼着一只鞋。|The puppy has a shoe in its mouth.
+6293|花都凋谢了。|The flowers have all withered.
+6294|他用木头雕了一只鸟。|He carved a bird out of wood.
+6299|这首歌的调很高。|This song is in a high key.
+6303|爹，我回来了！|Dad, I'm back!
+6304|今天股票的跌幅很大。|Shares fell a lot today.
+6306|她把衣服叠好了。|She folded the clothes.
+6307|请来一碟花生。|A small plate of peanuts, please.
+6308|甲乙丙丁是中国传统的顺序。|Jia, yi, bing, ding is a traditional Chinese order.
+6310|别一直盯着手机。|Don't stare at your phone all the time.
+6318|他把画钉在墙上。|He nailed the picture to the wall.
+6352|他兜里有几块糖。|He has a few sweets in his pocket.
+6354|他冷得发抖。|He is shivering with cold.
+6355|这座山很陡。|This mountain is very steep.
+6357|他们斗了很多年。|They have been fighting for many years.
+6360|他在西安逗留了三天。|He stayed in Xi'an for three days.
+6364|他独自一人住在山里。|He lives alone in the mountains.
+6368|这是很好的儿童读物。|This is good reading for children.
+6370|我赌他会赢。|I bet he will win.
+6378|他和家里断绝了联系。|He broke off contact with his family.
+6380|他断然拒绝了我们。|He flatly refused us.
+6381|别断章取义。|Don't quote things out of context.
+6391|空气对流会产生风。|Convection of air produces wind.
+6392|跟他讲音乐是对牛弹琴。|Talking to him about music is casting pearls before swine.
+6395|解决问题要对症下药。|To solve a problem you need the right remedy.
+6397|我想兑一点儿美元。|I want to exchange some US dollars.
+6402|妈妈炖了牛肉。|Mum stewed some beef.
+6412|湖上有几只白鹅。|There are a few white geese on the lake.
+6413|我的信用卡额度不高。|My credit card limit is not high.
+6416|善与恶有时很难分清。|Good and evil are sometimes hard to tell apart.
+6422|听到噩耗，她哭了。|She cried on hearing the sad news.
+6424|他们夫妻很恩爱。|They are a loving couple.
+6429|他被打了一个耳光。|He got a slap in the face.
+6433|他坐在那儿发呆。|He is sitting there in a daze.
+6452|我全身乏力，可能发烧了。|I feel weak all over; I may have a fever.
+6454|他是公司的法人代表。|He is the company's legal representative.
+6458|法治社会要靠法律管理。|A society under the rule of law is governed by law.
+6460|船上升起了帆。|The boat raised its sail.
+6464|他睡觉时总是翻身。|He keeps turning over in his sleep.
+6472|这种鸟在北方繁衍后代。|These birds breed in the north.
+6473|他的工作非常繁杂。|His work is very complicated.
+6488|多运动会健康，反之会生病。|Exercise keeps you healthy; without it you get ill.
+6498|方圆十里没有商店。|There are no shops for miles around.
+6510|这个包是仿名牌的。|This bag is a copy of a famous brand.
+6511|他们用仿真技术做实验。|They use simulation in their experiments.
+6516|这种材料有放射性。|This material is radioactive.
+6523|他说自己见过飞碟。|He says he has seen a UFO.
+6524|森林里有各种飞禽走兽。|The forest has all kinds of birds and animals.
+6527|非工作人员不得入内。|Staff only.
+6528|他非但不生气，反而笑了。|Far from getting angry, he laughed.
+6536|这条旧规定已经废了。|This old rule has been scrapped.
+6564|他去给爷爷上坟。|He went to visit his grandfather's grave.
+6567|桌上有一些白色粉末。|There is some white powder on the table.
+6576|牛粪可以做肥料。|Cow dung can be used as fertiliser.
+6586|这座塔经历了百年的风吹雨打。|This tower has weathered a hundred years of wind and rain.
+6590|这条街成了一道风景线。|This street has become an attraction.
+6600|我想了解当地的风土人情。|I want to learn about the local customs.
+6602|他每天跑步，风雨无阻。|He runs every day, rain or shine.
+6609|你疯了吗？这么冷还游泳！|Are you crazy? Swimming in this cold!
+6615|每逢春节，全家团聚。|Every Spring Festival the whole family gets together.
+6616|妈妈在缝衣服。|Mum is sewing clothes.
+6620|这样的人才凤毛麟角。|Talent like this is extremely rare.
+6621|门缝里透出一点儿光。|A little light comes through the crack of the door.
+6622|寺庙里有一尊大佛。|There is a big Buddha in the temple.
+6624|他的看法很肤浅。|His view is superficial.
+6626|睡前她敷了一张面膜。|She put on a face mask before bed.
+6627|别敷衍我。|Don't fob me off.
+6629|他输了，但不服气。|He lost, but wouldn't accept it.
+6634|价格会随市场浮动。|Prices go up and down with the market.
+6644|从山顶可以俯视全城。|You can look down on the whole city from the hilltop.
+6650|他要负全部责任。|He bears full responsibility.
+6651|他每天负重跑五公里。|He runs five kilometres with weights every day.
+6652|信里附了一张照片。|A photo is enclosed with the letter.
+6657|他昨天赴京开会。|He went to Beijing yesterday for a meeting.
+6665|请保存一份副本。|Please keep a copy.
+6672|这种药不能空腹吃。|Don't take this medicine on an empty stomach.
+6676|我对他的看法有了改观。|My view of him has changed.
+6681|牛奶含有很多钙。|Milk contains a lot of calcium.
+6682|特价商品概不退换。|Sale goods cannot be returned.
+6686|河水干枯了。|The river has dried up.
+6690|路边有一根电线杆。|There is a telegraph pole by the road.
+6699|他们干劲十足。|They are full of drive.
+6704|院子里有一口大水缸。|There is a big water vat in the yard.
+6705|船已经进港了。|The ship has entered the harbour.
+6707|他用杠杆撬起了石头。|He raised the stone with a lever.
+6714|请问您有什么高见？|May I ask for your valued opinion?
+6724|他告了那家公司。|He sued that company.
+6731|他的手上起了一个疙瘩。|A lump came up on his hand.
+6733|先把东西搁在这儿吧。|Just put your things here for now.
+6739|奶奶教我唱歌谣。|Grandma taught me folk rhymes.
+6741|我的房间在阁楼上。|My room is in the attic.
+6745|他穿着一件格子衬衫。|He is wearing a checked shirt.
+6750|会上大家各抒己见。|Everyone gave their own views at the meeting.
+6755|这个项目由我跟进。|I'll follow up on this project.
+6758|报纸更正了错误。|The newspaper corrected the mistake.
+6759|春天是耕地的季节。|Spring is the season for ploughing.
+6761|他在教育领域耕耘了三十年。|He has worked hard in education for thirty years.
+6763|她哽咽着说不出话来。|She was choked with tears and couldn't speak.
+6768|他会拉弓射箭。|He can draw a bow and shoot arrows.
+6769|这是一所公办学校。|This is a state-run school.
+6787|他为国家立了大功。|He did his country a great service.
+6792|他做事太功利了。|He is too focused on personal gain.
+6794|他们队主攻左路。|Their team mainly attacks down the left.
+6798|对方的攻势很猛。|The other side's attack is fierce.
+6799|这条船可供十人乘坐。|This boat can carry ten people.
+6804|他供养着年老的父母。|He supports his elderly parents.
+6808|他恭敬地向老师问好。|He greeted the teacher respectfully.
+6810|猫拱起了背。|The cat arched its back.
+6811|中华人民共和国成立于1949年。|The People's Republic of China was founded in 1949.
+6817|他们勾着肩走了。|They walked off arm over shoulder.
+6819|他几笔就勾勒出一匹马。|He sketched a horse in a few strokes.
+6820|衣服挂在钩子上。|The clothes are hanging on the hook.
+6831|我姑且相信你一次。|I'll believe you this once.
+6838|米和小麦都是谷物。|Rice and wheat are both grains.
+6839|他买了一些股票，成了股东。|He bought some shares and became a shareholder.
+6845|这座大楼的骨架已经建好了。|The frame of the building is up.
+6849|这种胶水很快就会固化。|This glue hardens quickly.
+6851|这是当地固有的风俗。|This is a custom native to the area.
+6853|比赛因故取消。|The match was cancelled for certain reasons.
+6856|顾名思义，火锅是边煮边吃的。|As the name suggests, you cook hot pot as you eat it.
+6858|他雇了两个工人。|He hired two workers.
+6864|他的进步让人刮目相看。|His progress made people see him in a new light.
+6869|这个孩子真乖。|This child is so well behaved.
+6876|谢谢您的关切。|Thank you for your concern.
+6896|别把孩子惯坏了。|Don't spoil the child.
+6899|他往瓶子里灌水。|He is filling the bottle with water.
+6921|成功归于坚持。|Success is down to persistence.
+6922|这只龟活了一百岁。|This tortoise lived to a hundred.
+6924|请遵守公司的规章。|Please follow the company's rules.
+6928|他识破了对方的诡计。|He saw through his opponent's trick.
+6929|他不相信世上有鬼。|He doesn't believe in ghosts.
+6939|国务院发布了新的规定。|The State Council issued new regulations.
+6944|她把孩子裹在毯子里。|She wrapped the child in a blanket.
+6958|父母不过问他的工作。|His parents don't ask about his work.
+6979|他是个憨厚的人。|He is a simple, honest man.
+6982|我们收到了一封邀请函。|We received a letter of invitation.
+6984|这种动物生活在寒带。|This animal lives in the polar zone.
+6985|他们见面先寒暄了几句。|They exchanged a few pleasantries first.
+6986|她穿着汉服拍照。|She is having photos taken in traditional Han clothing.
+6987|他为公司立下了汗马功劳。|He made great contributions to the company.
+6989|学语言要夯实基础。|To learn a language you need a solid foundation.
+6999|他的歌声很豪迈。|His singing is bold and stirring.
+7002|喝了热水，我好受多了。|I feel much better after some hot water.
+7009|他从小就很好胜。|He has been competitive since childhood.
+7010|这台空调很耗电。|This air conditioner uses a lot of electricity.
+7015|他冷得往手上呵气。|He was so cold that he blew on his hands.
+7024|你从何处来？|Where have you come from?
+7026|这是何等的幸福！|What happiness this is!
+7029|我去过何止十次。|I've been far more than ten times.
+7030|他们一家人非常和睦。|Their family is very harmonious.
+7032|他们吵架后又和好了。|They argued and then made up.
+7040|桃子里有一个大核。|There is a big stone in a peach.
+7041|请核查一下数据。|Please check the data.
+7055|他被列入了黑名单。|He was put on the blacklist.
+7057|他一边走一边哼着歌。|He hummed as he walked.
+7058|太阳是一颗恒星。|The sun is a star.
+7060|他说话很横。|He speaks in a rude, aggressive way.
+7061|轰的一声，墙倒了。|With a crash, the wall fell down.
+7065|他把湿衣服烘干了。|He dried the wet clothes by the heat.
+7066|她喜欢在家烘焙。|She likes baking at home.
+7071|公司年底发红利。|The company pays a bonus at the end of the year.
+7078|妈妈在哄孩子睡觉。|Mum is coaxing the child to sleep.
+7080|他生气地吼了一声。|He roared with anger.
+7086|他的作品流传后世。|His works have been handed down to later generations.
+7093|他深深地呼了一口气。|He breathed out deeply.
+7097|寒风呼啸着。|The cold wind is howling.
+7100|最近天气忽冷忽热。|The weather keeps switching between hot and cold.
+7103|他胡乱吃了几口就走了。|He grabbed a few bites and left.
+7108|照片拍糊了。|The photo came out blurry.
+7111|妈妈总是护着弟弟。|Mum always protects my little brother.
+7115|树上长满了花蕾。|The tree is covered in buds.
+7118|打车去太贵，划不来。|A taxi is too expensive, it isn't worth it.
+7119|这个价格很划得来。|It's well worth it at this price.
+7145|销量环比增长了百分之五。|Sales rose five per cent on the previous month.
+7148|这件事先缓一缓吧。|Let's put this off for a while.
+7157|这块地荒了很多年。|This land has lain waste for years.
+7162|别慌，慢慢说。|Don't panic, take your time.
+7172|阳光晃得我睁不开眼。|The sun is so bright that I can't open my eyes.
+7175|小船在水上晃来晃去。|The little boat is rocking on the water.
+7178|球迷们挥舞着旗子。|The fans are waving flags.
+7182|比赛进行了三个回合。|The fight went three rounds.
+7192|大火毁了整座房子。|The fire destroyed the whole house.
+7205|他绘制了一张地图。|He drew a map.
+7207|她热得昏了过去。|She fainted from the heat.
+7209|她不吃荤，只吃素。|She eats no meat, only vegetables.
+7214|他豁出去了，决定试一试。|He threw caution to the wind and decided to try.
+7243|路上积了很多水。|A lot of water has collected on the road.
+7246|他积攒了一笔钱。|He saved up a sum of money.
+7249|政府加大了基建投资。|The government increased investment in infrastructure.
+7250|他成立了一个基金会。|He set up a foundation.
+7270|他的生日即国庆节那天。|His birthday is on National Day itself.
+7272|本规定即日起生效。|This rule takes effect from today.
+7273|他们即时回复了消息。|They replied to the message immediately.
+7275|学习不能急功近利。|You can't expect instant results from study.
+7280|别急于求成，慢慢来。|Don't rush for results, take it slowly.
+7282|他急中生智，想出了办法。|He thought quickly and found a way.
+7285|村里每周有一次集市。|There is a market in the village once a week.
+7286|我们需要集思广益。|We need to pool our ideas.
+7290|请填写你的籍贯。|Please fill in your place of origin.
+7293|费用以人数计。|The cost is worked out by the number of people.
+7297|我的记性不好。|I have a poor memory.
+7301|会后请写一份纪要。|Please write up the minutes after the meeting.
+7302|你最好忌烟忌酒。|You had better give up smoking and drinking.
+7303|他忌妒别人的成功。|He is jealous of others' success.
+7306|医生给他开了三剂药。|The doctor prescribed him three doses of medicine.
+7309|继上海之后，他又去了北京。|After Shanghai, he went on to Beijing.
+7313|人们在清明节祭祖。|People honour their ancestors at Qingming.
+7319|今天是开学暨颁奖典礼。|Today is the opening and prize-giving ceremony.
+7322|他很累，加之感冒，就没来。|He was tired and also had a cold, so he didn't come.
+7323|雨中夹杂着雪花。|There is snow mixed in with the rain.
+7324|用夹子把纸夹好。|Hold the papers together with a clip.
+7326|桌上摆满了美味佳肴。|The table is full of delicious dishes.
+7331|他从不谈自己的家世。|He never talks about his family background.
+7343|他驾着船出海了。|He sailed the boat out to sea.
+7352|多吃坚果对身体好。|Eating nuts is good for you.
+7366|他是老师兼作家。|He is a teacher and also a writer.
+7370|我早上煎了两个鸡蛋。|I fried two eggs this morning.
+7372|他拣了几个好的苹果。|He picked out a few good apples.
+7375|学校正在给学生减负。|Schools are reducing the burden on students.
+7378|市长为新桥剪彩。|The mayor cut the ribbon for the new bridge.
+7379|他负责剪辑视频。|He is in charge of editing the video.
+7383|他的语言很简练。|His language is concise.
+7388|他去过很多国家，见多识广。|He has been to many countries and knows a lot about the world.
+7390|他不是见利忘义的人。|He is not someone who puts profit before principle.
+7394|他写下了旅途中的见闻。|He wrote down what he saw and heard on the trip.
+7401|雨间歇地下着。|It is raining on and off.
+7403|他从不觉得自己的工作低贱。|He never feels that his job is lowly.
+7406|不要践踏草地。|Don't trample the grass.
+7407|油溅到了他的衣服上。|Oil splashed on his clothes.
+7411|这首诗写的是美丽的江山。|This poem is about the beautiful land.
+7412|条件不好，你先将就一下。|Conditions aren't great, please make do for now.
+7413|感冒了可以喝点儿姜汤。|Ginger tea is good for a cold.
+7414|我的手都冻僵了。|My hands are frozen stiff.
+7418|他是个讲理的人。|He is a reasonable person.
+7420|他得到了公司的奖赏。|He was rewarded by the company.
+7422|他用桨划船。|He rows the boat with oars.
+7428|这个软件的交互设计很好。|This software has good interaction design.
+7438|他心里悲喜交织。|He felt a mix of sadness and joy.
+7443|面包烤焦了。|The bread is burnt.
+7447|吃饭要慢慢嚼。|Chew your food slowly.
+7448|别抱侥幸心理。|Don't count on luck.
+7450|他把毛巾绞干了。|He wrung the towel dry.
+7453|请把咖啡搅一搅。|Please stir the coffee.
+7455|别忘了缴水费。|Don't forget to pay the water bill.
+7468|人人皆知他是好人。|Everyone knows he is a good man.
+7469|这个结果皆大欢喜。|Everyone is happy with this result.
+7480|他揭开了锅盖。|He lifted the lid off the pot.
+7485|我们是多年的老街坊。|We have been neighbours for many years.
+7489|吃东西要有节制。|Eat in moderation.
+7490|银行昨天被劫了。|The bank was robbed yesterday.
+7499|他把绳子截成两段。|He cut the rope into two pieces.
+7513|他和公司解约了。|He ended his contract with the company.
+7517|他把烟戒了。|He gave up smoking.
+7520|这条河是两国的国界。|This river is the border between the two countries.
+7528|他的脚抽筋了。|He got cramp in his foot.
+7530|请尽早回复。|Please reply as soon as possible.
+7537|你的帮助是锦上添花。|Your help makes a good thing even better.
+7542|这家公司进军了欧洲市场。|This company moved into the European market.
+7543|她是个积极进取的人。|She is a go-getter.
+7545|他没劲儿了。|He has no strength left.
+7547|他们晋级了决赛。|They made it to the final.
+7552|这种花的茎很长。|This flower has a long stem.
+7553|经他介绍，我们认识了。|We met through his introduction.
+7560|别惊动孩子。|Don't disturb the child.
+7566|孩子受到了惊吓。|The child had a fright.
+7571|他精于计算。|He is skilled at calculation.
+7572|晚会的节目精彩纷呈。|The show was full of brilliant acts.
+7574|这台机器的精度很高。|This machine is very precise.
+7591|鲸生活在海里。|Whales live in the sea.
+7592|别做井底之蛙，多出去看看。|Don't be a frog in a well; get out and see more.
+7594|士兵们在门口警戒。|Soldiers stand guard at the gate.
+7595|警犬找到了失踪的孩子。|The police dog found the missing child.
+7596|这个故事警示我们要诚实。|This story warns us to be honest.
+7599|他径直走进了办公室。|He walked straight into the office.
+7604|他竟忘了自己的生日。|He actually forgot his own birthday.
+7605|我敬您一杯。|I'd like to drink a toast to you.
+7611|我们应该敬畏自然。|We should respect nature.
+7623|妈妈揪了一下他的耳朵。|Mum tweaked his ear.
+7628|医生的职责是救死扶伤。|A doctor's duty is to save lives and heal the injured.
+7631|故事就此结束。|The story ends here.
+7635|一切准备就绪。|Everything is ready.
+7642|我们要居安思危。|We should think of danger in times of peace.
+7643|房价一直居高不下。|House prices have stayed high.
+7644|这个城市的经济居于全国前列。|This city's economy is among the strongest in the country.
+7648|多咀嚼有助于消化。|Chewing well helps digestion.
+7652|他举棋不定，不知道选哪个。|He hesitated, not knowing which to choose.
+7665|全世界都聚焦这场比赛。|The whole world is focused on this match.
+7668|他把羊圈起来了。|He penned in the sheep.
+7670|猪圈里有五头猪。|There are five pigs in the pigsty.
+7677|这种动物已经灭绝了。|This animal has become extinct.
+7679|这种鸟在这里绝迹了。|This bird has disappeared from here.
+7683|他脾气很倔。|He is stubborn.
+7687|两队的实力均很强。|Both teams are strong.
+7690|这个小伙子长得很俊。|This young man is good-looking.
+7708|他的父母很开明。|His parents are open-minded.
+7711|案件明天开庭。|The case comes to court tomorrow.
+7716|英雄们凯旋了。|The heroes have returned in triumph.
+7730|他扛着一袋米。|He is carrying a sack of rice on his shoulder.
+7736|这次考试考查听力和阅读。|This exam tests listening and reading.
+7741|他的头磕在桌子上了。|He knocked his head on the table.
+7742|鸡蛋壳很薄。|Eggshells are thin.
+7744|可不是，今天真冷。|Exactly, it's really cold today.
+7765|他恳切地请求我们帮忙。|He sincerely asked us for help.
+7767|小狗在啃骨头。|The puppy is gnawing a bone.
+7768|路上有一个大坑。|There is a big hole in the road.
+7771|航天员在空间站工作。|The astronauts work on the space station.
+7777|墙上有一个小孔。|There is a small hole in the wall.
+7785|别抠鼻子。|Don't pick your nose.
+7786|这个城市是重要的口岸。|This city is an important port.
+7793|他吹着口哨儿走了。|He walked off whistling.
+7795|“没问题”是他的口头禅。|"No problem" is his pet phrase.
+7804|这里的水资源快要枯竭了。|The water here is nearly used up.
+7805|花因为缺水枯萎了。|The flowers withered from lack of water.
+7809|他终于苦尽甘来。|His hard times are finally over.
+7812|这种茶有点儿苦涩。|This tea is a bit bitter.
+7820|大雨冲垮了桥。|The heavy rain washed away the bridge.
+7821|她挎着一个小包。|She has a small bag on her arm.
+7822|他一步跨过了小沟。|He stepped across the ditch in one stride.
+7823|这座桥的跨度很大。|This bridge has a long span.
+7835|谢谢你们的热情款待。|Thank you for your warm hospitality.
+7837|他买了一筐苹果。|He bought a basket of apples.
+7838|外面狂风大作。|A wild wind is blowing outside.
+7843|他父亲在矿上工作。|His father works at the mine.
+7846|照片放在木框里。|The photo is in a wooden frame.
+7849|我不会亏待你的。|I won't treat you badly.
+7850|他把旧报纸捆在一起。|He tied the old newspapers together.
+7853|他们要扩建学校。|They are going to enlarge the school.
+7854|图书馆扩充了藏书。|The library expanded its collection.
+7861|衣服的拉链坏了。|The zip on the jacket is broken.
+7866|停电了，他点了一支蜡。|The power went out, so he lit a candle.
+7879|他把工作都揽在自己身上。|He takes all the work on himself.
+7885|他饿得狼吞虎咽。|He was so hungry that he wolfed down his food.
+7887|他从河里捞出一只鞋。|He fished a shoe out of the river.
+7888|劳驾，让一下。|Excuse me, may I get past?
+7894|他总是发牢骚。|He is always grumbling.
+7902|今年南方又旱又涝。|The south has had both droughts and floods this year.
+7903|他每天练字，乐此不疲。|He practises calligraphy daily and never tires of it.
+7906|领带勒得他难受。|His tie is uncomfortably tight.
+7907|我不想成为别人的累赘。|I don't want to be a burden to others.
+7908|雷达发现了一架飞机。|The radar picked up a plane.
+7920|等机器冷却后再打开。|Wait for the machine to cool before opening it.
+7922|他愣了一下，没说话。|He froze for a moment and said nothing.
+7929|中国人讲究礼尚往来。|Chinese people value returning courtesies.
+7939|池塘里有几条鲤鱼。|There are a few carp in the pond.
+7945|这里是历代皇帝住的地方。|This is where emperors lived through the ages.
+7949|警方已经立案调查。|The police have opened a case.
+7958|每个选择都有利弊。|Every choice has pros and cons.
+7962|欢迎各位领导莅临指导。|We welcome our leaders for their visit and guidance.
+7963|这篇文章写得很连贯。|This article flows well.
+7964|他连连点头。|He nodded again and again.
+7969|请把照片连同表格一起交来。|Please hand in the photo along with the form.
+7983|这种石头可以炼铁。|Iron can be smelted from this rock.
+7985|他养成了良好的习惯。|He has formed good habits.
+7992|他修电脑真有两下子。|He really knows how to fix computers.
+7993|鸟展开了两翼。|The bird spread its wings.
+7998|很难量化一个人的能力。|It is hard to put a number on a person's ability.
+8011|工人们在烈日下工作。|The workers work under the scorching sun.
+8015|墙上裂了一条缝。|A crack has opened in the wall.
+8018|他拎着两袋水果。|He is carrying two bags of fruit.
+8019|房子临街，有点儿吵。|The house faces the street, so it's a bit noisy.
+8023|他是个吝啬的老板。|He is a stingy boss.
+8024|狗的鼻子很灵。|Dogs have a keen sense of smell.
+8031|大家静静地聆听音乐。|Everyone listened quietly to the music.
+8034|我利用零碎的时间背单词。|I use odd moments to learn words.
+8035|外面下着零星小雨。|There is scattered light rain outside.
+8046|他偷偷溜走了。|He sneaked away.
+8057|中国画有很多流派。|Chinese painting has many schools.
+8067|他每天早上遛狗。|He walks the dog every morning.
+8068|请关紧水龙头。|Please turn the tap off tightly.
+8069|爷爷的耳朵有点儿聋。|Grandpa is a little deaf.
+8075|妈妈搂着孩子。|Mum has her arms around the child.
+8081|森林里有很多鹿。|There are many deer in the forest.
+8086|早上草上有很多露珠。|There are many dewdrops on the grass in the morning.
+8089|他屡次失败，但从不放弃。|He failed time and again but never gave up.
+8091|他屡屡获奖。|He has won prizes again and again.
+8092|一缕阳光照进房间。|A ray of sunlight came into the room.
+8094|沙漠里有一片绿洲。|There is an oasis in the desert.
+8096|鱼在这里产卵。|The fish lay their eggs here.
+8099|他略懂一点儿法语。|He knows a little French.
+8101|他抡起锤子砸了下去。|He swung the hammer and brought it down.
+8108|奶奶说话有点儿啰唆。|Grandma goes on a bit when she talks.
+8111|电线裸露在外，很危险。|The wire is exposed, which is dangerous.
+8113|雕像是一个裸体的男人。|The statue is of a nude man.
+8116|新图书馆终于落成了。|The new library is finally finished.
+8119|我的脚都坐麻了。|My feet have gone numb from sitting.
+8120|这条裤子是麻的，很凉快。|These trousers are linen and very cool.
+8129|这是两码事。|These are two different matters.
+8130|他把书码得很整齐。|He stacked the books neatly.
+8134|他在实验室埋头苦干。|He works away quietly in the laboratory.
+8135|这座城市被埋葬在沙子下面。|This city lies buried under the sand.
+8139|别瞒着我。|Don't hide it from me.
+8142|河水漫过了小桥。|The river overflowed the little bridge.
+8160|他得了一枚金牌。|He won a gold medal.
+8162|网络是重要的传播媒介。|The internet is an important medium.
+8170|她在大学研究美学。|She studies aesthetics at university.
+8171|杭州享有“人间天堂”的美誉。|Hangzhou enjoys the fine name of "paradise on earth".
+8174|房间里太闷了，开开窗吧。|It's stuffy in here, let's open a window.
+8178|他一个人在家很闷。|He is bored at home by himself.
+8179|这道题我是蒙的。|I guessed the answer to this one.
+8182|雾蒙住了远处的山。|Fog covered the distant hills.
+8185|今晚的雨下得很猛。|It is raining fiercely tonight.
+8189|这是他梦寐以求的工作。|This is the job of his dreams.
+8190|他眯着眼睛笑。|He narrowed his eyes and smiled.
+8196|这个问题到现在还是个谜。|This question is still a mystery.
+8202|天上乌云密布。|The sky is covered with dark clouds.
+8210|老师勉励我们继续努力。|The teacher encouraged us to keep working hard.
+8212|她很腼腆，不爱说话。|She is shy and doesn't talk much.
+8218|春天，农民忙着种树苗。|In spring farmers are busy planting saplings.
+8223|他藐视一切困难。|He makes light of every difficulty.
+8224|山上有一座古庙。|There is an old temple on the mountain.
+8228|他用蔑视的眼光看着对手。|He looked at his opponent with contempt.
+8230|这里保存着很多古老的民居。|Many old houses are preserved here.
+8232|这是一起民事案件。|This is a civil case.
+8234|他在一家民营企业工作。|He works for a private company.
+8238|他这次考试的名次很高。|He ranked high in this exam.
+8250|清晨能听到鸟鸣。|You can hear birdsong in the early morning.
+8252|队长命他立刻回来。|The captain ordered him to come back at once.
+8255|手机屏幕上贴了一层膜。|There is a protective film on the phone screen.
+8257|新鞋把脚磨破了。|The new shoes rubbed my feet raw.
+8263|孩子们都喜欢魔法故事。|Children love stories about magic.
+8265|这座城市有一种特别的魔力。|This city has a special magic.
+8267|她在面包上抹了果酱。|She spread jam on the bread.
+8268|他的贡献不能被抹杀。|His contribution can't be written off.
+8272|我喜欢喝茉莉花茶。|I like jasmine tea.
+8277|写毛笔字要用墨。|You need ink for brush calligraphy.
+8282|他们在谋划一件大事。|They are planning something big.
+8287|他家有十亩地。|His family has ten mu of land.
+8288|他竖起了大拇指。|He gave a thumbs up.
+8295|他们沐浴在阳光下。|They are bathed in sunlight.
+8299|这是一座古墓。|This is an ancient tomb.
+8302|电影开始前，幕慢慢拉开了。|Before the film the curtain slowly opened.
+8310|失败乃成功之母。|Failure is the mother of success.
+8312|我喜欢吃奶酪。|I like cheese.
+8313|这种植物很耐寒。|This plant stands the cold well.
+8316|男方的父母也来了。|The groom's parents came too.
+8318|这样做是南辕北辙。|Doing this will take you further from your goal.
+8324|他的精神难能可贵。|His spirit is rare and admirable.
+8327|猫挠了我一下。|The cat scratched me.
+8328|他的话让我很恼火。|What he said really annoyed me.
+8339|心和肺都是内脏。|The heart and lungs are internal organs.
+8340|这块豆腐很嫩。|This tofu is very tender.
+8344|雨后的路很泥泞。|The road is muddy after the rain.
+8347|公司拟在上海开店。|The company plans to open a shop in Shanghai.
+8349|他们逆风前进。|They went forward against the wind.
+8351|骑车不能逆行。|Don't cycle against the traffic.
+8353|他救了一个溺水的孩子。|He saved a child from drowning.
+8354|公司公布了年报。|The company published its annual report.
+8356|这里的年均气温是十五度。|The average annual temperature here is fifteen degrees.
+8357|数年轮可以知道树的年龄。|You can tell a tree's age by counting its rings.
+8361|这种米煮出来很黏。|This rice is sticky when cooked.
+8362|他把狗撵了出去。|He chased the dog out.
+8365|他从小没有娘。|He has had no mother since he was small.
+8368|孩子尿床了。|The child wet the bed.
+8369|他捏着鼻子喝药。|He held his nose and drank the medicine.
+8371|请把毛巾拧干。|Please wring out the towel.
+8373|水蒸气凝结成了水珠。|The steam condensed into drops of water.
+8375|她凝视着远方。|She gazed into the distance.
+8376|请把瓶盖拧开。|Please twist off the bottle cap.
+8392|女方家里准备了婚礼。|The bride's family prepared the wedding.
+8396|请把车往前挪一点儿。|Please move the car forward a little.
+8400|小狗趴在地上睡觉。|The puppy is lying on its belly asleep.
+8410|他们在攀岩。|They are rock climbing.
+8415|法官判他无罪。|The judge found him not guilty.
+8419|孩子们盼着过年。|The children are looking forward to New Year.
+8422|秋天是吃螃蟹的季节。|Autumn is the season for eating crab.
+8423|这个孩子胖乎乎的，很可爱。|This child is chubby and cute.
+8425|小狗在院子里刨土。|The puppy is digging in the yard.
+8428|远处传来了炮声。|The sound of cannon came from far away.
+8431|这种药的配方是秘密。|The formula of this medicine is a secret.
+8433|他在电影里演配角。|He plays a supporting role in the film.
+8438|四川盆地气候湿润。|The Sichuan Basin has a humid climate.
+8442|院子里搭了一个棚。|A shed was put up in the yard.
+8445|他的心情非常澎湃。|He was surging with emotion.
+8453|他在院子里劈木头。|He is chopping wood in the yard.
+8454|这双鞋是皮革做的。|These shoes are made of leather.
+8457|中医认为甜食伤脾。|Chinese medicine holds that sweet food harms the spleen.
+8459|他摔了一跤，屁股很疼。|He fell and his bottom hurts.
+8464|这幅画挂偏了。|This picture is hung off centre.
+8465|奶奶偏爱最小的孙子。|Grandma favours her youngest grandson.
+8469|“河”字的偏旁是三点水。|The radical of 河 is the "three drops of water".
+8477|树叶漂浮在湖面上。|Leaves are floating on the lake.
+8478|我们去山里漂流了。|We went rafting in the mountains.
+8479|气球在空中飘浮。|The balloon is floating in the air.
+8482|“人”字的第一笔是撇。|The first stroke of 人 is a left-falling stroke.
+8484|他把几张照片拼接在一起。|He joined several photos together.
+8486|这里的土地很贫乏。|The land here is poor.
+8493|公司聘他当经理。|The company hired him as manager.
+8497|爷爷住在平房里。|Grandpa lives in a single-storey house.
+8505|这两条线是平行的。|These two lines are parallel.
+8513|我屏蔽了他的消息。|I blocked his messages.
+8518|这部电影颇受欢迎。|This film is rather popular.
+8526|老师破例让他进来了。|The teacher made an exception and let him in.
+8536|他会看乐谱。|He can read music.
+8539|奶奶沏了一壶茶。|Grandma made a pot of tea.
+8544|门上的漆还没干。|The paint on the door is not dry yet.
+8545|房间里一片漆黑。|The room is pitch dark.
+8546|这件事有点儿蹊跷。|There is something odd about this.
+8548|这是世界八大奇观之一。|This is one of the eight wonders of the world.
+8564|新机场明年启用。|The new airport opens next year.
+8569|大家起哄让他唱歌。|Everyone egged him on to sing.
+8581|你今天气色很好。|You look well today.
+8585|高山上气压很低。|Air pressure is low in high mountains.
+8587|他在投票时弃权了。|He abstained in the vote.
+8592|这家店卖厨房器具。|This shop sells kitchen utensils.
+8594|老板很器重他。|The boss thinks highly of him.
+8595|别掐花。|Don't pinch off the flowers.
+8596|鱼刺卡在他的喉咙里了。|A fish bone got stuck in his throat.
+8605|石头千姿百态，非常有趣。|The rocks come in every shape and are fascinating.
+8606|公司迁到了上海。|The company moved to Shanghai.
+8616|他抽了一支签。|He drew a lot.
+8620|他的前程很光明。|He has a bright future.
+8633|他潜入水底。|He dived to the bottom.
+8639|他用浅显的语言解释。|He explained it in simple language.
+8644|他喝水呛着了。|He choked on some water.
+8646|他说话带着北京腔。|He speaks with a Beijing accent.
+8659|烟很呛人。|The smoke makes you choke.
+8661|他看起来很憔悴。|He looks haggard.
+8664|他翘着腿坐着。|He is sitting with his legs crossed.
+8665|他用工具撬开了箱子。|He prised the box open with a tool.
+8667|我们经常切磋球技。|We often practise together to improve our game.
+8669|请切换到中文输入法。|Please switch to Chinese input.
+8670|这里的菜便宜且好吃。|The food here is cheap and tasty.
+8671|切记带护照。|Be sure to remember your passport.
+8672|开车切忌喝酒。|Never drink when driving.
+8675|他们过着惬意的生活。|They live a pleasant, relaxed life.
+8676|学习需要锲而不舍的精神。|Learning takes perseverance.
+8690|她琴棋书画样样精通。|She has mastered music, chess, calligraphy and painting.
+8692|爷爷一生勤俭。|Grandpa was hard-working and thrifty all his life.
+8702|请不要在这里倾倒垃圾。|Please don't dump rubbish here.
+8719|这种情境让我想起了童年。|This scene reminds me of my childhood.
+8720|他的要求合乎情理。|His request is reasonable.
+8723|他的情商很高。|He has high emotional intelligence.
+8727|这件事要请示经理。|We need to ask the manager about this.
+8734|双方应该求同存异。|Both sides should seek common ground and set aside differences.
+8738|价格在一百到两百的区间。|The price is in the range of one to two hundred.
+8739|区区小事，不用谢。|It's a trifle, no need to thank me.
+8746|爷爷喜欢听曲艺节目。|Grandpa likes traditional storytelling and singing shows.
+8747|这部电影取材于真实故事。|This film is based on a true story.
+8751|成功取决于努力。|Success depends on effort.
+8770|她完美地诠释了这个角色。|She interpreted the role perfectly.
+8771|他打了一套拳。|He went through a set of boxing moves.
+8780|这只狗瘸了一条腿。|This dog is lame in one leg.
+8788|别嚷，孩子在睡觉。|Don't shout, the child is sleeping.
+8790|请饶了我这一次。|Please forgive me this once.
+8794|走这条路要绕远儿。|This way is a detour.
+8795|别惹他生气。|Don't make him angry.
+8800|这款手机正在热销。|This phone is selling like hot cakes.
+8822|他曾任校长。|He once served as headmaster.
+8828|我们的工作任重道远。|We have a long and hard road ahead.
+8836|这是全队的荣耀。|This is an honour for the whole team.
+8838|她的容貌一点儿没变。|Her looks haven't changed at all.
+8845|太阳一出来，雪就融了。|The snow melted as soon as the sun came out.
+8847|公司正在融资。|The company is raising funds.
+8850|他揉了揉眼睛。|He rubbed his eyes.
+8851|观众听得如痴如醉。|The audience was spellbound.
+8865|喝点儿水润润嗓子。|Drink some water to soothe your throat.
+8866|若有问题，请联系我。|If you have any problems, please contact me.
+8870|写作是我的弱项。|Writing is my weak point.
+8871|他撒开手，气球飞走了。|He let go and the balloon flew away.
+8873|我们来赛跑吧！|Let's have a race!
+8875|新赛季下个月开始。|The new season starts next month.
+8881|书散落在地上。|Books are scattered on the floor.
+8891|请用扫帚扫扫地。|Please sweep the floor with a broom.
+8894|禁止杀害野生动物。|Killing wild animals is forbidden.
+8898|窗帘是用白纱做的。|The curtains are made of white gauze.
+8900|他把面粉筛了一遍。|He sifted the flour.
+8901|医院为老人做了癌症筛查。|The hospital screened elderly people for cancer.
+8909|她心地很善。|She is kind-hearted.
+8921|他看到了新的商机。|He saw a new business opportunity.
+8923|这件事需要大家商议。|We all need to discuss this.
+8924|这是一架商用飞机。|This is a commercial aircraft.
+8925|老板很赏识他的才能。|The boss appreciates his talent.
+8926|上半场他们领先一分。|They led by one point in the first half.
+8928|大气的上层非常冷。|The upper layer of the atmosphere is very cold.
+8938|电梯正在上行。|The lift is going up.
+8943|时间尚早。|It is still early.
+8944|大人尚且做不到，何况孩子？|Even adults can't do it, let alone children.
+8946|请帮我捎一封信。|Please take a letter for me.
+8952|裁判吹响了哨子。|The referee blew the whistle.
+8955|筷子折了。|The chopstick snapped.
+8956|公司在北京设了办事处。|The company set up an office in Beijing.
+8962|他涉猎很多领域。|He has dabbled in many fields.
+8967|他向学校提出了申诉。|He lodged an appeal with the school.
+8976|病人痛苦地呻吟着。|The patient is groaning in pain.
+8983|我忘不了你们的深情厚谊。|I won't forget your deep friendship.
+8993|文件还在审。|The document is still being reviewed.
+9002|人有两个肾。|People have two kidneys.
+9003|水从墙里渗出来。|Water is seeping out of the wall.
+9015|多年不用，我的英语生疏了。|My English is rusty after years without use.
+9023|这次活动声势很大。|This campaign made a big impact.
+9034|新疆盛产葡萄。|Xinjiang produces a lot of grapes.
+9039|感谢您的盛情邀请。|Thank you for your kind invitation.
+9040|盛夏的北京非常热。|Beijing is very hot in midsummer.
+9042|他们举行了一场盛宴。|They held a grand banquet.
+9043|科学家研究了恐龙的尸体化石。|Scientists studied the fossil remains of a dinosaur.
+9051|一艘渔船在海上失事了。|A fishing boat was wrecked at sea.
+9052|他酒后失态了。|He forgot his manners after drinking.
+9062|这里能施展你的才华。|You can use your talents here.
+9063|这片湿地有很多鸟。|This wetland has many birds.
+9086|他踩到了狗屎。|He stepped in dog mess.
+9093|他的故事感动了世人。|His story moved the world.
+9095|这家公司的市值很高。|This company has a high market value.
+9143|他们付了房子的首付。|They paid the deposit on the flat.
+9148|老师的夸奖让他受宠若惊。|He was overwhelmed by the teacher's praise.
+9149|他受挫后重新站了起来。|He got back up after a setback.
+9159|这么热的天出门真受罪。|Going out in this heat is torture.
+9165|她在梳头发。|She is combing her hair.
+9169|他舒展了一下身体。|He stretched his body.
+9174|他们渐渐疏远了。|They gradually grew apart.
+9177|他把手表赎了回来。|He redeemed his watch.
+9178|你的属相是什么？|What is your zodiac animal?
+9180|他的成绩在班里数一数二。|His grades are among the best in the class.
+9183|面对困难，他束手无策。|He was helpless in the face of the problem.
+9192|孩子们在院子里玩耍。|The children are playing in the yard.
+9196|这个小镇渐渐衰落了。|This small town gradually declined.
+9200|他甩了甩手上的水。|He shook the water off his hands.
+9201|他率队参加比赛。|He led the team in the competition.
+9202|他把马拴在树上。|He tied the horse to a tree.
+9203|冬天吃涮羊肉很舒服。|Mutton hot pot is lovely in winter.
+9209|草地上有一层霜。|There is a layer of frost on the grass.
+9210|喝一杯冰水，真爽！|A glass of iced water, how refreshing!
+9212|这个市场卖水产。|This market sells seafood.
+9213|水滴石穿，坚持就会成功。|Dripping water wears through stone; keep at it and you'll succeed.
+9219|种树可以保持水土。|Planting trees conserves soil and water.
+9245|这条围巾是丝的。|This scarf is silk.
+9258|他把信撕了。|He tore up the letter.
+9260|朋友们从四方赶来。|Friends came from all directions.
+9262|这里的公路四通八达。|The roads here lead everywhere.
+9263|游泳能锻炼四肢。|Swimming exercises the arms and legs.
+9264|山里有一座古寺。|There is an old temple in the mountains.
+9271|他们肆无忌惮地大声说笑。|They talked and laughed loudly without restraint.
+9274|考试前不能松懈。|You can't slack off before the exam.
+9275|别怂恿他逃课。|Don't encourage him to skip class.
+9276|他耸了耸肩。|He shrugged.
+9284|这种点心又酥又甜。|This pastry is flaky and sweet.
+9285|每个地方都有自己的习俗。|Every place has its own customs.
+9286|番茄俗称西红柿。|The tomato is commonly called xihongshi.
+9287|俗话说，熟能生巧。|As the saying goes, practice makes perfect.
+9293|他们决定诉诸法律。|They decided to go to law.
+9294|她只吃素。|She eats only vegetarian food.
+9299|菜里放点儿蒜更香。|A little garlic makes the dish tastier.
+9302|你说话算数吗？|Do you keep your word?
+9313|毛衣洗后缩水了。|The jumper shrank in the wash.
+9326|老房子塌了。|The old house collapsed.
+9327|他踏上了回家的路。|He set off on the way home.
+9328|她怀了双胞胎。|She is expecting twins.
+9334|他从不贪小便宜。|He never tries to get petty gains.
+9335|这只猫很贪吃。|This cat is greedy.
+9338|他把地图摊在桌上。|He spread the map out on the table.
+9339|他累得瘫在沙发上。|He was so tired that he collapsed on the sofa.
+9341|他是体坛明星。|He is a star of the sports world.
+9343|他咳嗽有痰。|He has a cough with phlegm.
+9349|他坦言自己很紧张。|He admitted that he was nervous.
+9352|他们用炭烤肉。|They grill meat over charcoal.
+9353|他探出头看了看。|He put his head out and had a look.
+9360|今天有四堂课。|There are four classes today.
+9363|他脸上淌着汗。|Sweat was running down his face.
+9364|这顿饭是我掏腰包的。|I paid for this meal out of my own pocket.
+9372|他在旧货市场淘到了好东西。|He found good things at the flea market.
+9373|这个孩子很讨人喜欢。|This child is very likeable.
+9376|特此通知。|Notice is hereby given.
+9383|请腾出一个座位。|Please free up a seat.
+9388|写文章前先写提纲。|Write an outline before you write the article.
+9389|他从没提及过这件事。|He has never mentioned it.
+9395|小说是一种文学体裁。|The novel is a literary genre.
+9400|她的体态很优美。|She has a graceful figure.
+9404|他把胡子剃了。|He shaved off his beard.
+9405|他是替补队员。|He is a substitute player.
+9408|猫是老鼠的天敌。|Cats are the natural enemies of mice.
+9413|天花板上有一盏大灯。|There is a big lamp on the ceiling.
+9415|老人们享受着天伦之乐。|The old couple enjoy the happiness of family life.
+9424|农民在田间工作。|The farmers are working in the fields.
+9425|春天的田野一片绿色。|The fields are green in spring.
+9426|他向往田园生活。|He longs for country life.
+9431|小猫在舔牛奶。|The kitten is lapping milk.
+9434|他说话很有条理。|He speaks in an orderly way.
+9438|音乐可以调剂生活。|Music can add variety to life.
+9444|他用棍子把灯笼挑起来。|He raised the lantern on a stick.
+9445|别挑拨我们的关系。|Don't stir up trouble between us.
+9454|这扇门是铁做的。|This door is made of iron.
+9456|湖中间有一个亭子。|There is a pavilion in the middle of the lake.
+9462|松树又高又挺拔。|The pine trees are tall and straight.
+9475|今年收入同比增长一成。|Income rose ten per cent on last year.
+9482|感谢各位同仁的支持。|Thank you, colleagues, for your support.
+9488|他把窗户纸捅破了。|He poked a hole in the paper window.
+9489|他把画放进一个纸筒里。|He put the painting in a paper tube.
+9498|公司在电视上投放了广告。|The company ran adverts on TV.
+9504|他投掷的标枪很远。|He threw the javelin a long way.
+9508|墙上有一块凸出来了。|One part of the wall sticks out.
+9510|他的头顶有点儿秃。|He is a little bald on top.
+9514|这座楼在这里显得很突兀。|This building looks out of place here.
+9518|他的努力是徒劳的。|His efforts were in vain.
+9519|出门前要涂防晒霜。|Put on sunscreen before you go out.
+9522|大家都在吐槽这个设计。|Everyone is complaining about this design.
+9531|这只是我的推论。|This is only my inference.
+9538|不练习就会退步。|If you don't practise, you'll slip back.
+9539|鸡的翅膀已经退化了。|Chickens' wings have degenerated.
+9545|他吞吞吐吐，不肯说实话。|He hemmed and hawed and wouldn't tell the truth.
+9546|这个动作能锻炼臀部。|This movement exercises the buttocks.
+9547|他用手托着下巴。|He rested his chin in his hand.
+9557|马驮着货物上山。|The horse carried the goods up the mountain.
+9558|这样做不妥。|This is not appropriate.
+9562|地球的轨道是椭圆形的。|The Earth's orbit is an ellipse.
+9565|这种行为遭人唾弃。|People despise this kind of behaviour.
+9569|房顶上的瓦掉了一块。|A tile fell off the roof.
+9579|她性格外向。|She has an outgoing personality.
+9582|别只看外在。|Don't judge only by appearances.
+9584|这种药是小药丸。|This medicine comes as small pills.
+9585|我点了一碗丸子汤。|I ordered a bowl of meatball soup.
+9594|他们挽着手散步。|They are strolling arm in arm.
+9607|唐朝是中国历史上强大的王朝。|The Tang was a powerful dynasty in Chinese history.
+9616|这家店的生意很旺。|This shop is doing very good business.
+9625|他在村里很有威望。|He is well respected in the village.
+9627|他对我微微一笑，露出一丝微笑。|He gave me a slight smile.
+9633|土里有很多微生物。|There are many microorganisms in soil.
+9634|她微微点了点头。|She nodded slightly.
+9640|很多人在围观。|Many people stood around watching.
+9642|他唯一的爱好是看书。|Reading is his only hobby.
+9645|消费者要学会维权。|Consumers should learn to defend their rights.
+9664|天空一片蔚蓝。|The sky is azure blue.
+9667|沙漠里昼夜温差很大。|There is a big day-night temperature difference in the desert.
+9675|他学的是文科。|He studied the humanities.
+9682|妈妈吻了一下孩子。|Mum kissed the child.
+9685|请站稳扶好。|Please stand firmly and hold on.
+9692|树上有一个鸟窝。|There is a bird's nest in the tree.
+9693|老虎卧在石头上。|The tiger is lying on a rock.
+9697|不要污蔑别人。|Don't slander others.
+9699|他被人诬陷了。|He was framed.
+9705|他的行为太无耻了。|His behaviour is shameless.
+9706|这件事让我无从说起。|I don't know where to begin on this.
+9708|听了这个故事，他无动于衷。|He was unmoved by the story.
+9716|健康是无价之宝。|Health is a priceless treasure.
+9720|他是个无赖。|He is a scoundrel.
+9741|同学们来自五湖四海。|The students come from all over.
+9744|我喜欢看武侠小说。|I like reading martial arts novels.
+9747|他捂着耳朵。|He is covering his ears.
+9748|她跳的是民族舞。|She dances folk dance.
+9749|请勿吸烟。|No smoking, please.
+9753|这个项目花了很多物力。|This project took a lot of resources.
+9755|这家店的东西物美价廉。|The things here are good and cheap.
+9756|公司在物色新经理。|The company is looking for a new manager.
+9764|吸毒会毁掉一个人的生活。|Drug abuse can ruin a person's life.
+9769|不要奚落别人的失败。|Don't mock other people's failures.
+9770|这碗粥太稀了。|This porridge is too thin.
+9775|他的问题很犀利。|His questions are sharp.
+9776|用锡纸把鱼包起来烤。|Wrap the fish in foil and bake it.
+9777|小溪里有很多小鱼。|There are many little fish in the stream.
+9783|他们入席吃饭。|They took their seats for the meal.
+9786|请用冷水洗涤这件衣服。|Please wash this garment in cold water.
+9794|相声是大家喜闻乐见的节目。|Comic dialogue is a show everybody enjoys.
+9799|我对虾过敏。|I'm allergic to prawns.
+9800|别瞎说。|Don't talk nonsense.
+9804|狭义上，这个词只指汉族。|In the narrow sense, this word refers only to the Han.
+9807|这不在我们的辖区。|This is not in our district.
+9808|他下半场进了两个球。|He scored twice in the second half.
+9810|公司下达了新任务。|The company handed down a new task.
+9820|这部电梯下行。|This lift is going down.
+9832|风掀起了她的帽子。|The wind lifted her hat.
+9837|别说闲话了，快工作吧。|Stop gossiping and get to work.
+9839|小提琴有四根弦。|A violin has four strings.
+9847|他用显微镜看细胞。|He looks at cells under a microscope.
+9849|这是一种显性特征。|This is a dominant trait.
+9851|这是一段鲜为人知的历史。|This is a little-known piece of history.
+9858|车陷在泥里了。|The car got stuck in the mud.
+9859|他说有人陷害他。|He says someone framed him.
+9861|你喜欢什么馅的饺子？|What filling do you like in dumplings?
+9862|学生给老师献了花。|The students presented flowers to the teacher.
+9868|他们的看法很相近。|Their views are similar.
+9876|戒指上镶着一颗宝石。|A gem is set in the ring.
+9880|会员可享八折优惠。|Members enjoy twenty per cent off.
+9888|他家在一条小巷里。|His home is in a small lane.
+9889|他的相貌很普通。|He is ordinary-looking.
+9892|他在削苹果皮。|He is peeling an apple.
+9893|他的气已经消了。|His anger has passed.
+9898|这批货已经销往国外。|These goods have been sold abroad.
+9901|他太嚣张了。|He is too arrogant.
+9902|这点儿工作对他来说是小菜一碟。|This bit of work is a piece of cake for him.
+9921|他不信邪，非要试一试。|He refuses to be put off and insists on trying.
+9926|水管泄水了。|The pipe is leaking water.
+9931|河水奔腾，一泻千里。|The river rushes on for miles.
+9932|工人们在卸货。|The workers are unloading goods.
+9933|校长下个月卸任。|The headmaster steps down next month.
+9934|我卸载了那个游戏。|I uninstalled that game.
+9935|他谢绝了我们的礼物。|He politely declined our gift.
+9940|他心甘情愿帮助别人。|He helps others willingly.
+9961|祝大家新春快乐！|Happy New Year, everyone!
+9973|祝您生意兴隆！|May your business prosper!
+9974|这个行业正在兴盛起来。|This industry is starting to flourish.
+9976|他们住在五星级酒店。|They are staying at a five-star hotel.
+9981|这条鱼有点儿腥。|This fish smells a bit fishy.
+9983|这是一起刑事案件。|This is a criminal case.
+9985|地球是一颗行星。|The Earth is a planet.
+9997|她唱歌的声音很性感。|Her singing voice is sexy.
+10001|这只狗很凶。|This dog is fierce.
+10006|警察抓到了凶手。|The police caught the murderer.
+10013|雄性孔雀的尾巴很漂亮。|The male peacock has a beautiful tail.
+10022|他为自己的行为感到羞耻。|He is ashamed of what he did.
+10028|她在手帕上绣了一朵花。|She embroidered a flower on the handkerchief.
+10029|刀已经锈了。|The knife has gone rusty.
+10030|小狗嗅了嗅我的手。|The puppy sniffed my hand.
+10032|入内须戴口罩。|Masks must be worn inside.
+10033|请阅读考试须知。|Please read the exam instructions.
+10034|他做了坏事，心里很虚。|He did something wrong and feels guilty.
+10043|这里不许停车。|No parking here.
+10044|孩子对着蛋糕许愿。|The child made a wish over the cake.
+10046|他为这本书写了序。|He wrote the preface to this book.
+10047|请按序列号排好。|Please arrange them by serial number.
+10049|这本书的序言很短。|The preface to this book is short.
+10050|这个地区以畜牧业为主。|This area lives mainly by raising animals.
+10052|他续了一年的合同。|He renewed his contract for a year.
+10053|这辆电动车的续航很长。|This electric car has a long range.
+10064|他说得太玄了，我不信。|What he says is too far-fetched; I don't believe it.
+10066|一盏灯悬在桌子上方。|A lamp hangs above the table.
+10078|公司削减了开支。|The company cut its spending.
+10082|他很有学识。|He is very knowledgeable.
+10092|墙被烟熏黑了。|The wall was blackened by smoke.
+10094|会议在五月中旬举行。|The meeting is in mid-May.
+10095|他四处寻人帮忙。|He looked everywhere for someone to help.
+10098|乐队正在全国巡回演出。|The band is touring the country.
+10100|护士在巡视病房。|The nurse is making her rounds.
+10102|老师训了他一顿。|The teacher told him off.
+10103|火势非常迅猛。|The fire spread very fast.
+10104|他在驯一匹马。|He is taming a horse.
+10110|工人受到老板的压榨。|The workers are exploited by the boss.
+10112|他的表演是压轴节目。|His act is the grand finale.
+10113|他把房子押给了银行。|He mortgaged the house to the bank.
+10115|树枝上长出了新芽。|New buds have come out on the branches.
+10116|他的嗓子哑了。|He has lost his voice.
+10117|教育孩子不能揠苗助长。|You can't force children to grow too fast.
+10122|会议延到下周了。|The meeting has been put off to next week.
+10135|他们沿用了旧的方法。|They kept using the old method.
+10136|在传说里，阎王管理地狱。|In legend, King Yama rules the underworld.
+10138|这样做是掩耳盗铃。|Doing this is only fooling yourself.
+10157|我厌恶说谎的人。|I detest people who lie.
+10158|他咽了一口水。|He swallowed a mouthful of water.
+10160|医生给他验了血。|The doctor tested his blood.
+10164|他扬起了头。|He raised his head.
+10165|元旦是阳历一月一日。|New Year's Day is January 1 in the solar calendar.
+10172|他感谢父母的养育。|He is grateful to his parents for raising him.
+10177|我们特邀他来演讲。|We specially invited him to give a talk.
+10178|这里以前是一座砖窑。|There used to be a brick kiln here.
+10201|我们去吃夜宵吧。|Let's go for a late-night snack.
+10205|请把文件一并寄来。|Please send all the documents together.
+10218|骑车上班又省钱又健身，一举两得。|Cycling to work saves money and keeps you fit: two birds, one stone.
+10248|她换了一身干净的衣裳。|She changed into clean clothes.
+10250|依我看，他是对的。|In my view, he is right.
+10253|藤依附在墙上生长。|The vine grows clinging to the wall.
+10259|这是一座宜居的城市。|This is a pleasant city to live in.
+10260|这里气候宜人。|The climate here is pleasant.
+10264|检查一下，不要遗漏什么。|Check that nothing has been left out.
+10276|由来久矣。|It has long been so.
+10277|他倚着门站着。|He stood leaning on the door.
+10278|亿万观众观看了比赛。|Hundreds of millions of viewers watched the match.
+10280|这件事下次再议。|Let's discuss this next time.
+10284|他是老师，亦是朋友。|He is a teacher and also a friend.
+10287|他和异性说话会害羞。|He is shy talking to the opposite sex.
+10292|他把这本书译成了英文。|He translated this book into English.
+10302|水从杯子里溢出来了。|Water overflowed from the cup.
+10305|发展农业要因地制宜。|Farming should suit local conditions.
+10308|今天是阴历初一。|Today is the first of the lunar month.
+10315|感谢您的引荐。|Thank you for the introduction.
+10324|他的话里隐含着不满。|There is hidden dissatisfaction in his words.
+10331|他玩游戏上瘾了。|He is addicted to games.
+10336|这是一个英明的决定。|This was a wise decision.
+10338|鹰在天空中飞。|An eagle is flying in the sky.
+10340|他迎面走来。|He came walking towards me.
+10344|学校不是营利机构。|A school is not a profit-making body.
+10349|我叫了他一声，他没应。|I called him, but he didn't answer.
+10362|人群涌向门口。|The crowd surged towards the door.
+10379|墙上的油漆还没干。|The paint on the wall is still wet.
+10387|他工作起来有条不紊。|He works in a methodical way.
+10397|河底有很多淤泥。|There is a lot of silt on the river bed.
+10398|他有五十余本书。|He has over fifty books.
+10406|这种想法很愚昧。|This way of thinking is ignorant.
+10414|这个手镯是玉做的。|This bracelet is made of jade.
+10432|雪愈下愈大。|The snow is getting heavier and heavier.
+10434|夜深了，天气愈加寒冷。|As the night went on it grew even colder.
+10436|他冤得很，什么也没做。|He has been wronged; he did nothing.
+10441|这个科技园区很大。|This technology park is very big.
+10456|这件事不能怨他。|You can't blame him for this.
+10461|子曰：“学而时习之。”|The Master said: "Learn, and practise it often."
+10464|他看不懂乐谱。|He can't read music.
+10467|图书馆里有阅览室。|There is a reading room in the library.
+10472|他忙得晕头转向。|He is so busy that his head is spinning.
+10476|将军在后方运筹帷幄。|The general plans the campaign from the rear.
+10485|他把衬衫熨平了。|He ironed the shirt.
+10489|石头砸到了他的脚。|A stone hit his foot.
+10490|他们在路边栽了很多树。|They planted many trees along the road.
+10492|他被人栽赃了。|Someone planted evidence on him.
+10493|过年前，村里会宰一头猪。|Before New Year the village slaughters a pig.
+10495|希望你再接再厉。|I hope you keep up the good work.
+10497|第一次做，出错在所难免。|Mistakes are unavoidable the first time.
+10500|他攒钱买了一辆车。|He saved up and bought a car.
+10501|商店暂不营业。|The shop is closed for now.
+10502|我们暂且休息一下。|Let's rest for the time being.
+10509|他被葬在家乡。|He was buried in his home town.
+10512|要去掉文化中的糟粕。|We should drop what is bad in a culture.
+10513|别糟蹋粮食。|Don't waste food.
+10514|他们在墙上凿了一个洞。|They chiselled a hole in the wall.
+10517|这种枣又大又甜。|These dates are big and sweet.
+10518|灶上煮着汤。|Soup is cooking on the stove.
+10523|我看到一则新闻。|I saw a news item.
+10526|小心有贼。|Watch out for thieves.
+10529|今年经济增速放缓。|Economic growth slowed this year.
+10534|杯子里还有茶渣。|There are still tea dregs in the cup.
+10535|他拉下了电闸。|He pulled down the switch.
+10540|我榨了一杯橙汁。|I squeezed a glass of orange juice.
+10541|请写一篇论文摘要。|Please write an abstract of the paper.
+10542|他还清了所有的债。|He paid off all his debts.
+10546|他的手上沾了油。|He has oil on his hands.
+10549|故事里，英雄斩了一条龙。|In the story the hero slew a dragon.
+10550|他斩钉截铁地说不行。|He said a firm no.
+10551|桌上有一盏灯。|There is a lamp on the table.
+10553|他辗转多地，终于回家了。|After passing through many places he finally got home.
+10564|饺子要蘸醋吃。|You dip dumplings in vinegar.
+10570|今年房价涨幅不大。|House prices haven't risen much this year.
+10571|他为公司掌舵多年。|He steered the company for many years.
+10574|我吃得太多，肚子很胀。|I ate too much and feel bloated.
+10575|他气得脸都涨红了。|He was so angry that his face went red.
+10580|政府正在招商引资。|The government is seeking investment.
+10596|他用布把电视罩起来。|He covered the TV with a cloth.
+10599|云遮住了太阳。|Clouds covered the sun.
+10623|她枕着我的胳膊睡着了。|She fell asleep with her head on my arm.
+10631|雷声震得窗户直响。|The thunder made the windows shake.
+10632|股市最近在震荡。|The stock market has been volatile lately.
+10637|遇到危险要保持镇静。|Stay calm in the face of danger.
+10638|正月十五是元宵节。|The 15th of the first lunar month is the Lantern Festival.
+10639|他们为这件事争辩了很久。|They argued over it for a long time.
+10645|人们争相购买新手机。|People are rushing to buy the new phone.
+10647|政府向他征了税。|The government taxed him.
+10653|妈妈在蒸包子。|Mum is steaming buns.
+10654|水很快就蒸发了。|The water soon evaporated.
+10665|他一身正气。|He is a man of integrity.
+10674|我们为之骄傲。|We are proud of it.
+10676|他买了一个手机支架。|He bought a phone stand.
+10687|知足常乐，不要想太多。|Be content with what you have, and don't overthink.
+10689|奶奶给我织了一件毛衣。|Grandma knitted me a jumper.
+10700|重庆是一个直辖市。|Chongqing is a municipality directly under the central government.
+10704|他的职称是教授。|His title is professor.
+10709|现在很少人用纸币。|Few people use banknotes now.
+10710|计划不能只是纸上谈兵。|A plan can't be just talk on paper.
+10726|他从小就有远大的志向。|He has had big ambitions since childhood.
+10738|他致信感谢老师。|He wrote a letter to thank his teacher.
+10749|他新置了一套家具。|He bought a new set of furniture.
+10750|他的声音还很稚嫩。|His voice is still childish.
+10754|十九世纪中叶，这里很繁荣。|This place prospered in the mid-19th century.
+10758|我忠告你不要这样做。|I advise you not to do this.
+10763|这是一台自助服务终端。|This is a self-service terminal.
+10764|他的终极目标是冠军。|His ultimate goal is to be champion.
+10769|墙上的钟停了。|The clock on the wall has stopped.
+10779|他在公司里得到重用。|He was given an important position in the company.
+10782|孩子刚满周岁。|The child has just turned one.
+10784|他几经周折才找到我们。|He went through a lot of trouble to find us.
+10785|公司的资金周转困难。|The company is having cash-flow problems.
+10787|他皱着眉头。|He is frowning.
+10788|奶奶脸上有很多皱纹。|Grandma has many wrinkles.
+10797|这家店主打川菜。|This restaurant specialises in Sichuan food.
+10801|这部电影的主题曲很好听。|The theme song of this film is lovely.
+10806|爷爷拄着拐杖走路。|Grandpa walks with a stick.
+10809|科技助力教育发展。|Technology helps education develop.
+10814|他往杯子里注满了水。|He filled the cup with water.
+10819|我注销了这个账号。|I closed this account.
+10820|他是驻外记者。|He is a foreign correspondent.
+10821|军队驻扎在山下。|The army is stationed at the foot of the mountain.
+10825|吃糖太多会有蛀牙。|Too many sweets cause tooth decay.
+10827|鸟在树上筑窝。|Birds build nests in trees.
+10829|孩子拽着妈妈的衣服。|The child is tugging at Mum's clothes.
+10835|这是一家手机专卖店。|This is a shop that sells only phones.
+10850|他写了一本自传。|He wrote an autobiography.
+10857|路边有一排木桩。|There is a row of wooden posts by the road.
+10860|他身体很壮。|He is strong.
+10864|这是一个壮烈的故事。|This is a heroic and tragic story.
+10867|河边有一幢白色的房子。|There is a white house by the river.
+10868|人们在广场上追悼英雄。|People mourned the heroes in the square.
+10870|这位歌手受到年轻人的追捧。|This singer is hugely popular with young people.
+10877|叶子坠到地上。|A leaf dropped to the ground.
+10884|孩子们茁壮成长。|The children are growing up strong and healthy.
+10895|兹定于五月一日开会。|A meeting is hereby set for 1 May.
+10900|请出示公司的资质证明。|Please show the company's certificate of qualification.
+10903|潮湿的环境容易滋生细菌。|Bacteria breed easily in damp places.
+10908|这种西瓜没有籽。|This watermelon has no seeds.
+10918|别因为小成功就自满。|Don't be smug over a small success.
+10924|小偷向警察自首了。|The thief turned himself in to the police.
+10938|这是一宗大生意。|This is a big business deal.
+10941|我周末喜欢看综艺节目。|I like watching variety shows at the weekend.
+10947|城里的道路纵横交错。|The roads of the city criss-cross.
+10952|有人走漏了消息。|Someone leaked the news.
+10953|专家在分析市场走势。|Experts are analysing the market trend.
+10959|小时候他被哥哥揍过。|His older brother hit him when he was little.
+10961|现在足不出户就能买东西。|You can now shop without leaving home.
+10973|他们过年时祭拜祖宗。|They honour their ancestors at New Year.
+10991|做这道菜需要很多作料。|This dish needs a lot of seasoning.
+11000|这件事我做不了主，请经理做主。|I can't decide this; let the manager decide.
+# From Zhongdex by SayMei, CC BY-SA 4.0
+532|他总是冲着别人发脾气。|He always loses his temper at others.
+538|我不但喜欢他，还喜欢你。|I not only like him, but also like you.
+539|她很痛，因为猫不见了。|She is in sorrow because her cat is missing.
+543|老师不用担忧他的学习。|The teacher doesn't need to worry about his studies.
+570|皇后在电影里非常聪明。|The empress is very clever in the movie.
+643|我刚刚开通了网上银行。|I just activated my online banking.
+654|大家在一起，关系均衡。|Everyone is together, in harmony.
+730|看来他已经准备好出发了。|Apparently, he is ready to set off.
+787|那个女人在前面买苹果。|That woman is buying apples in front.
+788|这位女生作为交换生去了国外。|This schoolgirl went abroad as an exchange student.
+843|传统的算盘是数学工具。|The traditional abacus is a mathematical tool.
+849|太阳从海面上升起来了。|The sun has risen from the surface of the sea.
+902|我心里不高兴，想发泄。|I am unhappy and want to vent.
+922|最近生意不好，行情一般。|Business is not good recently; the market situation is average.
+923|我一边喝茶，一边等你。|I am drinking tea while waiting for you.
+924|遇到困难不一定是坏事。|Encountering difficulties is not necessarily a bad thing.
+925|这个院子一共一百平方。|This courtyard is one hundred square meters in total.
+926|我和我的朋友一块儿看电影。|My friend and I are watching a movie together.
+927|这儿的饭同那儿的一样。|The food here is similar to that over there.
+928|他一直宝贵着这份礼物。|He has always treasured this gift.
+971|她终生照顾生病的家人。|She took care of her sick family members throughout her life.
+1043|他不必坐飞机去学校。|He does not have to go to school by plane.
+1044|天气不好，不便出门。|The weather is bad, so it is unsuitable to go out.
+1046|台风的影响在不断强化。|The impact of the typhoon is continuously intensifying.
+1047|他认同自己做得不够好。|He acknowledges that he didn't do well enough.
+1050|这不过是一件小事罢了。|This is just a small matter.
+1052|不论有多忙，他都会看书。|No matter how busy he is, he always reads books.
+1070|今天太累了，我差点儿没赶上公共汽车。|I was so tired today that I almost missed the bus.
+1132|请你把这个袋子拎进去。|Please lift this bag and take it inside.
+1188|法律赋予公民基本权利。|The law grants citizens basic rights.
+1200|公司会将费用返还给你。|The company will remit the fees back to you.
+1210|这对父女经常一起看书。|This father and daughter often read books together.
+1290|多吃水果对发育有好处。|Eating more fruit is good for growth.
+1304|这事儿有很多坏处。|This matter has many troubles.
+1306|我每天都要去市中心的地铁站换乘。|I have to go to the subway station in the city center to transfer every day.
+1313|班里的同学都很活泼。|The classmates in the class are all very lively.
+1322|作业我基本上做完了。|I have basically finished the homework.
+1347|苹果的价钱不太贵。|The price of apples is not too expensive.
+1354|这家健身房的器械很好。|The equipment in this gym is very good.
+1421|他对这个问题有所考虑。|He has given some consideration to this problem.
+1458|我们老是朋友。|We are friends forever.
+1483|雪地里留下了一串脚印。|A string of footprints was left in the snow.
+1488|他们住进了一家豪华旅馆。|They checked into a luxurious hotel.
+1489|旅客对当地文化很感兴趣。|The traveler is very interested in the local culture.
+1490|春天是旅行的最佳季节。|Spring is the optimal season for travel.
+1491|律师决定审判这个案子。|The lawyer decided to try this case.
+1514|这一对母女去买衣服了。|This mother and daughter went to buy clothes.
+1539|她是一个充满阴性美的女性。|She is a woman full of feminine beauty.
+1625|请您去前台办理入住手续。|Please go to the front desk to handle the check-in.
+1684|妈妈受不了这个工作。|Mom cannot endure this work.
+1689|他熟悉这个地方的风俗。|He is familiar with the local customs of this place.
+1717|他带着诚恳的态度来了。|He came with a cordial attitude.
+1751|头痛伴随感冒而来。|A headache accompanies a cold.
+1774|这些菜的味道非常美味。|The taste of these dishes is very delicious.
+1842|全球经济重心逐渐向亚洲转变。|The global economic center is gradually shifting towards Asia.
+1865|生活中的一切皆是修行。|Everything in life is a practice.
+1866|这是他一生坚持的教条。|This is the creed he stuck to all his life.
+1908|我们中秋节吃月饼。|We eat mooncakes during the Mid-Autumn Festival.
+1919|每天早晨沾光，很暖和。|Basking in the light every morning is very warm.
+1948|他的人气值得我们学习。|His character is worth us learning from.
+2075|这项研究的结论似乎与事实不符。|The conclusion of this research seems inconsistent with the facts.
+2076|过度劳累对健康极为不利。|Overwork is extremely harmful to health.
+2079|不幸的是，飞机晚点了。|Unfortunately, the plane is delayed.
+2080|你别担心，伤口不要紧。|Don't worry, the wound is not serious.
+2125|他用力把这辆车推出了车库。|He pushed the car out of the garage with force.
+2150|乘务员推着餐车经过过道。|The flight attendant pushes the meal cart through the aisle.
+2162|请问怎么在网上充值话费？|Excuse me, how do I top up my phone credit online?
+2258|老师的话语无不有道理。|There is nothing unreasonable about the teacher's words.
+2305|队伍接到命令开始跑步。|The troop received the order to start marching at the double.
+2313|他的儿女都在学校读书。|His children are all studying at school.
+2323|请不要取笑我的发音。|Please do not tease my pronunciation.
+2371|这位妇女在商店里买衣服。|This woman is buying clothes in the shop.
+2443|这是这里的工作规律。|This is the work rule here.
+2477|合同内容不能随便变更。|The contract content cannot be changed at will.
+2484|猴子的尾巴非常灵活。|The monkey's tail is very flexible.
+2491|小狗在院子里追赶蝴蝶。|The puppy is chasing after a butterfly in the yard.
+2498|化学中存在转化现象。|Isomerization phenomena exist in chemistry.
+2512|这家银行的汇率很好。|The exchange rate at this bank is very good.
+2616|这需要进一步的专业分析。|This requires more professional analysis.
+2627|这件瓷器确有久远的年代。|This porcelain indeed has a very ancient age.
+2668|请立即拨打客服电话询问详情。|Please call customer service immediately to ask for details.
+2674|他从口袋里掏出一片药。|He took a pill out of his pocket.
+2687|我老婆很喜欢这双红色的鞋。|My wife likes this pair of red shoes very much.
+2705|他通过训练获得了力量。|He gained strength through training.
+2745|我通过旅行社预订了机票。|I booked the flight tickets through a travel agency.
+2747|这个计划的逻辑有问题。|The logic of this plan has problems.
+2749|这里的人都在买卖水果。|The people here are all buying and selling fruit.
+2756|公园里的玫瑰开花了。|The rugosa roses in the park have bloomed.
+2774|他在看那件名牌儿衣服。|He is looking at that designer piece of clothing.
+2806|她们参加了女子运动会。|They participated in the female sports meet.
+2808|保加利亚在欧洲的东南部。|Bulgaria is in the southeast of Europe.
+2831|请写出每个文字的拼音。|Please write out the pinyin for each character.
+2958|许多商家利用微博进行营销，以扩大其品牌影响力。|Many businesses use Weibo for marketing to expand their brand influence.
+2999|该项目在北方省份开展。|The project is being carried out in the northern provinces of the country.
+3155|他们准备了陷阱抓兔子。|They prepared a snare to catch the rabbit.
+3196|电影院的座位位置不错。|The seat position in the cinema is not bad.
+3216|物理实验演示了声音的共鸣。|The physics experiment demonstrated sound resonance.
+3230|我可以下载这个视频吗？|Can I download this video?
+3240|城市见证了现代化的改变。|The city witnessed the changes of modernization.
+3272|我们应该提高学习效率。|We should improve study efficiency.
+3334|这两件衣服的样式仿佛。|The styles of these two pieces of clothing are alike.
+3341|要不是你，我不知道怎么办。|If it were not for you, I would not know what to do.
+3346|我们不提供一次性毛巾。|We do not provide single-use towels.
+3347|他们是一代好学生。|They are a generation of good students.
+3348|一旦下雨，我就回家。|In case it rains, I will go home.
+3349|你跟我走，我们一路。|Follow me, we are going the same way.
+3350|明天见，一路顺风。|See you tomorrow, have a pleasant journey.
+3351|大家意见一致，没说的。|Everyone's opinions are unanimous, there is nothing to discuss.
+3403|我们在网上预订酒店时，必须填写详细的邮寄地址。|When we book a hotel online, we must fill in a detailed mailing address.
+3438|全球航运业处于不景气周期，运费降到了历史低点。|The global shipping industry is in a slump cycle, and freight rates have dropped to a historical low.
+3504|许多人因为职场竞争而陷入深深的焦虑。|Many people are deeply worried because of workplace competition.
+3572|父母应该认真教养子女。|Parents should seriously educate their children.
+3603|这个案例属于特殊情况。|This case is classified as a special situation.
+3663|春天是播种的好季节，农民们正在田里忙碌着。|Spring is a good season for sowing, and the farmers are busy in the fields.
+3676|公司规定员工不得无故旷工。|The company policy states that employees are not allowed to be absent from work without cause.
+3677|他不顾下雨，去学校了。|He went to school in spite of the rain.
+3679|他们不料会议取消了。|They did not expect that the meeting was cancelled.
+3680|老师对我们不耐烦了。|The teacher is impatient with us.
+3682|这几天他觉得有些不适。|He has been feeling out of sorts for the past few days.
+3687|他不太好，但不至于生病。|He is not feeling very well, but he is not so sick as to be ill.
+3696|这架滑梯的材质很安全。|The material of this slide is very safe.
+3714|这个策略对我们很有用。|This strategy is very useful for us.
+3722|这种家禽产出的鸡蛋质量非常高。|The hen's eggs produced by this poultry are of very high quality.
+3748|长官撤回了之前的指令。|The officer withdrew the previous order.
+3772|这个盒子的尺寸是多少？|What are the dimensions of this box?
+3816|这条路与铁轨横向垂直。|This road is perpendicular to the railway tracks.
+3839|他是一个很难打交道的人。|He is a person who is difficult to come into contact with.
+3840|公司规定很灵活，你不用每天准时打卡。|The company's regulations are flexible; you don't need to clock in on time every day.
+3845|大家看到比赛结果，都大吃一惊。|Everyone was astounded when they saw the competition results.
+3849|海底光缆一旦接通，通讯速度将大幅提升。|Once the submarine fiber optic cable is connected, communication speed will increase significantly.
+3880|他不来，我倒是很高兴。|He isn't coming; actually, I'm quite happy about that.
+3885|春节的灯笼看起来十分缤纷。|The Spring Festival lanterns look very colorful.
+3898|请用鼠标点击那个图标。|Please use the mouse to click that icon.
+3903|你能帮我看一下这个店铺吗？|Can you help me take care of this shop?
+3915|这件衣服是定制的。|This piece of clothing is custom-made.
+3944|他觉得有点儿恶心。|He feels a bit nauseous.
+3983|他的急性肺炎突然发作了。|His acute pneumonia suddenly flared up.
+3997|夫人，请跟我来。|Madam, please follow me.
+4016|我们成功的概率是多少？|What is the probability of our success?
+4033|该餐厅主营各式高端海鲜。|The restaurant specializes in various types of high-end seafood.
+4039|他将这篇稿件的难度设定为中等。|He set the difficulty of this manuscript to medium.
+4133|他好容易才把作业写完。|He had a hard time finishing his homework.
+4156|他总是忽略家人的感受。|He always neglects the feelings of his family.
+4161|公园里的花朵颜色亮丽。|The flowers in the park are bright and beautiful.
+4222|我们要遵守学校的纪律。|We must comply with the school's discipline.
+4276|不用为明天感到焦虑。|There is no need to be worried about tomorrow.
+4280|我们有了惨痛的教训。|We learned a bitter lesson.
+4321|自动控制系统精准运转。|The automatic control system operates precisely.
+4376|考古发掘场地发现了许多古物。|Many artifacts were found at the archaeological excavation site.
+4425|猫在追后边的老鼠。|The cat is chasing after the mouse behind.
+4427|他性格豁达，乐于帮助别人。|He has a generous personality and loves helping others.
+4446|为了防止诈骗，请勿点击短信中的陌生链接。|To prevent fraud, do not click on unfamiliar links in SMS.
+4464|他刚刚被那家大公司录用了。|He was just hired by that big company.
+4470|他开始了一段新的旅程。|He started a new journey.
+4471|旅途结束后我们回家。|We go home after the trip ends.
+4472|他正在履行他的承诺。|He is fulfilling his promise.
+4474|我们应该多做绿化工作。|We should do more landscaping work.
+4485|为了过冬，蚂蚁储存了食物。|In order to survive the winter, the ants stockpiled food.
+4525|无论在学术界还是在社会上，他都享有很高的名气。|Whether in academia or in society, he enjoys a very high reputation.
+4535|他跨在摩托车上坐着。|He is sitting straddling the motorcycle.
+4539|他在巴黎生活了十年，法语说得和母语一样流利。|He lived in Paris for ten years, and his French is as fluent as his native language.
+4561|这里过去被开垦成了农田。|This place was put under the plow and turned into farmland in the past.
+4587|行程虽紧，仍在此处耽搁了片刻。|Although the itinerary was tight, I still stopped over here for a moment.
+4595|他练习钢琴的频率很低。|The frequency with which he practices the piano is very low.
+4609|前天爆发的那场火灾目前已被消防部门完全扑灭。|The fire that broke out the day before yesterday has now been completely extinguished by the fire department.
+4689|为了保持热度，制作方将连续剧改为分段播出。|To maintain popularity, the producers changed the show into a program in parts.
+4772|小猫的生命力很旺盛。|The kitten has vigorous vitality.
+4791|通过卫星，我们可以实时监控森林火灾。|Through satellites, we can monitor forest fires in real time.
+4798|我们需要联合这些势力。|We need to unite these forces.
+4829|该商城通过数字化转型提升了运营效率。|The mall improved its operational efficiency through digital transformation.
+4835|瓶颈坏了，水流出来了。|The neck of the bottle is broken, and the water flowed out.
+4881|他提取了公积金以支付装修费用。|He withdrew his accumulated fund to pay for renovation costs.
+4959|世间万物皆为虚无梦幻。|All things in the world are empty illusions.
+4967|这种微小的进步谈不上是彻底的改革。|This kind of minor progress cannot be considered a thorough reform.
+4986|这些文档采用了统一格式。|These documents adopt a unified format.
+5004|弟弟的媳妇在医院工作。|My younger brother's wife works in a hospital.
+5005|请带好个人洗漱用品。|Please bring your personal toiletries.
+5044|他不仅聪明，而且在象棋方面无敌。|He is not only smart, but also unequalled in chess.
+5051|作为一个男人，别那么小气。|As a man, don't be so stingy.
+5061|那段童年往事依然清晰地烙印在他心底。|That childhood memory remains clearly imprinted in his heart.
+5072|他每个月都要领薪水。|He needs to collect his wages every month.
+5083|由于用力过猛，他的衣服袖子开花了。|Because he used too much force, the sleeve of his shirt ripped open.
+5091|研究这门学问很冷门。|Studying this field is quite niche.
+5102|河水泛滥淹没了田地。|The river overflowed and flooded the fields.
+5107|为了抵御冬天的严寒，我们买了厚外套。|To withstand the bitter cold of winter, we bought thick coats.
+5136|爷爷一辈子都爱好京剧。|Grandpa has liked Peking opera all his life.
+5137|这一带属于国家的东部。|This area belongs to the east of the country.
+5138|玻璃杯出现了一道裂缝。|A crack appeared on the glass cup.
+5139|他希望生活能一帆风顺。|He hopes life can go smoothly.
+5140|他一贯保持着谦逊的风格。|He constantly maintains a humble style.
+5141|他一口气说了三个字。|He said three words in one breath.
+5143|这里的东西一律半价。|Everything here is half price without exception.
+5144|她们穿的衣服一模一样。|The clothes they are wearing are exactly the same.
+5145|她今天穿了一身新衣服。|She is wearing a new outfit from head to toe today.
+5146|这种感觉只维持了一时。|This feeling only lasted for a while.
+5147|他和他的朋友一同看电影。|He and his friend are watching a movie together.
+5148|他遭遇了一系列的问题。|He encountered a string of problems.
+5149|他一向是个负责任的人。|He has always been a responsible person.
+5151|他一再问我这个问题。|He asked me this question repeatedly.
+5152|他一阵头晕，坐在了地上。|He had a fit of dizziness and sat on the ground.
+5173|坚持阅读对我们的成长有很大益处。|Persisting in reading is very beneficial to our growth.
+5193|这个旧机器还有用处吗？|Is this old machine still of any use?
+5216|元宵节的时候，我们一起吃元宵。|During the Lantern Festival, we eat yuanxiao together.
+5229|他独自坐在凄凉的月光下。|He sat alone under the mournful moonlight.
+5408|这个玩具真好玩，我爱不释手。|This toy is so fun, I can't put it down.
+5424|按下这个按钮即可开始。|Press this button to start immediately.
+5427|老师暗地里帮了我很多。|The teacher secretly helped me a lot.
+5436|她巴不得立刻学会这首歌。|She is eager to learn this song immediately.
+5455|尽管导师百般劝阻，他最终还是毅然选择了退学。|Although his mentor tried every possible way to dissuade him, he ultimately chose to quit school resolutely.
+5475|由于版权纠纷，该平台被迫停止播放这一系列节目。|Due to copyright disputes, the platform was forced to stop broadcasting this series of programs.
+5487|我和我的伴侣很快乐。|My partner and I are very happy.
+5492|你需要一个得力的帮手。|You need an able helper.
+5546|该系统会定期自动备份数据。|The system automatically backs up data at regular intervals.
+5553|那个人的背影让我感到似曾相识。|The back of that person looks seemingly familiar to me.
+5568|同事们经常调侃他的笨拙。|Colleagues often ridicule his clumsiness.
+5579|他用手比试了一下大小。|He used his hand to measure the size.
+5585|这位大师毫无保留地向徒弟传授了自己的毕生绝学。|The master imparted his lifelong unique skills to his apprentice without reservation.
+5586|花园里长满了碧绿的小草。|The garden is full of dark green grass.
+5604|大家夸她心灵手巧，编织得很漂亮。|Everyone praises her for being dexterous at weaving.
+5608|这种带有攻击性的言语将对方贬低为恐龙。|This type of aggressive speech degrades the other person as an ugly person.
+5613|在突如其来的变故面前，他依然能从容面对。|In the face of sudden unexpected events, he can still face them calmly.
+5635|老师在批改作业时给了每一位学生合理的标记分数。|The teacher gave each student a reasonable mark while grading assignments.
+5657|这种传统木偶艺术已经濒临失传。|This kind of traditional puppet art is on the verge of being lost.
+5658|政府致力于保护濒危物种。|The government is committed to protecting endangered species.
+5665|我们应秉持爱心去帮助社会弱势群体。|We should uphold kindness to help the vulnerable groups in society.
+5666|如果不严格遵循医嘱，手术后的伤口容易产生并发症。|If you do not strictly follow medical advice, the surgical cut is prone to complications.
+5690|他总是在商业竞争中冒险博弈。|He always takes chances in business competition.
+5695|为了捕获那只狡猾的狐狸，他不得不精心准备诱饵。|In order to capture that cunning fox, he had to carefully prepare the bait.
+5702|底线张力调节不当会导致布料起皱。|Improper adjustment of the under thread tension will cause the fabric to wrinkle.
+5705|天气变化不定，带把伞。|The weather is fickle, bring an umbrella.
+5708|不法商人最终被曝光。|The illegal businessman was finally exposed.
+5714|这件事不见得能成功。|It is not likely that this matter will succeed.
+5719|想要在学术领域有所建树，扎实的基本功不可或缺。|To make achievements in the academic field, solid fundamentals are indispensable.
+5728|他不慎在地图上指错了路。|He was inattentive and pointed out the wrong road on the map.
+5729|这种偏见确实不算正义。|This kind of prejudice definitely does not count as justice.
+5735|我根本不屑处理这些小事。|I simply think these trifles are not worth handling.
+5736|他每天跑步，十分不懈。|He runs every day, being very untiring.
+5737|我爱他不亚于爱自己。|I love him no less than I love myself.
+5741|有朋友从远方来，不亦乐乎？|Isn't it a joy to have friends visiting from afar?
+5742|他一转眼就不翼而飞了。|He vanished in the blink of an eye.
+5748|学校里没有不正之风。|There is no unhealthy tendency in the school.
+5750|面对意外的访客，她显得有些慌忙，不知所措。|Faced with unexpected visitors, she was in a flurry and felt at a loss.
+5756|在汉字里，厂是一个部首。|In Chinese characters, '厂' is a radical.
+5767|公司大肆裁员以降低成本。|The company laid off employees in an unbridled way to reduce costs.
+5770|她精心采摘了一些桂花用来酿酒。|She carefully picked some osmanthus flowers to make wine.
+5771|这家餐馆的菜肴不仅色香味俱全，而且价格适中。|The dishes at this restaurant are not only colorful, fragrant, and delicious, but also reasonably priced.
+5786|由于房东要收回房屋，我们不得不仓促搬家。|Since the landlord wants to reclaim the property, we have to move house in a hurry.
+5799|嘈杂的街市声让人无法静心。|The noisy sounds of the market make it impossible to calm down.
+5801|兔子在草丛中敏捷地窜行。|The rabbit scuttled nimbly through the grass.
+5803|这件事处理得有点儿草率。|This matter was handled a little rashly.
+5804|风中带着温馨的草药味。|The wind carries a soft and fragrant medicinal scent.
+5860|这些小鸟在巢穴里，它们看起来非常虚弱。|These little birds are in the nest, they look very weak.
+5870|局势已无法控制，我只能选择撤退。|The situation is uncontrollable, I have no other choice but to choose to retreat.
+5876|伟大的文学作品往往能够唤醒人们沉睡的灵魂。|Great literary works can often awaken people's dormant souls.
+5918|当系统响应迟钝时，应执行开机指令。|When the system response is sluggish, execute a hard reset command.
+5935|这种模仿技术充斥着山寨产业。|This kind of imitation technology permeates the knockoff industry.
+5939|尽管只是一名基层职员，他依然对职业前景充满憧憬。|Although only a grassroots office worker, he is still full of longing for his career prospects.
+5940|最终他通过了重重考验。|In the end, he passed through layers of trials.
+5948|我们怀着崇敬之心缅怀伟人。|We commemorate the great man with reverence.
+6007|专家正在评估该区域的煤矿储量。|Experts are evaluating the coal seam reserves in that area.
+6013|广场心中矗立着一座雕像。|A statue stands in the center of the square.
+6039|寒冷的冬夜，烟囱里飘出的炊烟显得格外温馨。|On a cold winter night, the smoke drifting from the chimney felt exceptionally warm and cozy.
+6071|他调整了一下帽子，遮住了刺眼的阳光。|He adjusted his cap to block the glaring sunlight.
+6076|老师从容不迫地看书。|The teacher reads the book in an unruffled manner.
+6086|我粗略看了一下。|I took a cursory look.
+6095|当夜幕降临时，璀璨的星辰点缀着深邃的天空。|As night fell, bright stars adorned the deep sky.
+6129|你别大大咧咧的，要注意一点。|Don't be so careless/carefree, pay a little more attention.
+6243|别小声嘀咕，大声说出来。|Don't whisper, speak out loud.
+6260|山丘随着地势波动。|The hills undulate with the terrain.
+6297|这座雕像的底座已剥落。|The pedestal of this statue has peeled off.
+6317|为了了解市场动态，他订阅了许多专业的财经评论。|In order to understand market trends, he subscribed to many professional financial and economic commentaries.
+6321|这篇论文论述了深奥的宇宙定律。|This paper discusses recondite universal laws.
+6329|他性格大大咧咧，总是丢三落四。|His personality is carefree, and he is always losing things.
+6341|运动能帮助我们理解动静。|Exercise can help us understand movement and stillness.
+6351|洞穴深处弥漫着彻骨的冷气。|Bone-chilling cold air filled the depths of the cave.
+6356|他攀登上了那个陡峭的悬崖。|He climbed up that steep overhanging cliff.
+6382|油脂长期堆积会堵塞血管。|Long-term accumulation of fat will clog blood vessels.
+6385|他穿越桥梁到达对岸。|He crosses the bridge to reach the opposite bank.
+6420|这种调皮的恶作剧应该被禁止。|Such mischievous pranks should be prohibited.
+6430|这个地方让人耳目一新。|This place is refreshing.
+6445|这颗种子很快就会发芽。|This seed will sprout very soon.
+6449|这就是问题的发源原因。|This is the origin of the problem.
+6456|该法则具有普遍适用性。|This rule has universal applicability.
+6466|那栋临街的建筑外墙已经翻新过了。|The exterior wall of that building facing the street has been renovated.
+6469|尽管月饼的种类繁多，但我还是最喜欢传统的口味。|Although there are many varieties of mooncakes, I still prefer the traditional flavors.
+6483|光线照射在物体表面后会发生反射。|Light reflects after hitting the surface of an object.
+6515|该国政府进一步放宽了入境限制政策。|The government of that country has further relaxed its entry restriction policies.
+6540|政府回收了废弃矿区。|The government reclaimed the abandoned mining area.
+6547|他费力地攀升过那座高山。|He climbed up that high mountain with great effort.
+6552|婚礼结束后，新郎新娘向宾客分发喜糖以示感谢。|After the wedding, the bride and groom distributed wedding candy to the guests to show their gratitude.
+6571|这个菜的分量太少了。|The portion of this dish is too small.
+6604|天空中的风筝各式各样，色彩斑斓。|The kites in the sky are of all shapes and sizes, and are colorful.
+6613|这件武器的矛头很锋利。|The spearhead of this weapon is very sharp.
+6696|他对那段历史有着深刻的感悟。|He has a deep realization about that history.
+6703|这种新型材料的强度相当于钢铁，但重量却轻得多。|The strength of this new material is equivalent to steel, but it is much lighter.
+6706|对于许多漂泊在外的人来说，家乡是心灵的港湾。|For many people drifting abroad, their hometown is a harbor for the soul.
+6742|这个红颜色看起来格格不入。|This red color looks incompatible.
+6744|这篇论文的格式很标准。|The format of this thesis is very standard (good).
+6765|工匠在琢磨这件木头作品。|The craftsman is carving and polishing this wooden piece.
+6793|这台机器的功率不够高。|The power of this machine is not high enough.
+6797|医学界已经攻克了该类病症。|The medical field has conquered this type of disease.
+6800|这个商店的电影票供不应求。|Movie tickets at this store are in short supply.
+6803|鉴于市场供需波动，该服务机构决定调整其收费标准。|In view of the fluctuations in market supply and demand, the service agency has decided to adjust its fee standards.
+6805|优化物流供应链可以显著降低成本。|Optimizing the logistics supply chain can significantly reduce costs.
+6809|这种恭维让我很不舒服。|This kind of flattery makes me uncomfortable.
+6835|图书馆收藏了大量古籍图书供学者研究。|The library collects a large number of ancient books for scholars to research.
+6844|研究表明，频繁消费可乐会影响骨骼密度。|Studies show that frequent consumption of cola can affect bone density.
+6852|他因为太固执而失败了。|He failed because he was too stubborn.
+6855|因为时间问题我们有顾虑。|We have apprehensions because of time issues.
+6925|她从小就是个懂事的闺女。|She has been a sensible daughter since she was little.
+6952|长期过量施用肥料会导致生态失衡。|Long-term excessive application of fertilizer will lead to ecological imbalance.
+6953|要把咖啡的渣子过滤掉。|You need to filter out the coffee dregs.
+6959|让你等我，我真过意不去。|I feel very apologetic for making you wait for me.
+6969|很多海豚在海滩上搁浅。|Many dolphins are stranded on the beach.
+6990|他是一个茶行家。|He is a tea connoisseur.
+7013|遥望浩瀚的天上，无数星辰闪烁着微弱的光芒。|Looking up at the vast sky, countless stars flicker with a faint light.
+7070|爷爷的商店生意很红火。|Grandpa's shop business is very prosperous.
+7102|为了捕获那只狡猾的狐狸，他不得不精心准备诱饵。|In order to capture that cunning fox, he had to carefully prepare the bait.
+7154|伟大的文学作品往往能够唤醒人们沉睡的灵魂。|Great literary works can often awaken people's dormant souls.
+7156|城市面貌焕然一新。|The city's appearance has taken on a brand new look.
+7161|这种荒唐的传闻很快就不攻自破了。|This absurd rumor soon collapsed on its own.
+7177|许多人都羡慕那位大款能够随心所欲地挥霍财富。|Many people envy that wealthy person for being able to squander wealth as they please.
+7218|入场券的销售情况非常火爆，很快就卖光了。|The sale of admission tickets was very hot, and they sold out quickly.
+7233|那场火灾真是一个祸害。|That fire was truly a disaster.
+7254|历史上的许多重大变革，往往伴随着时代的风云激荡。|Many major historical changes are often accompanied by the turbulent winds of the era.
+7260|由于工厂订单激增，工人不得不轮流值守夜班。|Due to a surge in factory orders, the workers have to take turns covering the night shift.
+7265|历史是一面镜子，可以让我们从中汲取智慧。|History is a mirror from which we can draw wisdom.
+7274|他被急促的电话声惊醒了。|He was woken by the urgent phone ring.
+7281|他处理问题时而冷静，时而急躁。|When handling problems, he is occasionally calm, occasionally impatient.
+7307|医生必须严格控制药物的剂量。|The doctor must strictly control the dosage of the medication.
+7318|我们要根据员工的表现来发放额外的绩效津贴。|We need to distribute additional performance allowances based on employee performance.
+7371|灵魂经受着煎熬。|The soul is enduring torment.
+7377|某些器官的功能会随着年龄的增长而减退。|The functions of certain organs will decline with age.
+7417|他感到手指有些僵硬。|He felt his fingers were a bit stiff.
+7425|警察要求他如实交代情况。|The police requested him to report the situation as it really is.
+7452|我们要脚踏实地，不要总是异想天开。|We must be down-to-earth and not always have wild fantasies.
+7487|你知道现在是什么节气吗？|Do you know what solar term it is now?
+7492|他咧嘴一笑，露出了洁白的牙齿。|He grinned, revealing his white teeth.
+7497|该银行提供灵活的活期结算方式。|The bank provides flexible checking settlement methods.
+7498|无论遇到什么困难，都不能指望通过捷径获取成功。|No matter what difficulties you face, you cannot count on taking shortcuts to achieve success.
+7506|虽然汽水很解渴，但是含糖量太高，不宜多喝。|Although soda is thirst-quenching, it contains too much sugar and shouldn't be consumed in excess.
+7578|这个精密的管子被损坏了。|This precision tube has been damaged.
+7583|这套家具设计精巧，体现了卓越的工匠精神。|This set of furniture is exquisitely designed, embodying an excellent spirit of craftsmanship.
+7590|他弹奏吉他的技术非常精湛。|His guitar playing technique is superb.
+7593|城市在纪念日当天鸣响警报以示哀悼。|The city sounded the alarm on the memorial day to express mourning.
+7657|尽管丁总在行业内举足轻重，但他从不张扬。|Although President Ding is influential in the industry, he is never ostentatious.
+7661|这种现象好似预示着经济将发生剧变。|This phenomenon seems to portend a drastic change in the economy.
+7673|选择职业是人生的重大抉择。|Choosing an occupation is a major decision in life.
+7722|犯人逃避了监狱的看守。|The prisoner escaped the prison guard.
+7725|老作家在自传中讲述了自己坎坷的一生。|The old author talks about his bumpy life in his autobiography.
+7726|他在讲台上侃侃而谈，进行了一场深刻的学术演讲。|He spoke eloquently on the platform, delivering a profound academic lecture.
+7727|由于过度砍伐，当地的原始森林木材资源已所剩无几。|Due to excessive logging, the local primeval forest timber resources are nearly exhausted.
+7740|这颗葡萄颗粒饱满，很好吃。|This grape is plump and tastes delicious.
+7756|加强对珍稀动物的环保刻不容缓。|Strengthening the preservation of rare animals brooks no delay.
+7757|这座雕塑刻画得栩栩如生。|This statue is carved vividly.
+7770|其论据空洞且显得非常疑惑。|Its argument is empty and appears very unconvincing.
+7815|商店决定平价出售库存。|The shop decided to sell the stock at a kept-down price.
+7845|这个地方适合勘探矿产。|This place is suitable for prospecting minerals.
+7875|这场胜利的获胜来之不易。|This triumph was not easily achieved.
+7881|今天太热，我懒得做饭。|It's too hot today, I don't feel like cooking.
+7899|请多照顾一下老人家。|Please show extra consideration for the elderly.
+7901|这条街上有一家很有名的老字号。|There is a very famous time-honored shop on this street.
+7927|我们应当遵守社交礼节。|We should observe social etiquette.
+7950|这项立法旨在建立更完善的法规体系。|This legislation aims to establish a more perfect legislative system.
+7960|我们应该关注存款利率。|We should pay attention to the deposit interest rate.
+7966|战乱连年，生灵不安。|With years of war, the living are unpeaceful.
+8014|鳄鱼在水里静静地观察着猎物。|The crocodile is quietly observing its prey in the water.
+8027|我灵机一动，想出了好办法。|I had a sudden brainwave and came up with a good solution.
+8039|我们一起领略书法的艺术。|Let's appreciate the art of calligraphy together.
+8059|时光在一点点流逝。|Time is passing by bit by bit.
+8083|各方对于政策实施的路径仍持分歧态度。|All parties maintain a divergent attitude regarding the path of policy implementation.
+8088|野外露营要注意安全点火。|Be careful when lighting a fire for camping in the wild.
+8090|他屡次向老师请教问题。|He repeatedly asked the teacher questions.
+8093|城市里有很多绿地。|There are many green areas in the city.
+8098|不要在街上掠夺别人的包。|Do not rob people's bags on the street.
+8100|这件衣服略微大了一点儿。|This piece of clothing is a little bit too big.
+8148|探险家穿越了茫茫沙漠，只为寻觅那座传说中的古城。|The explorer crossed the vast desert, just to look for that legendary ancient city.
+8175|与其在这个闷热的房间里待着，不如去公园散散步。|Rather than staying in this stuffy room, it's better to go for a walk in the park.
+8177|他在北京很有门路。|He has good connections in Beijing.
+8192|复杂的规则真令人迷惑。|The complicated rules are really baffling.
+8205|棉花的价格最近上涨了。|The price of cotton has risen recently.
+8206|工作太忙，免不了会累。|Working too hard, it's unavoidable to feel tired.
+8214|奶奶慈祥的面孔令我难忘。|Grandma's kind face is unforgettable to me.
+8231|政府颁布了多项政策，其中旨在改善民生。|The government issued several policies, among which aimed to improve people's livelihood.
+8253|她闭着眼摸索前方的路。|She closes her eyes and gropes about the path ahead.
+8259|这种枯燥的训练十分磨炼意志。|This kind of dull drill highly tempers one's willpower.
+8273|能够为国家服务是一种莫大的光荣。|Serving the country is a great honor.
+8284|他利用职务之便谋取利益。|He used his position to seek personal gain.
+8315|为了节省开支，教练只买耐用的羽毛球。|To save expenses, the coach only buys durable shuttlecocks.
+8319|因为有难处，他没去学校。|Because he had some trouble, he didn't go to school.
+8320|这是难得一见的好天气。|This is a rare good weather.
+8342|他总想显示自己的能耐。|He always wants to show off his ability.
+8350|哪怕面对逆境，这丫头依然保持乐观。|Even when facing adversity, this girl remains optimistic.
+8363|那次旅行让我念念不忘。|That trip left a lasting impression on me.
+8393|这个女婿很喜欢小猫。|This son-in-law likes kittens very much.
+8395|虐待小孩子是不对的。|It is wrong to maltreat children.
+8403|工程师正在排查主电源的故障。|The engineer is troubleshooting the malfunction of the main power source.
+8411|登山队员凌晨起步攀登。|The mountaineers set out to climb at dawn.
+8413|他正在盘算明天的计划。|He is plotting tomorrow's plan.
+8414|老鹰鼓动双翅在空中盘旋。|The eagle beats its wings and circles in the sky.
+8421|不要去管旁人的看法。|Do not worry about the opinions of others.
+8430|由于高空缺氧，飞行员必须佩戴呼吸设备。|Due to the lack of oxygen at high altitude, the pilot must wear breathing equipment.
+8440|烹饪是她的业余专业。|Cooking is her hidden specialty.
+8468|这列火车因故偏离了原定跑道。|The train deviated from its original track due to an accident.
+8474|报告的篇幅被要求缩减。|The space occupied by the report was required to be reduced.
+8476|经过多年的海外漂泊，他最终决定回国发展。|After many years of drifting abroad, he finally decided to return to his country to develop his career.
+8480|运动会上飘扬着许多旗帜。|Many flags are waving at the sports meeting.
+8491|他坐在沙发上，悠闲地品味着香脆的瓜子。|He sat on the sofa, leisurely savoring the crunchy melon seeds.
+8506|这是平庸凡常的叙述。|This is a mediocre and commonplace narrative.
+8514|他一把推开虚掩的屏障。|He shoved the half-open partition aside.
+8553|沿着崎岖山路缓慢拐弯。|Slowly going round a curve along the rugged mountain road.
+8561|收到通知后，他连夜启程去赴任。|After receiving the notice, he set off that very night to take up his new post.
+8576|由于气流影响，机舱内广播提醒旅客系好安全带。|Due to turbulence, the cabin announcement reminded passengers to fasten their seatbelts.
+8604|绳子断了，东西千钧一发。|The rope broke, and the object was hanging by a thread.
+8608|候鸟总是习惯于迁徙到南边。|Migratory birds are accustomed to migrating south.
+8631|他作为间谍在海外潜伏了多年。|He laid low overseas as a spy for many years.
+8636|他正在潜心创作这幅图。|He is wholeheartedly creating this drawing.
+8680|侵略给人民带来了痛苦。|The invasion brought suffering to the people.
+8693|妈妈每天都很勤快地做饭。|Mom is very diligent in cooking every day.
+8695|这种新型环保材料备受市场青睐。|This type of new eco-friendly material is highly favored by the market.
+8696|这件青铜器的耳朵造型非常精美。|The handle design of this bronze ware is very exquisite.
+8699|任何轻视对手的行为都可能阻碍他夺冠。|Any behavior of underestimating the opponent may hinder him from seizing the crown.
+8707|清澈的池塘倒映着周围的古树。|The clear pond reflects the surrounding ancient trees.
+8715|我看见她，情不自禁地笑了。|When I saw her, I could not help but smile.
+8721|那对情侣在看电影。|That couple is watching a movie.
+8762|你有没有处理这份文件的权限？|Do you have the authority to process this document?
+8768|他全身心扑在科研上。|He devoted his whole heart to scientific research.
+8772|他参加了重量级拳击比赛。|He participated in a heavyweight boxing match.
+8773|这家店的拳头菜很好吃。|This restaurant's flagship dish is delicious.
+8798|面对凄凉的往事，他不禁热泪盈眶。|Faced with the desolate past, he couldn't help but have eyes filled with hot tears.
+8825|由于长期受到祖辈的百般宠爱，他变得有些任性。|Due to being spoiled and doted on in every way by his grandparents for a long time, he has become somewhat willful.
+8831|医生日复一日地照顾病人。|The doctor takes care of patients day after day.
+8840|这个小型容器密封得很好。|This small-sized container is well sealed.
+8852|由于客观条件的限制，该项目难以如期竣工。|Due to the limitations of objective conditions, the project is difficult to complete on schedule.
+8868|家长若是盲目纵容，往往会造成孩子的性格缺陷。|If parents blindly indulge their children, it often leads to character flaws.
+8883|这个孩子的嗓音非常洪亮。|This child's voice is very loud and clear.
+8905|车队穿越崎岖的山脉。|The convoy traverses the rugged mountains.
+8951|那个漂亮的少女正在看书。|That beautiful girl is reading a book.
+8979|这深沉的夜里充满了神秘感。|This deep nighttime is full of mystery.
+8986|广阔的海洋呈现出深邃的蓝色。|The vast ocean presents a deep blue color.
+8987|他准备到海外去深造。|He is preparing to leave for overseas for advanced studies.
+8997|审计报表中落了几处细节。|Several details are missing from the audit report.
+8998|被告请求法官重新审理此案。|The defendant requested the judge to retry the case.
+9006|肌肤之亲往往是情感的升华。|Physical intimacy is often an elevation of emotional connection.
+9008|工厂决定试点新生产线。|The factory decided to carry out a trial of the new production line.
+9028|这封信里有一些省略的地方。|There are some places in this letter that have been omitted.
+9046|请别介意我刚才的失礼。|Please don't take offense at my rudeness just now.
+9091|这个孩子还没那么世故。|This child is not that worldly-wise yet.
+9092|世间万物皆为虚无梦幻。|All things in the world are empty illusions.
+9098|目前市场有下降的势头。|Currently, the market has a downward tendency.
+9105|老师试探学生是否明白。|The teacher sounded out whether the students understood.
+9118|他们正忙着把成熟的庄稼收割回来。|They are busy harvesting the mature crops.
+9123|他的新电视剧收视率很高。|His new TV drama has very high ratings.
+9139|诚实守信是天经地义的准则。|Honesty and keeping promises are right and unalterable principles.
+9158|拜读您的大笔，受益匪浅。|Having read your writing, I have benefited a lot.
+9162|书记帮大家整理资料。|The clerk helps everyone organize the materials.
+9184|那棵大树的树干是空虚的。|The trunk of that big tree is hollow.
+9187|大楼面前竖立着一座巨大的雕塑。|A huge sculpture stands in front of the building.
+9218|水汽在杯子上凝聚。|Water vapor condenses on the cup.
+9236|由于系统升级，审核流程将顺延至五个工作日。|Due to system upgrades, the review process will be extended to five working days.
+9257|无数思绪在脑海中汹涌翻腾。|Countless thoughts surged violently in my mind.
+9290|他通过信件表明了详细的诉求。|He stated his detailed demands clearly through a letter.
+9300|我算计这事儿需要三天。|I reckon this matter will take three days.
+9314|报告的篇幅被要求缩减。|The space occupied by the report was required to be reduced.
+9324|邻居们常因琐碎的矛盾而发生吵嘴。|Neighbors often quarrel due to trivial conflicts.
+9332|生态态势的发展不容忽视。|The development of the ecological state cannot be ignored.
+9342|他不想谈及那个隐情。|He does not want to talk about that sensitive subject.
+9355|必须进一步探究其深层原因。|We must go a step further to explore its underlying causes.
+9382|他非常疼爱自己的媳妇。|He loves his wife very much.
+9384|藤蔓向墙壁蔓延。|The vines are extending toward the wall.
+9399|运动可以让你养成健康的体魄。|Exercise can help you form a healthy physique.
+9423|这种果汁不含任何人工添加剂，深受消费者喜爱。|This type of fruit juice contains no artificial additives and is deeply loved by consumers.
+9437|他为无法调和团队之间的矛盾而深感苦恼。|He felt deeply vexed because he could not reconcile the conflicts within the team.
+9447|她伫立在窗台前，眺望远方的地平线。|She stood on the windowsill, gazing at the distant horizon.
+9461|这场突如其来的瘟疫使整个社会的经济陷入了停滞。|This sudden plague caused the entire society's economy to come to a standstill.
+9468|我们需要克制通货膨胀。|We need to control inflation.
+9526|他的信誉在行业内备受推崇。|His reputation is highly esteemed in the industry.
+9559|我们要采取妥当的措施。|We must take proper measures.
+9568|他总是挖苦我的工作。|He always speaks sarcastically about my work.
+9570|由于内部的分裂，团队的斗志被彻底瓦解了。|Due to internal division, the team's will to fight was completely disintegrated.
+9589|他玩弄手腕让大家相信他。|He uses tricks to make everyone believe him.
+9599|晚霞把天空照得通红。|The sunset dyed the sky deep red.
+9604|我们做好了万无一失的准备。|We have made surefire preparations.
+9644|唯有摆平立场才能服众。|Only by being impartial can one convince the crowd.
+9668|这种杨树广泛分布于北半球的温带地区。|This kind of poplar tree is widely distributed in the temperate regions of the Northern Hemisphere.
+9700|大家在屋檐底下避雨。|Everyone is under the eaves to avoid the rain.
+9702|一眼望去，草原无边无际。|Looking out, the grassland is boundless.
+9732|老师对学生的关心无微不至。|The teacher cares for the students in every possible way.
+9737|学生们无忧无虑地学习。|The students study without worries.
+9740|他的五官很端正。|His facial features are regular.
+9751|许多农民工进城务工，辛苦打工。|Many migrant workers move to cities to take on temporary manual labor jobs.
+9758|政府致力于保护濒危物种。|The government is committed to protecting endangered species.
+9763|夕阳给天空增添了色彩。|The sunset added tint to the sky.
+9774|这件古玩是稀有品。|This antique is a rare article.
+9780|霓虹灯忽悠着熄灭了。|The neon light flickered and then went out.
+9806|他的演讲没有丝毫瑕疵。|His speech does not have the slightest flaw.
+9812|受全球经济形势影响，今年公司的利润有所下滑。|Affected by the global economic situation, the company's profits have declined this year.
+9827|我听过关于仙女的故事。|I have heard stories about fairies.
+9838|公司决定将闲置的厂房出租，以增加额外收入。|The company decided to rent out the idle factory building to increase additional revenue.
+9845|岁月的痕迹在他那饱经风霜的样子上显露无疑。|The traces of time are clearly visible in his weathered appearance.
+9881|我喜欢享用美食。|I like to enjoy delicious food.
+9895|这种困难消磨了他的斗志。|Such difficulties eroded his will to fight.
+9928|这根管子在泄露气体。|This pipe is leaking gas.
+9966|企业通过提高薪酬来吸引稀缺的劳动力。|The enterprise attracts scarce manpower by increasing salaries.
+9977|这个星球有生物吗？|Are there any life forms on this planet?
+9978|宇宙中充满了无数的星系。|The universe is full of countless galaxies.
+10008|他的胸怀非常阔大。|His mind is very broad.
+10039|别让虚荣的自尊心阻碍你的进步。|Don't let a vain ego hinder your progress.
+10071|那首乐曲的旋律十分温柔。|The melody of that piece of music is very gentle.
+10148|通过分析化石，专家们得以还原物种演化的轨迹。|By analyzing fossils, experts are able to reconstruct the evolutionary trajectory of species.
+10169|仰望深邃的蓝天，我不禁陷入了沉思。|Looking up at the deep blue sky, I couldn't help but fall into deep thought.
+10206|他的想法不是一成不变的。|His ideas are not immutable.
+10207|这个问题很难，我一筹莫展。|This problem is very difficult; I am unable to find a solution.
+10208|猫一动不动地坐在那儿。|The cat sat there motionless.
+10209|我阅读过这本小说一度。|I have read this novel one time.
+10210|这里的规矩一概严格执行。|The rules here are all strictly enforced.
+10211|我们不能一概而论。|We cannot lump everything together.
+10212|老师把黑板擦得一干二净。|The teacher wiped the blackboard thoroughly.
+10213|我们一鼓作气，跑快点。|Let's make a spurt of energy and run a little faster.
+10214|那只小猫一晃就跑远了。|The kitten ran far away in a flash.
+10215|每一个人都有一技之长。|Everyone has a skill in a specialized area.
+10216|一经用了，东西就是你的。|Once you have used it, the thing is yours.
+10217|学校关心学生的一举。|The school cares about the students' every action.
+10219|妈妈看着孩子的一举一动。|Mother is watching every movement of the child.
+10220|我买了一揽子水果。|I bought a basket of fruit.
+10221|比赛一连进行了五场。|The competition was held for five matches running.
+10222|老师问了一连串的事情。|The teacher asked about a series of things.
+10223|他一毛不拔，不给朋友钱。|He is extremely stingy and won't give his friends any money.
+10224|他一面看书，一面喝茶。|He is reading and drinking tea at the same time.
+10225|这些房间的设计一目了然。|The design of these rooms is obvious at a glance.
+10226|朋友站在一旁等我。|My friend stood aside waiting for me.
+10227|同学们一齐回答问题。|The students answer the question together.
+10228|老师对我们的关心一如既往。|The teacher's care for us is just as in the past.
+10229|面对批评，他坐在那里一声不吭。|Facing the criticism, he sat there without saying a word.
+10230|他每天都在玩，最后一事无成。|He plays every day and in the end, he achieves nothing.
+10231|这是他家传的一手绝活。|This is a trade skill passed down in his family.
+10232|他把衣物叠放得一丝不苟，非常整齐。|He folded his clothes meticulously, keeping them very neat.
+10233|这件事处理得一塌糊涂。|This matter was handled as a complete shambles.
+10234|公司员工一体参加会议。|All company employees attend the meeting together.
+10235|她留着一头黑色的长头发。|She wears her hair long and black.
+10236|你不能一味地休息，要多运动。|You cannot just keep resting; you need to exercise more.
+10237|这场火后，他一无所有。|After this fire, he is without two sticks to rub together.
+10238|我对他以前的经历一无所知。|I know nothing about his past experiences.
+10240|他致力于学术研究，一心为母校争光。|He is devoted to academic research, single-mindedly striving to win honors for his alma mater.
+10241|小猫一心一意看着那条鱼。|The kitten is bent on watching that fish.
+10242|李教授一行明天去北京。|Professor Li and his delegation are going to Beijing tomorrow.
+10243|老师生气了，一言不发地看着我们。|The teacher was angry and looked at us without saying a word.
+10244|我的一言一行都很重要。|Every word and action of mine is very important.
+10245|他的房间里书和电脑一应俱全。|Books and computers are all available in his room.
+10246|太阳一早从东方升起来了。|The sun rises from the east at dawn.
+10247|评论家一针见血地指出其艺术风格的矛盾。|The critic pointed out the contradictions in his artistic style with hit-the-nail-on-the-head precision.
+10266|为了避免信息遗失，请将硬盘内容进行克隆。|To avoid data loss, please make an identical copy of the hard drive contents.
+10272|我们需要排除一切疑虑。|We need to eliminate all doubts.
+10297|这种言语具有讽刺意味。|These words have an ironic tone.
+10298|这是一个意想不到的朋友。|This is a friend I never previously imagined having.
+10345|许多商家利用微博进行营销，以扩大其品牌影响力。|Many businesses use Weibo for marketing to expand their brand influence.
+10355|医生说他现在很硬朗。|The doctor says he is very healthy now.
+10365|优胜劣汰是必然的。|Survival of the fittest is inevitable.
+10369|村民们忧虑干旱的问题。|The villagers worry about the drought problem.
+10378|医生建议他忌讳吃油腻的食物。|The doctor advised him to abstain from eating greasy food.
+10391|有朝一日，我会去北京。|One day, I will go to Beijing.
+10403|长假即将来临，大家都沉浸在愉悦的氛围中。|The long vacation is approaching, and everyone is immersed in a joyful atmosphere.
+10415|每当心情郁闷时，我习惯下楼散散心。|Whenever I feel depressed, I get into the habit of going downstairs to relax.
+10420|政府发布了海啸预警。|The government issued a tsunami warning.
+10452|我们源源不断地送书。|We are sending books in an unending stream.
+10453|中华文明源远流长，历史极其悠久。|Chinese civilization has a long and continuous history.
+10478|复杂的运算导致进程崩溃并自动退出。|Complex calculations caused the process to crash and abort automatically.
+10484|这篇课文虽然篇幅不长，但其蕴含的哲理却发人深省。|Although this text is not long, the philosophy it contains is thought-provoking.
+10543|该投资者持有大量未公开的债券。|The investor holds a large amount of undisclosed bonds.
+10557|我们要制定一个新的战略。|We want to formulate a new strategy.
+10560|这位陆军将领指挥了多次大规模战役。|This army general commanded multiple large-scale battles.
+10568|根据章程，他拥有最终裁决的职权。|According to the regulations, he has the authority for final arbitration.
+10593|经过太阳照射，桃子变得红润。|After being exposed to the sun, the peaches became florid.
+10600|茂密的树木遮挡了午后的阳光。|The dense trees blocked the afternoon sunlight.
+10606|他视这句深奥的哲理为指引职业生涯的座右铭。|He regards this profound philosophy as the motto guiding his career.
+10609|侦查机关依法对畏罪潜逃者执行了公开通缉。|The investigative agency legally carried out a public arrest order for the person who fled to avoid punishment.
+10610|敏锐的侦探立刻发现了破绽。|The sharp detective immediately noticed the flaw.
+10613|这片国土上生长着各种珍稀植物。|Various rare plants grow on this national land.
+10618|他背叛了朋友，真是贼。|He betrayed his friend; he is truly a traitor.
+10621|他在措辞上十分讲究，每一个字眼都经过反复斟酌。|He is very particular about his phrasing, and every wording has been carefully considered.
+10624|将军命令士兵收复阵地。|The general ordered the soldiers to recapture the position.
+10663|他没正经，总是逗大家开心。|He is not serious and always jokes to make everyone happy.
+10669|持有此证券的投资者可以随时兑现。|Investors holding this security can cash it out at any time.
+10675|他在危难之际仍不忘带走心爱的书籍。|Even in times of distress, he did not forget to take his beloved books with him.
+10677|这条河流的支流蔓延到远方。|The tributaries of this river extend into the distance.
+10715|被告拒绝承认所有指控。|The defendant refused to admit to all the charges.
+10721|他俩的指纹符合。|The fingerprints of the two coincide.
+10742|他致力于科技界的发展。|He is committed to the development of the technology realm.
+10795|与其逐一核对，不如一次性导入数据来得省事。|Instead of checking them one by one, it is more efficient to import the data all at once.
+10808|无论走到哪里，亲人的嘱托总会回荡在耳畔。|No matter where I go, the exhortations of my relatives always echo in my ears.
+10818|他在文章的边上加了注释。|He added notes in the margin of the article.
+10822|书刊封面的精美装帧吸引了众多读者驻足观赏。|The exquisite binding of the book cover attracted many readers to stop and admire.
+10824|他在学术界以治学严谨著称。|He is renowned in the academic community for his rigorous scholarship.
+10837|为了应对突发状况，政府设立了专项应急基金。|In order to cope with emergencies, the government set up a special emergency fund.
+10856|黑色象征着庄重与严肃。|Black symbolizes solemnity and seriousness.
+10865|古代的状元非常聪明。|The top scorers in ancient times were very smart.
+10878|他致力于探究陨石坠落的轨迹。|He is dedicated to exploring the trajectory of the meteorite's fall.
+10932|这条路通向自治区首府。|This road leads to the autonomous region's capital.
+10942|警察发觉了小偷的踪迹。|The police detected the thief's tracks.
+10945|这种动物总和伴侣在一起。|This animal is always with its mate.
+10957|在那儿，他已走向永恒。|Over there, he has passed into eternity.
+10994|他的作息很有规律。|His daily routine is very regular.

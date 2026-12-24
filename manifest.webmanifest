@@ -1,0 +1,23 @@
+{
+  "name": "HSK Snow: Chinese for the new HSK",
+  "short_name": "HSK Snow",
+  "description": "Flashcards, sentences, quizzes and Mandarin audio for HSK 3.0, levels 1 to 9.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#b5dcf0",
+  "theme_color": "#b5dcf0",
+  "lang": "en",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "HSK 1 flashcards", "url": "./index.html#hsk-1" },
+    { "name": "HSK 1 sentences", "url": "./index.html#hsk-1-sentences" },
+    { "name": "Resources", "url": "./index.html#resources" }
+  ]
+}

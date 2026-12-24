@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HSK 3 · HSK Snow</title>
+<meta name="claude:search" content="A free study site for the new HSK 3.0 Chinese exam, levels 1 to 9. Each level has flashcards with tone contours, a quiz, a searchable word list and a list of study resources with links. Snowy winter look with bright and dark modes, still or falling snow, and spoken Mandarin. Also known as an HSK vocabulary trainer, with recorded audio and an example sentence for every word.">
+<meta name="description" content="Flashcards, quizzes, example sentences and Mandarin audio for the new HSK 3.0, levels 1 to 9.">
+<meta name="theme-color" content="#b5dcf0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='12' fill='%23e2571e'/%3E%3Cpath d='M5 14Q9 4 16 5T27 14Q22 10 19 14T13 13T5 14' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{const s=JSON.parse(localStorage.getItem('hsk-snow-settings')||'{}');document.documentElement.dataset.mode=s.mode||(document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))}catch(e){document.documentElement.dataset.mode='light'}</script>
+</head>
+<body data-start="hsk-3">
+<canvas id="snow" aria-hidden="true"></canvas>
+<header>
+  <nav aria-label="Levels" id="nav"></nav>
+  <section id="panel" class="card" hidden aria-label="Display and sound settings">
+    <div><h3>Light</h3><div class="seg" data-set="mode"><button data-v="light">Bright</button><button data-v="dark">Dark</button></div>
+      <h3 style="margin-top:16px">Snow</h3><div class="seg" data-set="snow"><button data-v="off">Off</button><button data-v="still">Still</button><button data-v="falling">Falling</button></div>
+      <label><span>Amount</span><input type="range" id="s-amount" min="10" max="150"></label></div>
+    <div><h3>Mandarin sound</h3>
+      <label><span>Voice</span><select id="s-voice"></select></label>
+      <label><span>Speed <b id="speed-now"></b></span><input type="range" id="s-speed" min="0.5" max="1.25" step="0.05"></label>
+      <label><input type="checkbox" id="s-auto"> Say each word automatically</label>
+      <p id="voice-note" class="small dim"></p></div>
+    <div><h3>Other sound</h3>
+      <label><input type="checkbox" id="s-effects"> Right and wrong tones</label>
+      <label><input type="checkbox" id="s-wind"> Soft winter wind</label>
+      <label><span>Volume</span><input type="range" id="s-volume" min="0" max="100"></label></div>
+    <div><h3>Sentences</h3>
+      <p class="small dim" style="margin:0">Pinyin</p><div class="seg" data-set="sentPy"><button data-v="show">Show</button><button data-v="tap">Tap to see</button><button data-v="hide">Hide</button></div>
+      <p class="small dim" style="margin:12px 0 0">English</p><div class="seg" data-set="sentEn"><button data-v="show">Show</button><button data-v="tap">Tap to see</button><button data-v="hide">Hide</button></div></div>
+    <div id="app-box"><h3>App</h3><p id="app-note" class="small dim" style="margin-top:0"></p><div class="row"><button id="install" class="main" hidden>Install app</button><button id="offline" hidden></button></div><p id="off-note" class="small" role="status"></p></div>
+  </section>
+</header>
+<main id="main" tabindex="-1"><noscript>This study site needs JavaScript.</noscript></main>
+<footer>© 2026 Zubair Ahmed. Code under the MIT licence. Word levels follow the HSK 3.0 syllabus of November 2025. An independent study project, not connected with the exam body. English definitions are based on CC-CEDICT, CC BY-SA 4.0.</footer>
+<script src="assets/resources.js"></script>
+<script src="assets/snow.js"></script>
+<script src="assets/sound.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,501 @@
+﻿No.,Simplified,Traditional,Pinyin,Part of speech,English,Study set,Example,Example pinyin,Example English
+501,阿姨,阿姨,āyí,noun,aunt; auntie,Family and relationships,阿姨给我买了衣服。,Āyí gěi wǒ mǎi le yīfu.,My aunt bought me clothes.
+841,叔叔,叔叔,shūshu,noun,uncle (father's younger brother),Family and relationships,我叔叔是医生，他很忙。,"Wǒ shūshu shì yīshēng, tā hěn máng.","My uncle is a doctor, he is very busy."
+713,姐妹,姐妹,jiěmèi,noun,sisters,Family and relationships,那对姐妹长得很像。,Nà duì jiěmèi zhǎng de hěn xiàng.,That pair of sisters looks very alike.
+631,夫妻,夫妻,fūqī,noun,husband and wife; married couple,Family and relationships,这对夫妻住在北京。,Zhè duì fūqī zhù zài Běijīng.,This couple lives in Beijing.
+503,爱人,愛人,àiren,noun,husband or wife; spouse,Family and relationships,她爱人很喜欢她。,Tā àiren hěn xǐhuan tā.,Her lover likes her very much.
+574,大人,大人,dàren,noun,adult; grown-up,Family and relationships,请问大人去哪里？,Qǐngwèn dàren qù nǎlǐ?,"May I ask where you are going, sir?"
+746,老人,老人,lǎorén,noun,elderly person,Family and relationships,老人很爱喝茶。,Lǎorén hěn ài hē chá.,The elderly like to drink tea.
+774,男人,男人,nánrén,noun,man,Family and relationships,他是一个中国男人。,Tā shì yí gè Zhōngguó nánrén.,He is a Chinese male.
+787,女人,女人,nǚrén,noun,woman,Family and relationships,那个女人在前面买苹果。,Nàge nǚrén zài qiánmiàn mǎi píngguǒ.,That woman is buying apples in front.
+775,男生,男生,nánshēng,noun,boy; male student,Family and relationships,图书馆里有很多安静的男生。,Túshūguǎn lǐ yǒu hěn duō ānjìng de nánshēng.,There are many quiet schoolboys in the library.
+788,女生,女生,nǚshēng,noun,girl; female student,Family and relationships,这位女生作为交换生去了国外。,Zhè wèi nǚshēng zuòwéi jiāohuàn shēng qù le guó wài.,This schoolgirl went abroad as an exchange student.
+758,邻居,鄰居,línjū,noun,neighbour,Family and relationships,我和邻居的关系很好。,Wǒ hé línjū de guānxì hěn hǎo.,My relationship with my neighbor is very good.
+736,客人,客人,kèrén,noun,guest; customer,Family and relationships,我的客人明天到。,Wǒ de kèrén míngtiān dào.,My visitor will arrive tomorrow.
+532,别人,別人,biérén,pronoun,other people,Family and relationships,他总是冲着别人发脾气。,Tā zǒngshì chōng zhe biérén fā píqi.,He always loses his temper at others.
+798,其他,其他,qítā,pronoun,other; else; the rest,Family and relationships,你还要其他吗？,Nǐ hái yào qítā ma?,Do you want anything else?
+531,别的,別的,biéde,pronoun,other; else,Family and relationships,我们去别的地方看看吧。,Wǒmen qù biéde dìfāng kàn kàn ba.,Let's go look at other places.
+962,咱们,咱們,zánmen,pronoun,we; us (including you),Family and relationships,咱们走吧，好吗？,"Zánmen zǒu ba, hǎo ma?",Shall you and I go now?
+711,结婚,結婚,jiéhūn,verb,to get married,Family and relationships,她准备和男朋友结婚。,Tā zhǔnbèi hé nánpéngyou jiéhūn.,She is preparing to marry her boyfriend.
+563,出生,出生,chūshēng,verb,to be born,Family and relationships,那个孩子出生时非常健康。,Nàge háizi chūshēng shí fēicháng jiànkāng.,The child was very healthy when he was born.
+654,关系,關係,guānxì,noun/(verb),relationship; connection,Family and relationships,我和他的关系很好。,Wǒ hé tā de guānxì hěn hǎo.,He and I get along well.
+826,身边,身邊,shēnbiān,noun,at one's side,Family and relationships,请坐在我的身边。,Qǐng zuò zài wǒ de shēnbiān.,Please sit by my side.
+861,头发,頭髮,tóufa,noun,hair,Body and health,我昨天去剪了头发。,Wǒ zuótiān qù jiǎn le tóufa.,I went to get a haircut yesterday.
+750,脸,臉,liǎn,noun,face,Body and health,她的脸红了。,Tā de liǎn hóng le.,Her face went red.
+612,耳朵,耳朵,ěrduo,noun,ear,Body and health,这个杯子有两个耳朵。,Zhège bēizi yǒu liǎng gè ěrduo.,This cup has two handles.
+995,嘴,嘴,zuǐ,noun,mouth,Body and health,请张开嘴。,Qǐng zhāng kāi zuǐ.,Please open your mouth.
+916,牙,牙,yá,noun,tooth,Body and health,睡觉前要刷牙。,Shuìjiào qián yào shuā yá.,Brush your teeth before going to sleep.
+864,腿,腿,tuǐ,noun,leg,Body and health,我的腿很疼。,Wǒ de tuǐ hěn téng.,My leg hurts a lot.
+705,脚,腳,jiǎo,noun,foot,Body and health,我的脚有点儿疼。,Wǒ de jiǎo yǒudiǎnr téng.,My foot hurts a little.
+827,身高,身高,shēngāo,noun,height (of a person),Body and health,你身高是多少？,Nǐ shēngāo shì duōshao?,What is your height?
+638,感冒,感冒,gǎnmào,noun/verb,a cold; to catch a cold,Body and health,我对这本书不感冒。,Wǒ duì zhè běn shū bù gǎnmào.,I am not interested in this book.
+615,发烧,發燒,fāshāo,verb,to have a fever,Body and health,他昨天发烧，没去学校。,"Tā zuótiān fāshāo, méi qù xuéxiào.",He had a fever yesterday and didn't go to school.
+537,病人,病人,bìngrén,noun,patient; sick person,Body and health,那个病人很累。,Nàge bìngrén hěn lèi.,That sick person is very tired.
+988,住院,住院,zhùyuàn,verb,to be in hospital,Body and health,他因为生病必须住院。,Tā yīnwèi shēngbìng bìxū zhùyuàn.,He must stay in the hospital because he is ill.
+564,出院,出院,chūyuàn,verb,to leave hospital,Body and health,爷爷身体好了，准备出院。,"Yéye shēntǐ hǎo le, zhǔnbèi chūyuàn.",Grandpa is feeling better and is preparing to be discharged.
+698,检查,檢查,jiǎnchá,verb,to check; examination,Body and health,我检查我的书包。,Wǒ jiǎnchá wǒ de shūbāo.,I check my schoolbag.
+702,健康,健康,jiànkāng,adjective,healthy; health,Body and health,我喜欢吃健康的水果。,Wǒ xǐhuan chī jiànkāng de shuǐguǒ.,I like eating healthy fruit.
+608,锻炼,鍛鍊,duànliàn,verb,to exercise; to work out,Body and health,我经常去操场锻炼。,Wǒ jīngcháng qù cāochǎng duànliàn.,I often go to the sports field to exercise.
+793,胖,胖,pàng,adjective,fat,Body and health,我最近胖了一点儿。,Wǒ zuìjìn pàng le yìdiǎnr.,I have put on a little weight recently.
+840,瘦,瘦,shòu,adjective,thin,Body and health,你怎么瘦了？,Nǐ zěnme shòu le?,How come you have got thinner?
+502,矮,矮,ǎi,adjective,short (height),Body and health,弟弟比我矮。,Dìdi bǐ wǒ ǎi.,My younger brother is shorter than me.
+887,洗澡,洗澡,xǐzǎo,verb,to take a shower or bath,Body and health,洗澡后我很舒服。,Xǐzǎo hòu wǒ hěn shūfu.,I feel very comfortable after bathing.
+917,牙刷,牙刷,yáshuā,noun,toothbrush,Body and health,你有新的牙刷吗？,Nǐ yǒu xīn de yáshuā ma?,Do you have a new toothbrush?
+844,刷,刷,shuā,verb,to brush,Body and health,我每天刷两次牙。,Wǒ měi tiān shuā liǎng cì yá.,I brush my teeth twice a day.
+579,担心,擔心,dānxīn,verb,to worry,Feelings and character,别担心，我会去学校。,"Bié dānxīn, wǒ huì qù xuéxiào.","Don't be anxious, I will go to school."
+626,放心,放心,fàngxīn,verb,to feel at ease; to rest assured,Feelings and character,妈妈，你放心吧。,"Māma, nǐ fàngxīn ba.","Mom, please feel relieved."
+729,开心,開心,kāixīn,adjective,happy,Feelings and character,我们一起去开心一下。,Wǒmen yìqǐ qù kāixīn yíxià.,Let's go have a great time together.
+779,难过,難過,nánguò,adjective,sad,Feelings and character,中文很难过。,Zhōngwén hěn nánguò.,Chinese is very difficult to pass (or master).
+662,害怕,害怕,hàipà,verb,to be afraid,Feelings and character,我从小就害怕看恐怖电影。,Wǒ cóngxiǎo jiù hàipà kàn kǒngbù diànyǐng.,I have been afraid of watching horror movies since I was a child.
+790,怕,怕,pà,verb/(adverb),to be afraid of,Feelings and character,你怕狗吗？,Nǐ pà gǒu ma?,Are you afraid of dogs?
+969,着急,著急,zháojí,adjective,anxious; in a hurry,Feelings and character,快考试了，我有点着急。,"Kuài kǎoshì le, wǒ yǒu diǎn zháojí.","The exam is coming, I feel a sense of urgency."
+691,急,急,jí,adjective/verb,urgent; anxious,Feelings and character,别急，还有时间。,"Bié jí, hái yǒu shíjiān.","Don't rush, there is still time."
+829,生气,生氣,shēngqì,verb,to get angry,Feelings and character,他不高兴，他生气了。,"Tā bù gāoxìng, tā shēngqì le.","He is not happy, he is angry."
+740,哭,哭,kū,verb,to cry,Feelings and character,别哭了，没事的。,"Bié kū le, méishì de.","Don't cry, it's all right."
+767,满意,滿意,mǎnyì,verb,satisfied,Feelings and character,他买到了满意的衣服。,Tā mǎi dào le mǎnyì de yīfu.,He bought clothes to his satisfaction.
+814,热情,熱情,rèqíng,adjective,warm; enthusiastic,Feelings and character,他学习很有热情。,Tā xuéxí hěn yǒu rèqíng.,He has a lot of passion for study.
+570,聪明,聰明,cōngmíng,adjective,clever; smart,Feelings and character,皇后在电影里非常聪明。,Huánghòu zài diànyǐng lǐ fēicháng cōngmíng.,The empress is very clever in the movie.
+817,认真,認真,rènzhēn,adjective,serious; careful,Feelings and character,他是认真的吗？,Tā shì rènzhēn de ma?,Is he serious?
+786,努力,努力,nǔlì,verb/adjective,hard-working; to try hard,Feelings and character,医生叫我多努力休息。,Yīshēng jiào wǒ duō nǔlì xiūxi.,The doctor told me to make an effort to rest more.
+732,可爱,可愛,kě’ài,adjective,cute; lovely,Feelings and character,他有一个可爱的女儿。,Tā yǒu yí gè kě’ài de nǚ’ér.,He has a lovely daughter.
+784,年轻,年輕,niánqīng,adjective,young,Feelings and character,你看起来很年轻。,Nǐ kàn qǐlái hěn niánqīng.,You look very young.
+799,奇怪,奇怪,qíguài,adjective,strange,Feelings and character,我不奇怪你这么做。,Wǒ bù qíguài nǐ zhème zuò.,I don't marvel at you doing this.
+888,喜爱,喜愛,xǐ’ài,verb,to love; to be fond of,Feelings and character,他喜爱在周末去运动。,Tā xǐ’ài zài zhōumò qù yùndòng.,He is fond of exercising on weekends.
+639,感兴趣,感興趣,gǎn xìngqù,,to be interested in,Feelings and character,你对中国电影感兴趣吗？,Nǐ duì Zhōngguó diànyǐng gǎn xìngqù ma?,Are you interested in Chinese movies?
+910,兴趣,興趣,xìngqù,noun,interest,Feelings and character,这家公司的发展前景引起了投资者的广泛兴趣。,Zhè jiā gōngsī de fāzhǎn qiánjǐng yǐnqǐ le tóuzī zhě de guǎngfàn xìngqù.,The development prospects of this company have aroused widespread interest among investors.
+655,关心,關心,guānxīn,verb,to care about,Feelings and character,我们应该多关心身边的朋友。,Wǒmen yīnggāi duō guānxīn shēnbiān de péngyou.,We should be more concerned about the friends around us.
+610,饿,餓,è,adjective,hungry,Feelings and character,我饿了，有吃的吗？,"Wǒ è le, yǒu chī de ma?","I'm hungry, is there anything to eat?"
+515,饱,飽,bǎo,adjective,full (after eating),Feelings and character,我吃饱了，谢谢。,"Wǒ chī bǎo le, xièxie.","I'm full, thank you."
+734,渴,渴,kě,adjective,thirsty,Feelings and character,我很渴，想喝水。,"Wǒ hěn kě, xiǎng hē shuǐ.",I'm thirsty and want some water.
+879,屋子,屋子,wūzi,noun,room; house,Home,他买了一间新的屋子。,Tā mǎi le yì jiān xīn de wūzi.,He bought a new house.
+623,房子,房子,fángzi,noun,house; flat,Home,我有一个大房子。,Wǒ yǒu yí gè dà fángzi.,I have a big house.
+508,搬,搬,bān,verb,"to move (heavy things, home)",Home,我们把桌子搬到外面吧。,Wǒmen bǎ zhuōzi bān dào wàimiàn ba.,Let's move the table outside.
+509,搬家,搬家,bānjiā,verb,to move house,Home,请把这些书搬家去图书馆。,Qǐng bǎ zhèxiē shū bānjiā qù túshūguǎn.,Please move these books to the library.
+761,楼梯,樓梯,lóutī,noun,stairs,Home,请走楼梯，不要坐电梯。,"Qǐng zǒu lóutī, búyào zuò diàntī.",Please take the stairs instead of the elevator.
+594,电梯,電梯,diàntī,noun,lift; elevator,Home,请站在电梯的右边。,Qǐng zhàn zài diàntī de yòubian.,Please stand on the right side of the escalator.
+588,灯,燈,dēng,noun,lamp; light,Home,请把灯打开。,Qǐng bǎ dēng dǎkāi.,Please turn on the light.
+739,空调,空調,kōngtiáo,noun,air conditioner,Home,今天太热了，请打开空调。,"Jīntiān tài rè le, qǐng dǎkāi kōngtiáo.","It is too hot today, please turn on the air conditioning."
+536,冰箱,冰箱,bīngxiāng,noun,fridge,Home,冰箱坏了，不能用了。,"Bīngxiāng huài le, bù néng yòng le.",The refrigerator is broken and cannot be used.
+886,洗衣机,洗衣機,xǐyījī,noun,washing machine,Home,我想买一台新的洗衣机。,Wǒ xiǎng mǎi yì tái xīn de xǐyījī.,I want to buy a new washing machine.
+822,沙发,沙發,shāfā,noun,sofa,Home,他在网上坐了沙发。,Tā zài wǎngshang zuò le shāfā.,He took the first reply online.
+875,卫生间,衛生間,wèishēngjiān,noun,bathroom; toilet,Home,他正在卫生间里洗手。,Tā zhèngzài wèishēngjiān lǐ xǐ shǒu.,He is washing his hands in the toilet.
+571,打扫,打掃,dǎsǎo,verb,to clean; to sweep,Home,他每天早上打扫门口。,Tā měi tiān zǎoshang dǎsǎo ménkǒu.,He sweeps the doorway every morning.
+821,扫,掃,sǎo,verb,to sweep,Home,他在扫地。,Tā zài sǎo dì.,He is sweeping the floor.
+636,干净,乾淨,gānjìng,adjective,clean,Home,她把衣服整理得很干净。,Tā bǎ yīfu zhěnglǐ de hěn gānjìng.,She organized the clothes very neatly.
+963,脏,髒,zāng,adjective,dirty,Home,这件衣服脏了。,Zhè jiàn yīfu zāng le.,This piece of clothing is dirty.
+675,花园,花園,huāyuán,noun,garden,Home,周末我喜欢在花园里看书。,Zhōumò wǒ xǐhuan zài huāyuán lǐ kàn shū.,I like reading books in the garden on weekends.
+897,小区,小區,xiǎoqū,noun,residential compound,Home,我家住在那个新的小区。,Wǒ jiā zhù zài nàge xīn de xiǎoqū.,My family lives in that new housing estate.
+893,箱子,箱子,xiāngzi,noun,box; suitcase,Home,那个旧箱子是红色的。,Nàge jiù xiāngzi shì hóngsè de.,That old chest is red.
+820,伞,傘,sǎn,noun,umbrella,Home,下雨了，你带伞了吗？,"Xià yǔ le, nǐ dài sǎn le ma?","It's raining, did you bring an umbrella?"
+545,菜单,菜單,càidān,noun,menu,Food and drink,请给我看一看菜单。,Qǐng gěi wǒ kàn yí kàn càidān.,Please show me the menu.
+871,碗,碗,wǎn,noun,bowl,Food and drink,桌子上有三个碗。,Zhuōzi shàng yǒu sān gè wǎn.,There are three bowls on the table.
+792,盘子,盤子,pánzi,noun,plate,Food and drink,这盘子里的菜很好吃。,Zhè pánzi lǐ de cài hěn hǎochī.,The dish on this plate is delicious.
+741,筷子,筷子,kuàizi,noun,chopsticks,Food and drink,你会用筷子吃饭吗？,Nǐ huì yòng kuàizi chī fàn ma?,Do you know how to eat with chopsticks?
+825,勺子,勺子,sháozi,noun,spoon,Food and drink,请给我一个勺子。,Qǐng gěi wǒ yí gè sháozi.,Please give me a spoon.
+796,瓶子,瓶子,píngzi,noun,bottle,Food and drink,他小心地把瓶子放在桌子上。,Tā xiǎoxīn de bǎ píngzi fàng zài zhuōzi shàng.,He carefully placed the bottle on the table.
+785,牛,牛,niú,noun/(adjective),cow; ox,Food and drink,草地上有很多牛。,Cǎodì shàng yǒu hěn duō niú.,There are many cows on the grass.
+918,羊,羊,yáng,noun,sheep; goat,Food and drink,爷爷家有五只羊。,Yéye jiā yǒu wǔ zhī yáng.,There are five sheep at Grandpa's home.
+689,鸡,雞,jī,noun,chicken,Food and drink,奶奶养了十只鸡。,Nǎinai yǎng le shí zhī jī.,Grandma keeps ten chickens.
+892,香蕉,香蕉,xiāngjiāo,noun,banana,Food and drink,请帮我买一些苹果和香蕉。,Qǐng bāng wǒ mǎi yìxiē píngguǒ hé xiāngjiāo.,Please help me buy some apples and bananas.
+883,西瓜,西瓜,xīguā,noun,watermelon,Food and drink,这个西瓜很甜。,Zhège xīguā hěn tián.,This watermelon is very sweet.
+580,蛋糕,蛋糕,dàngāo,noun,cake,Food and drink,生日那天，妈妈给我买了一个蛋糕。,"Shēngrì nà tiān, māma gěi wǒ mǎi le yí gè dàngāo.","On my birthday, Mom bought me a cake."
+850,糖,糖,táng,noun,sugar; sweets,Food and drink,我的咖啡不要糖。,Wǒ de kāfēi búyào táng.,"No sugar in my coffee, please."
+535,冰激凌,冰激凌,bīngjīlíng,noun,ice cream,Food and drink,孩子们最爱吃冰激凌。,Háizi men zuì ài chī bīngjīlíng.,Children love ice cream most.
+534,冰,冰,bīng,noun/(verb),ice,Food and drink,我要一杯冰水。,Wǒ yào yì bēi bīngshuǐ.,I'd like a glass of iced water.
+620,方便面,方便麵,fāngbiànmiàn,noun,instant noodles,Food and drink,我中午经常吃方便面。,Wǒ zhōngwǔ jīngcháng chī fāngbiànmiàn.,I often eat instant noodles at noon.
+742,矿泉水,礦泉水,kuàngquánshuǐ,noun,mineral water,Food and drink,请帮我买一瓶矿泉水。,Qǐng bāng wǒ mǎi yì píng kuàngquánshuǐ.,Please help me buy a bottle of mineral water.
+938,饮料,飲料,yǐnliào,noun,drink; beverage,Food and drink,这种饮料很好喝。,Zhè zhǒng yǐnliào hěn hǎo hē.,This type of beverage is delicious.
+794,啤酒,啤酒,píjiǔ,noun,beer,Food and drink,你想喝啤酒还是水？,Nǐ xiǎng hē píjiǔ háishi shuǐ?,Do you want to drink beer or water?
+720,酒,酒,jiǔ,noun,alcohol; wine,Food and drink,开车不能喝酒。,Kāichē bù néng hē jiǔ.,You can't drink alcohol if you are driving.
+855,甜,甜,tián,adjective,sweet,Food and drink,这个西瓜真甜。,Zhège xīguā zhēn tián.,This watermelon is really sweet.
+905,新鲜,新鮮,xīnxiān,adjective,fresh,Food and drink,这些牛奶非常新鲜。,Zhèxiē niúnǎi fēicháng xīnxiān.,This milk is very fresh.
+553,尝,嘗,cháng,verb,to taste,Food and drink,你尝一下这个菜。,Nǐ cháng yíxià zhège cài.,Try this dish.
+866,外卖,外賣,wàimài,verb/noun,takeaway; food delivery,Food and drink,外卖送到家里了。,Wàimài sòng dào jiā lǐ le.,The takeout has arrived at home.
+809,请客,請客,qǐngkè,verb,to treat someone (to a meal),Food and drink,你是请客的人吗？,Nǐ shì qǐngkè de rén ma?,Are you the person entertaining the guests?
+1000,做客,做客,zuòkè,verb,to visit as a guest,Food and drink,周末我去朋友家做客。,Zhōumò wǒ qù péngyou jiā zuòkè.,I am going to a friend's house as a guest this weekend.
+558,衬衫,襯衫,chènshān,noun,shirt,Clothes and shopping,她穿白衬衫很好看。,Tā chuān bái chènshān hěn hǎokàn.,She looks good wearing a white blouse.
+824,上衣,上衣,shàngyī,noun,top; jacket,Clothes and shopping,他今天穿了一件白上衣。,Tā jīntiān chuān le yí jiàn bái shàngyī.,He is wearing a white upper garment today.
+577,大衣,大衣,dàyī,noun,coat; overcoat,Clothes and shopping,那件大衣多少钱？,Nà jiàn dàyī duōshao qián?,How much is that topcoat?
+812,裙子,裙子,qúnzi,noun,skirt,Clothes and shopping,这条裙子太贵了。,Zhè tiáo qúnzi tài guì le.,This skirt is too expensive.
+606,短裤,短褲,duǎnkù,noun,shorts,Clothes and shopping,我想买一条短裤。,Wǒ xiǎng mǎi yì tiáo duǎnkù.,I want to buy a pair of shorts.
+901,鞋,鞋,xié,noun,shoe,Clothes and shopping,这双鞋太小了。,Zhè shuāng xié tài xiǎo le.,These shoes are too small.
+845,双,雙,shuāng,measure word,pair (measure word),Clothes and shopping,我想买一双新鞋。,Wǒ xiǎng mǎi yì shuāng xīn xié.,I want to buy a new pair of shoes.
+834,试,試,shì,verb,to try,Clothes and shopping,我可以试一下吗？,Wǒ kěyǐ shì yíxià ma?,Can I try it on?
+680,换,換,huàn,verb,to change; to swap,Clothes and shopping,我想换一件大一点儿的。,Wǒ xiǎng huàn yí jiàn dà yìdiǎnr de.,I want to change it for a bigger one.
+667,合适,合適,héshì,adjective,suitable; right size,Clothes and shopping,这双鞋的大小非常合适。,Zhè shuāng xié de dàxiǎo fēicháng héshì.,The size of this pair of shoes is very suitable.
+907,信用卡,信用卡,xìnyòngkǎ,noun,credit card,Clothes and shopping,你可以用信用卡付钱吗？,Nǐ kěyǐ yòng xìnyòngkǎ fù qián ma?,Can you pay by credit card?
+937,银行卡,銀行卡,yínhángkǎ,noun,bank card,Clothes and shopping,我用银行卡在超市买东西。,Wǒ yòng yínhángkǎ zài chāoshì mǎi dōngxi.,I use my bank card to buy things at the supermarket.
+725,卡,卡,kǎ,noun,card,Clothes and shopping,这里可以用卡吗？,Zhèlǐ kěyǐ yòng kǎ ma?,Can I use a card here?
+936,银行,銀行,yínháng,noun,bank,Clothes and shopping,我要去银行换钱。,Wǒ yào qù yínháng huàn qián.,I want to go to the bank to exchange money.
+833,市,市,shì,noun,city; market,Clothes and shopping,我住在西安市。,Wǒ zhù zài Xī’ān shì.,I live in the city of Xi'an.
+913,选,選,xuǎn,verb,to choose,Clothes and shopping,你选哪一个？,Nǐ xuǎn nǎ yí gè?,Which one do you choose?
+914,选择,選擇,xuǎnzé,verb,to choose; choice,Clothes and shopping,他选择了这家公司工作。,Tā xuǎnzé le zhè jiā gōngsī gōngzuò.,He chose this company to work for.
+648,公斤,公斤,gōngjīn,measure word,kilogram,Clothes and shopping,这只猫五公斤。,Zhè zhī māo wǔ gōngjīn.,This cat is five kilograms.
+716,斤,斤,jīn,measure word,half a kilogram (500 g),Clothes and shopping,我买了两斤苹果。,Wǒ mǎi le liǎng jīn píngguǒ.,I bought a kilo of apples.
+704,角,角,jiǎo,measure word,0.1 yuan; corner,Clothes and shopping,这支笔五元五角。,Zhè zhī bǐ wǔ yuán wǔ jiǎo.,This pen is 5.5 yuan.
+721,旧,舊,jiù,adjective,old; used,Clothes and shopping,这本书很旧。,Zhè běn shū hěn jiù.,This book is very old.
+681,黄色,黃色,huángsè,noun,yellow,Clothes and shopping,我的自行车是黄色的。,Wǒ de zìxíngchē shì huángsè de.,My bicycle is yellow.
+744,蓝,藍,lán,adjective,blue,Clothes and shopping,今天的天真蓝。,Jīntiān de tiān zhēn lán.,The sky is really blue today.
+507,班级,班級,bānjí,noun,class (group of students),School and study,班级里的同学都非常友好。,Bānjí lǐ de tóngxué dōu fēicháng yǒuhǎo.,The classmates in the class are very friendly.
+783,年级,年級,niánjí,noun,grade; year in school,School and study,他在学校读三年级。,Tā zài xuéxiào dú sān niánjí.,He is in third grade at school.
+565,初中,初中,chūzhōng,noun,junior high school,School and study,我弟弟在上初中。,Wǒ dìdi zài shàng chūzhōng.,My younger brother is in junior high school.
+915,学期,學期,xuéqī,noun,school term; semester,School and study,下个学期我有中文课。,Xià gè xuéqī wǒ yǒu Zhōngwén kè.,I have Chinese class next term.
+899,校园,校園,xiàoyuán,noun,campus,School and study,我的学校校园很漂亮。,Wǒ de xuéxiào xiàoyuán hěn piàoliang.,My school's campus is beautiful.
+900,校长,校長,xiàozhǎng,noun,headteacher; university president,School and study,我昨天给校长写了一封信。,Wǒ zuótiān gěi xiàozhǎng xiě le yì fēng xìn.,I wrote a letter to the headmaster yesterday.
+863,图书馆,圖書館,túshūguǎn,noun,library,School and study,图书馆明天早上八点开门。,Túshūguǎn míngtiān zǎoshang bā diǎn kāi mén.,The library opens at eight o'clock tomorrow morning.
+669,黑板,黑板,hēibǎn,noun,blackboard,School and study,那儿有一块黑板。,Nàr yǒu yí kuài hēibǎn.,There is a blackboard there.
+737,课本,課本,kèběn,noun,textbook,School and study,我正在复习数学课本。,Wǒ zhèngzài fùxí shùxué kèběn.,I am reviewing the math textbook.
+738,课文,課文,kèwén,noun,lesson text,School and study,老师读课文。,Lǎoshī dú kèwén.,The teacher reads the text.
+999,作业,作業,zuòyè,noun,homework,School and study,他还没完成作业。,Tā hái méi wánchéng zuòyè.,He hasn't finished his homework yet.
+751,练,練,liàn,verb,to practise,School and study,我每天练字。,Wǒ měi tiān liàn zì.,I practise handwriting every day.
+752,练习,練習,liànxí,verb/noun,to practise; exercise,School and study,请做一个练习。,Qǐng zuò yí gè liànxí.,Please do one drill.
+634,复习,復習,fùxí,verb,to review; to revise,School and study,我们要复习课文。,Wǒmen yào fùxí kèwén.,We want to do a revision of the text.
+523,笔记,筆記,bǐjì,noun,notes,School and study,他在写一些笔记。,Tā zài xiě yìxiē bǐjì.,He is writing some literary sketches.
+524,笔记本,筆記本,bǐjìběn,noun,notebook; laptop,School and study,他的笔记本很贵。,Tā de bǐjìběn hěn guì.,His laptop is very expensive.
+569,词典,詞典,cídiǎn,noun,dictionary,School and study,请给我那本词典。,Qǐng gěi wǒ nà běn cídiǎn.,Please give me that dictionary.
+992,字典,字典,zìdiǎn,noun,character dictionary,School and study,我不认识这个汉字，请查查字典。,"Wǒ bú rènshi zhège Hànzì, qǐng zhā zhā zìdiǎn.",I don't know this Chinese character; please look it up in the dictionary.
+804,铅笔,鉛筆,qiānbǐ,noun,pencil,School and study,我的铅笔断了。,Wǒ de qiānbǐ duàn le.,My pencil is broken.
+559,成绩,成績,chéngjì,noun,grades; results,School and study,他在学校的成绩很好。,Tā zài xuéxiào de chéngjì hěn hǎo.,His performance records at school are very good.
+846,水平,水平,shuǐpíng,noun,level,School and study,他的汉语水平好。,Tā de Hànyǔ shuǐpíng hǎo.,His Chinese level is good.
+843,数学,數學,shùxué,noun,mathematics,School and study,传统的算盘是数学工具。,Chuántǒng de suànpán shì shùxué gōngjù.,The traditional abacus is a mathematical tool.
+749,历史,歷史,lìshǐ,noun,history,School and study,老师给我们讲了很多历史故事。,Lǎoshī gěi wǒmen jiǎng le hěn duō lìshǐ gùshi.,The teacher told us many history stories.
+853,体育,體育,tǐyù,noun,physical education; sports,School and study,今天有体育课。,Jīntiān yǒu tǐyù kè.,There is a physical education class today.
+867,外语,外語,wàiyǔ,noun,foreign language,School and study,为了提高外语水平，他经常看原版电影。,"Wèile tígāo wàiyǔ shuǐpíng, tā jīngcháng kàn yuán bǎn diànyǐng.","In order to improve his foreign language proficiency, he often watches original-version movies."
+759,留学,留學,liúxué,verb,to study abroad,School and study,他打算申请去美国留学。,Tā dǎsuàn shēnqǐng qù Měiguó liúxué.,He plans to apply to study abroad in the United States.
+760,留学生,留學生,liúxuéshēng,noun,international student,School and study,这几个留学生会说中文。,Zhè jǐ gè liúxuéshēng huì shuō Zhōngwén.,These international students can speak Chinese.
+627,放学,放學,fàngxué,verb,school finishes for the day,School and study,下午三点放学。,Xiàwǔ sān diǎn fàngxué.,School ends at 3:00 PM.
+561,迟到,遲到,chídào,verb,to be late,School and study,你今天为什么迟到了？,Nǐ jīntiān wèi shénme chídào le?,Why were you late today?
+708,节,節,jié,measure word/noun/(verb),measure word for lessons; festival,School and study,我们今天有四节课。,Wǒmen jīntiān yǒu sì jié kè.,We have four lessons today.
+722,句,句,jù,measure word,measure word for sentences,School and study,这句话是什么意思？,Zhè jù huà shì shénme yìsi?,What does this sentence mean?
+723,句子,句子,jùzi,noun,sentence,School and study,你会写这个句子吗？,Nǐ huì xiě zhège jùzi ma?,Can you write this sentence?
+607,段,段,duàn,measure word,section; paragraph,School and study,请读第一段。,Qǐng dú dì yī duàn.,Please read the first paragraph.
+921,页,頁,yè,measure word,page,School and study,请看第十页。,Qǐng kàn dì shí yè.,Please look at page ten.
+529,遍,遍,biàn,measure word,times through (from start to end),School and study,请再说一遍。,Qǐng zài shuō yí biàn.,Please say it once more.
+781,难题,難題,nántí,noun,difficult problem,School and study,老师帮我解决了这个难题。,Lǎoshī bāng wǒ jiějué le zhège nántí.,The teacher helped me solve this difficult problem.
+703,讲,講,jiǎng,verb,to speak; to explain,Thinking and talking,老师在讲故事。,Lǎoshī zài jiǎng gùshi.,The teacher is telling a story.
+755,聊,聊,liáo,verb,to chat,Thinking and talking,我们聊了两个小时。,Wǒmen liáo le liǎng gè xiǎoshí.,We chatted for two hours.
+756,聊天儿,聊天兒,liáotiānr,verb,to chat,Thinking and talking,下课以后，我们去咖啡馆聊天儿吧。,"Xiàkè yǐhòu, wǒmen qù kāfēi guǎn liáotiānr ba.",Let's go to the cafe to chat after class.
+609,对话,對話,duìhuà,verb,dialogue; to have a conversation,Thinking and talking,我想和你对话。,Wǒ xiǎng hé nǐ duìhuà.,I want to talk with you.
+682,回答,回答,huídá,verb,to answer; answer,Thinking and talking,他很快就回答了我的信。,Tā hěn kuài jiù huídá le wǒ de xìn.,He replied to my letter very quickly.
+830,声,聲,shēng,noun/measure word,sound; tone,Thinking and talking,请大声读课文。,Qǐng dàshēng dú kèwén.,Please read the text out loud.
+831,声音,聲音,shēngyīn,noun,sound; voice,Thinking and talking,我听不见你的声音。,Wǒ tīng bújiàn nǐ de shēngyīn.,I cannot hear your voice.
+952,语言,語言,yǔyán,noun,language,Thinking and talking,语言是沟通的工具。,Yǔyán shì gōutōng de gōngjù.,Language is a tool for communication.
+773,明白,明白,míngbai,adjective/verb,to understand; clear,Thinking and talking,做出明白的选择很重要。,Zuò chū míngbai de xuǎnzé hěn zhòngyào.,Making a sensible choice is very important.
+602,懂得,懂得,dǒngde,verb,to understand; to know how to,Thinking and talking,他懂得怎么做这个菜。,Tā dǒngde zěnme zuò zhège cài.,He understands how to cook this dish.
+757,了解,了解,liǎojiě,verb,to understand; to find out about,Thinking and talking,我很了解这个老师。,Wǒ hěn liǎojiě zhège lǎoshī.,I understand this teacher well.
+816,认为,認為,rènwéi,verb,to believe; to think that,Thinking and talking,老师认为你应该多看书。,Lǎoshī rènwéi nǐ yīnggāi duō kàn shū.,The teacher believes you should read more books.
+933,以为,以為,yǐwéi,verb,to think (mistakenly),Thinking and talking,我以为今天星期六。,Wǒ yǐwéi jīntiān xīngqī liù.,I thought today was Saturday.
+891,相信,相信,xiāngxìn,verb,to believe,Thinking and talking,我相信他是一个好医生。,Wǒ xiāngxìn tā shì yí gè hǎo yīshēng.,I believe he is a good doctor.
+857,听说,聽說,tīngshuō,verb,to hear that,Thinking and talking,我听说你去了学校。,Wǒ tīngshuō nǐ qù le xuéxiào.,I heard that you went to school.
+724,决定,決定,juédìng,verb/noun,to decide; decision,Thinking and talking,请做出你的决定。,Qǐng zuò chū nǐ de juédìng.,Please make your decision.
+572,打算,打算,dǎsuàn,verb/noun,to plan to; plan,Thinking and talking,你打算买这本书吗？,Nǐ dǎsuàn mǎi zhè běn shū ma?,Do you intend to buy this book?
+860,同意,同意,tóngyì,verb,to agree,Thinking and talking,爸爸同意我买书。,Bàba tóngyì wǒ mǎi shū.,Dad consents to me buying books.
+692,记,記,jì,verb,to remember; to write down,Thinking and talking,我把他的电话记下来了。,Wǒ bǎ tā de diànhuà jì xiàlái le.,I wrote down his phone number.
+874,忘记,忘記,wàngjì,verb,to forget,Thinking and talking,我差点忘记了你的生日。,Wǒ chà diǎn wàngjì le nǐ de shēngrì.,I almost forgot your birthday.
+815,认得,認得,rènde,verb,to recognise; to know,Thinking and talking,他认得很多汉字。,Tā rènde hěn duō Hànzì.,He knows many Chinese characters.
+650,故事,故事,gùshi,noun,story,Thinking and talking,他写这个故事。,Tā xiě zhège gùshi.,He writes this narrative.
+906,信,信,xìn,verb/noun,letter; to believe,Thinking and talking,你信不信？,Nǐ xìn bú xìn?,Do you believe it?
+859,同事,同事,tóngshì,noun,colleague,Work and society,我的同事很友好。,Wǒ de tóngshì hěn yǒuhǎo.,My colleague is very friendly.
+718,经理,經理,jīnglǐ,noun,manager,Work and society,经理有一个女儿。,Jīnglǐ yǒu yí gè nǚ’ér.,The manager has a daughter.
+512,办公室,辦公室,bàngōngshì,noun,office,Work and society,请到我的办公室来一下。,Qǐng dào wǒ de bàngōngshì lái yíxià.,Please come to my office for a moment.
+684,会议,會議,huìyì,noun,meeting; conference,Work and society,请参加这个会议。,Qǐng cānjiā zhège huìyì.,Please attend this conference.
+683,会,會,huì,noun,meeting,Work and society,下午三点有一个会。,Xiàwǔ sān diǎn yǒu yí gè huì.,There is a meeting at three this afternoon.
+727,开会,開會,kāihuì,verb,to have a meeting,Work and society,我下午去开会。,Wǒ xiàwǔ qù kāihuì.,I am going to attend a meeting this afternoon.
+647,工作日,工作日,gōngzuòrì,noun,working day,Work and society,工作日我一般不休息。,Gōngzuòrì wǒ yìbān bù xiūxi.,I generally do not rest on weekdays.
+847,司机,司機,sījī,noun,driver,Work and society,请告诉司机我们要去火车站。,Qǐng gàosu sījī wǒmen yào qù huǒchē zhàn.,Please tell the driver that we are going to the train station.
+961,运动员,運動員,yùndòngyuán,noun,athlete,Work and society,他是一名优秀的篮球运动员。,Tā shì yì míng yōuxiù de lánqiú yùndòngyuán.,He is an excellent basketball athlete.
+956,员,員,yuán,suffix,person who does a job (suffix),Work and society,她是一名服务员。,Tā shì yì míng fúwùyuán.,She is a waitress.
+676,画家,畫家,huàjiā,noun,painter; artist,Work and society,这个画家画得很好。,Zhège huàjiā huà de hěn hǎo.,This painter paints very well.
+772,名人,名人,míngrén,noun,famous person; celebrity,Work and society,报纸上有很多名人。,Bàozhǐ shàng yǒu hěn duō míngrén.,There are many celebrities in the newspaper.
+771,名单,名單,míngdān,noun,name list,Work and society,名单上有我的名字。,Míngdān shàng yǒu wǒ de míngzi.,My name is on the list.
+510,办,辦,bàn,verb,to do; to handle,Work and society,这件事很难办。,Zhè jiàn shì hěn nán bàn.,This matter is hard to deal with.
+511,办法,辦法,bànfǎ,noun,way; method,Work and society,我们想个办法吧。,Wǒmen xiǎng gè bànfǎ ba.,Let's think of a way to handle this.
+621,方法,方法,fāngfǎ,noun,method; way,Work and society,我们必须想出一个解决问题的最好方法。,Wǒmen bìxū xiǎng chū yí gè jiějué wèntí de zuìhǎo fāngfǎ.,We must think of the best method to solve the problem.
+714,解决,解決,jiějué,verb,to solve,Work and society,多喝水可以解决口渴。,Duō hē shuǐ kěyǐ jiějué kǒu kě.,Drinking more water can eliminate thirst.
+688,机会,機會,jīhuì,noun,opportunity,Work and society,再给我一次机会。,Zài gěi wǒ yí cì jīhuì.,Give me another chance.
+632,服务,服務,fúwù,verb,to serve; service,Work and society,他一生都在为祖国服务。,Tā yìshēng dōu zài wèi zǔguó fúwù.,He has served the motherland all his life.
+658,国家,國家,guójiā,noun,country,Work and society,你有几个国家的钱？,Nǐ yǒu jǐ gè guójiā de qián?,How many countries' currency do you have?
+832,世界,世界,shìjiè,noun,world,Work and society,我们要保护我们的世界。,Wǒmen yào bǎohù wǒmen de shìjiè.,We must protect our world.
+878,文化,文化,wénhuà,noun,culture,Work and society,我们要了解不同的文化。,Wǒmen yào liǎojiě bù tóng de wénhuà.,We need to understand different civilizations.
+904,新闻,新聞,xīnwén,noun,news,Work and society,妈妈在电视上看新闻。,Māma zài diànshì shàng kàn xīnwén.,Mom is watching the news on TV.
+516,报纸,報紙,bàozhǐ,noun,newspaper,Work and society,我有一份报纸。,Wǒ yǒu yí fèn bàozhǐ.,I have a newspaper.
+679,环境,環境,huánjìng,noun,environment,Work and society,房间的环境很干净。,Fángjiān de huánjìng hěn gānjìng.,The surroundings of the room are very clean.
+644,高铁,高鐵,gāotiě,noun,high-speed train,Travel and transport,我打算坐高铁去北京。,Wǒ dǎsuàn zuò gāotiě qù Běijīng.,I plan to take the high-speed rail to Beijing.
+567,船,船,chuán,noun,boat; vessel; ship,Travel and transport,我们坐船去吧。,Wǒmen zuò chuán qù ba.,Let's go by boat.
+991,自行车,自行車,zìxíngchē,noun,bicycle,Travel and transport,他的自行车坏了，不能骑了。,"Tā de zìxíngchē huài le, bù néng qí le.",His bicycle is broken and cannot be ridden.
+800,骑,騎,qí,verb,"to ride (bike, horse)",Travel and transport,我骑自行车上班。,Wǒ qí zìxíngchē shàngbān.,I ride a bike to work.
+803,汽车,汽車,qìchē,noun,car,Travel and transport,我去坐汽车。,Wǒ qù zuò qìchē.,I am going to take the bus.
+754,辆,輛,liàng,measure word,measure word for vehicles,Travel and transport,他买了一辆新车。,Tā mǎi le yí liàng xīn chē.,He bought a new car.
+802,起飞,起飛,qǐfēi,verb,to take off (plane),Travel and transport,飞机要起飞了。,Fēijī yào qǐfēi le.,The plane is about to take off.
+869,晚点,晚點,wǎndiǎn,verb,"to be delayed (train, plane)",Travel and transport,我们可以晚点吃饭吗？,Wǒmen kěyǐ wǎndiǎn chī fàn ma?,Can we eat a bit later?
+699,检票,檢票,jiǎnpiào,verb,to check tickets,Travel and transport,请到三号口检票。,Qǐng dào sān hào kǒu jiǎnpiào.,Please have your ticket checked at gate three.
+674,护照,護照,hùzhào,noun,passport,Travel and transport,请把你的护照给我。,Qǐng bǎ nǐ de hùzhào gěi wǒ.,Please give me your passport.
+909,行李,行李,xíngli,noun,luggage,Travel and transport,机场有行李车。,Jīchǎng yǒu xíngli chē.,There are baggage carts at the airport.
+533,宾馆,賓館,bīnguǎn,noun,hotel; guesthouse,Travel and transport,宾馆里有房间吗？,Bīnguǎn lǐ yǒu fángjiān ma?,Are there rooms in the lodge?
+944,游客,遊客,yóukè,noun,tourist,Travel and transport,欢迎新游客加入游戏。,Huānyíng xīn yóukè jiārù yóuxì.,Welcome the new guest player to join the game.
+592,地图,地圖,dìtú,noun,map,Travel and transport,请帮我找一下地图。,Qǐng bāng wǒ zhǎo yíxià dìtú.,Please help me look for the map.
+765,马路,馬路,mǎlù,noun,road; street,Travel and transport,请不要在马路上玩儿。,Qǐng búyào zài mǎlù shàng wánr.,Please do not play on the street.
+707,街,街,jiē,noun,street,Travel and transport,街上人很多。,Jiē shàng rén hěn duō.,There are many people in the street.
+763,路口,路口,lùkǒu,noun,intersection; crossing,Travel and transport,他在路口等我。,Tā zài lùkǒu děng wǒ.,He is waiting for me at the crossing.
+762,路边,路邊,lùbiān,noun,roadside,Travel and transport,他在路边买水。,Tā zài lùbiān mǎi shuǐ.,He is buying water by the side of the road.
+670,红绿灯,紅綠燈,hóng-lǜdēng,noun,traffic lights,Travel and transport,前面有红绿灯。,Qiánmiàn yǒu hóng-lǜdēng.,There are traffic lights ahead.
+562,出发,出發,chūfā,verb,to set out,Travel and transport,我们要出发去火车站了。,Wǒmen yào chūfā qù huǒchē zhàn le.,We are starting to head to the train station.
+747,离开,離開,líkāi,verb,to leave,Travel and transport,他明天要离开北京。,Tā míngtiān yào líkāi Běijīng.,He is going to leave Beijing tomorrow.
+717,经过,經過,jīngguò,verb/noun,to pass by; to go through,Travel and transport,我了解事情的经过。,Wǒ liǎojiě shìqing de jīngguò.,I understand the process of the event.
+706,接,接,jiē,verb,to pick up (a person); to answer (a call),Travel and transport,我去机场接你。,Wǒ qù jīchǎng jiē nǐ.,I'll pick you up at the airport.
+973,照相,照相,zhàoxiàng,verb,to take a photo,Travel and transport,他在公园里照相。,Tā zài gōngyuán lǐ zhàoxiàng.,He is taking photos in the park.
+791,拍照,拍照,pāizhào,verb,to take a photo,Travel and transport,公园里有很多拍照的人。,Gōngyuán lǐ yǒu hěn duō pāizhào de rén.,There are many people taking pictures in the park.
+895,相机,相機,xiàngjī,noun,camera,Travel and transport,我们要相机处理。,Wǒmen yào xiàngjī chǔlǐ.,We must handle it as the circumstances allow.
+972,照片,照片,zhàopiàn,noun,photo,Travel and transport,照片上的女孩是我妹妹。,Zhàopiàn shàng de nǚ hái shì wǒ mèimei.,The girl in the photograph is my younger sister.
+743,来自,來自,láizì,verb,to come from,Travel and transport,他来自中国。,Tā láizì Zhōngguó.,He comes from China.
+591,地方,地方,dìfang,noun,place,Places,这个地方很冷。,Zhège dìfang hěn lěng.,This region is very cold.
+590,地点,地點,dìdiǎn,noun,place; location,Places,在这个地点等我。,Zài zhège dìdiǎn děng wǒ.,Wait for me at this site.
+560,城市,城市,chéngshì,noun,city,Places,我想去别的城市看一看。,Wǒ xiǎng qù biéde chéngshì kàn yí kàn.,I want to go to another city to have a look.
+633,附近,附近,fùjìn,noun,nearby,Places,他在医院附近工作。,Tā zài yīyuàn fùjìn gōngzuò.,He works in the vicinity of the hospital.
+649,公园,公園,gōngyuán,noun,park,Places,周末我经常去公园跑步。,Zhōumò wǒ jīngcháng qù gōngyuán pǎobù.,I often go running in the park on weekends.
+604,动物园,動物園,dòngwùyuán,noun,zoo,Places,如果你有时间，我们可以一起去参观动物园。,"Rúguǒ nǐ yǒu shíjiān, wǒmen kěyǐ yìqǐ qù cānguān dòngwùyuán.","If you have time, we can visit the zoo together."
+955,园,園,yuán,noun,garden; park,Places,动物园里有大熊猫。,Dòngwùyuán lǐ yǒu dàxióngmāo.,There are giant pandas at the zoo.
+811,球场,球場,qiúchǎng,noun,ball court; pitch,Places,我们学校的球场坏了。,Wǒmen xuéxiào de qiúchǎng huài le.,The sports ground at our school is broken.
+854,体育馆,體育館,tǐyùguǎn,noun,gymnasium; sports hall,Places,学校体育馆在哪里？,Xuéxiào tǐyùguǎn zài nǎlǐ?,Where is the school gymnasium?
+548,草地,草地,cǎodì,noun,lawn; grass,Places,我在草地上玩。,Wǒ zài cǎodì shàng wán.,I am playing on the sod.
+668,河,河,hé,noun,river,Places,河里有很多鱼。,Hé lǐ yǒu hěn duō yú.,There are many fish in the river.
+661,海,海,hǎi,noun,sea,Places,我想去看海。,Wǒ xiǎng qù kàn hǎi.,I want to go and see the sea.
+823,山,山,shān,noun,mountain; hill,Places,山上有雪。,Shān shàng yǒu xuě.,There is snow on the mountain.
+865,外地,外地,wàidì,noun,other parts of the country,Places,为了孩子上学，他们决定搬到外地去。,"Wèile háizi shàngxué, tāmen juédìng bān dào wàidì qù.","For the sake of the child's schooling, they decided to move to another part of the country."
+835,室,室,shì,noun,room (in compounds),Places,请在休息室等我。,Qǐng zài xiūxishì děng wǒ.,Please wait for me in the lounge.
+597,东,東,dōng,noun,east,Places,太阳从东边出来。,Tàiyáng cóng dōngbian chūlái.,The sun rises in the east.
+880,西,西,xī,noun,west,Places,超市在学校西边。,Chāoshì zài xuéxiào xībian.,The supermarket is west of the school.
+776,南,南,nán,noun,south,Places,往南走五分钟就到了。,Wǎng nán zǒu wǔ fēnzhōng jiù dào le.,Walk south for five minutes and you're there.
+517,北,北,běi,noun,north,Places,火车站在城市北边。,Huǒchēzhàn zài chéngshì běibian.,The train station is in the north of the city.
+598,东北,東北,dōngběi,noun,northeast,Places,我明年打算去中国东北旅游。,Wǒ míngnián dǎsuàn qù Zhōngguó dōngběi lǚyóu.,I plan to travel to Northeast China next year.
+600,东南,東南,dōngnán,noun,southeast,Places,他从东南方向走过来了。,Tā cóng dōngnán fāngxiàng zǒu guòlái le.,He walked over from the southeast direction.
+881,西北,西北,xīběi,noun,northwest,Places,西北的冬天非常冷。,Xīběi de dōngtiān fēicháng lěng.,The winter in Northwest China is very cold.
+884,西南,西南,xīnán,noun,southwest,Places,请往西南走，你会看到一家超市。,"Qǐng wǎng xīnán zǒu, nǐ huì kàn dào yì jiā chāoshì.","Please walk towards the southwest, and you will see a supermarket."
+599,东方,東方,dōngfāng,noun,the east; the Orient,Places,我们要去东方旅行。,Wǒmen yào qù dōngfāng lǚxíng.,We are going to travel to the East.
+882,西方,西方,xīfāng,noun,the West; the west,Places,那是西方国家。,Nà shì xīfāng guójiā.,That is a Western country.
+777,南方,南方,nánfāng,noun,the south; southern China,Places,南方的人喜欢吃米饭。,Nánfāng de rén xǐhuan chī mǐfàn.,People in the southern regions like to eat rice.
+518,北方,北方,běifāng,noun,the north; northern China,Places,我住在中国北方。,Wǒ zhù zài Zhōngguó běifāng.,I live in China north of the Yellow River.
+622,方向,方向,fāngxiàng,noun,direction,Places,请问去车站是什么方向？,Qǐngwèn qù chēzhàn shì shénme fāngxiàng?,"Excuse me, which direction is it to the station?"
+982,中间,中間,zhōngjiān,noun,middle; between,Places,学习中间要多休息。,Xuéxí zhōngjiān yào duō xiūxi.,You should take more breaks during your study.
+981,中,中,zhōng,noun,in; middle,Places,他在五个人中最高。,Tā zài wǔ gè rén zhōng zuì gāo.,He is the tallest of the five.
+589,地,地,dì,noun,ground; land,Places,地上都是水。,Dìshang dōu shì shuǐ.,There is water all over the floor.
+568,春天,春天,chūntiān,noun,spring (season),"Nature, animals, seasons",春天天气很好，不冷也不热。,"Chūntiān tiānqì hěn hǎo, bù lěng yě bú rè.","The weather in spring is very good, neither cold nor hot."
+889,夏天,夏天,xiàtiān,noun,summer,"Nature, animals, seasons",夏天的天气很热。,Xiàtiān de tiānqì hěn rè.,The weather in summer is very hot.
+810,秋天,秋天,qiūtiān,noun,autumn,"Nature, animals, seasons",秋天的天气很凉快。,Qiūtiān de tiānqì hěn liángkuai.,The weather in autumn is very cool.
+601,冬天,冬天,dōngtiān,noun,winter,"Nature, animals, seasons",这个冬天的天气特别寒冷。,Zhège dōngtiān de tiānqì tèbié hánlěng.,The weather this winter is especially cold.
+693,季,季,jì,noun,season,"Nature, animals, seasons",西安的雨季在秋天。,Xī’ān de yǔjì zài qiūtiān.,Xi'an's rainy season is in autumn.
+694,季节,季節,jìjié,noun,season,"Nature, animals, seasons",你最喜欢哪个季节？,Nǐ zuì xǐhuan nǎge jìjié?,Which season do you like the most?
+848,四季,四季,sìjì,noun,the four seasons,"Nature, animals, seasons",这里四季都很美。,Zhèlǐ sìjì dōu hěn měi.,It is beautiful here in all four seasons.
+849,太阳,太陽,tàiyáng,noun,sun,"Nature, animals, seasons",太阳从海面上升起来了。,Tàiyáng cóng hǎimiàn shàngshēng qǐlái le.,The sun has risen from the surface of the sea.
+958,月亮,月亮,yuèliang,noun,moon,"Nature, animals, seasons",晚上我们一起看月亮。,Wǎnshang wǒmen yìqǐ kàn yuèliang.,"In the evening, we watch the moon together."
+629,风,風,fēng,noun,wind,"Nature, animals, seasons",今天的风很大。,Jīntiān de fēng hěn dà.,It's very windy today.
+651,刮,刮,guā,verb,to blow (wind),"Nature, animals, seasons",外面刮大风了。,Wàimiàn guā dà fēng le.,A strong wind is blowing outside.
+753,凉快,涼快,liángkuai,adjective,pleasantly cool,"Nature, animals, seasons",去树下凉快一下。,Qù shù xià liángkuai yíxià.,Go under the tree to cool off a bit.
+842,树,樹,shù,noun,tree,"Nature, animals, seasons",门前有一棵大树。,Mén qián yǒu yì kē dà shù.,There is a big tree in front of the door.
+547,草,草,cǎo,noun,grass,"Nature, animals, seasons",羊在吃草。,Yáng zài chī cǎo.,The sheep are eating grass.
+726,开花,開花,kāihuā,verb,to bloom,"Nature, animals, seasons",这些月季花在夏天开花。,Zhèxiē yuè jì huā zài xiàtiān kāihuā.,These Chinese roses bloom in summer.
+603,动物,動物,dòngwù,noun,animal,"Nature, animals, seasons",学校里有很多小动物。,Xuéxiào lǐ yǒu hěn duō xiǎo dòngwù.,There are many small animals in the school.
+576,大熊猫,大熊貓,dàxióngmāo,noun,giant panda,"Nature, animals, seasons",动物园里有两只大熊猫。,Dòngwùyuán lǐ yǒu liǎng zhī dàxióngmāo.,There are two giant pandas in the zoo.
+764,马,馬,mǎ,noun,horse,"Nature, animals, seasons",你会骑马吗？,Nǐ huì qí mǎ ma?,Can you ride a horse?
+919,养,養,yǎng,verb,to raise; to keep (a pet),"Nature, animals, seasons",我想养一只猫。,Wǒ xiǎng yǎng yì zhī māo.,I want to keep a cat.
+528,变化,變化,biànhuà,verb/noun,change; to change,"Nature, animals, seasons",你的汉语变化很大。,Nǐ de Hànyǔ biànhuà hěn dà.,Your Chinese has changed a lot.
+951,雨衣,雨衣,yǔyī,noun,raincoat,"Nature, animals, seasons",下雨了，快穿上雨衣吧。,"Xià yǔ le, kuài chuān shàng yǔyī ba.","It is raining, hurry up and put on your raincoat."
+935,音乐,音樂,yīnyuè,noun,music,Free time and festivals,音乐可以让人心情愉快。,Yīnyuè kěyǐ ràng rén xīnqíng yúkuài.,Music can make people feel happy.
+709,节目,節目,jiémù,noun,programme; show,Free time and festivals,请看下一个节目。,Qǐng kàn xià yí gè jiémù.,Please watch the next item.
+530,表演,表演,biǎoyǎn,verb,to perform; performance,Free time and festivals,她表演了一个节目。,Tā biǎoyǎn le yí gè jiémù.,She performed a program.
+522,比赛,比賽,bǐsài,verb/noun,match; competition,Free time and festivals,今天的比赛很有意思。,Jīntiān de bǐsài hěn yǒu yìsi.,Today's competition is very interesting.
+546,参加,參加,cānjiā,verb,to take part in,Free time and festivals,我要参加考试。,Wǒ yào cānjiā kǎoshì.,I want to participate in the exam.
+585,得分,得分,défēn,verb/noun,to score a point; score,Free time and festivals,这个考试的得分很重要。,Zhège kǎoshì de défēn hěn zhòngyào.,The score of this test is very important.
+872,网球,網球,wǎngqiú,noun,tennis,Free time and festivals,他在整理运动包时发现少了一个网球。,Tā zài zhěnglǐ yùndòng bāo shí fāxiàn shǎo le yí gè wǎngqiú.,He discovered a tennis ball was missing while organizing his sports bag.
+950,羽毛球,羽毛球,yǔmáoqiú,noun,badminton,Free time and festivals,下午我们去打羽毛球吧。,Xiàwǔ wǒmen qù dǎ yǔmáoqiú ba.,Let's go play badminton this afternoon.
+960,运动会,運動會,yùndònghuì,noun,sports meeting,Free time and festivals,明天学校有运动会。,Míngtiān xuéxiào yǒu yùndònghuì.,There is a sports meeting at school tomorrow.
+856,跳,跳,tiào,verb,to jump,Free time and festivals,他跳得很高。,Tā tiào de hěn gāo.,He jumps very high.
+789,爬,爬,pá,verb,to climb; to crawl,Free time and festivals,星期天我们去爬山。,Xīngqītiān wǒmen qù pá shān.,We are going hiking up a mountain on Sunday.
+945,游戏,遊戲,yóuxì,noun,game,Free time and festivals,这个游戏很好玩。,Zhège yóuxì hěn hǎo wán.,This game is very fun.
+870,晚会,晚會,wǎnhuì,noun,evening party,Free time and festivals,大家都很期待明天的晚会。,Dàjiā dōu hěn qīdài míngtiān de wǎnhuì.,Everyone is looking forward to tomorrow's evening party.
+748,礼物,禮物,lǐwù,noun,gift; present,Free time and festivals,她精心挑选了一份礼物给老师。,Tā jīngxīn tiāoxuǎn le yí fèn lǐwù gěi lǎoshī.,She carefully chose a gift for the teacher.
+677,欢迎,歡迎,huānyíng,verb,to welcome,Free time and festivals,老师欢迎学生去学校。,Lǎoshī huānyíng xuéshēng qù xuéxiào.,The teacher welcomes the students to go to school.
+701,见面,見面,jiànmiàn,verb,to meet up,Free time and festivals,我们什么时候见面？,Wǒmen shénme shíhou jiànmiàn?,When shall we meet?
+986,周末,週末,zhōumò,noun,weekend,Free time and festivals,虽然周末很忙，但我还是想去公园散步。,"Suīrán zhōumò hěn máng, dàn wǒ háishi xiǎng qù gōngyuán sànbù.","Although I am very busy on the weekend, I still want to go for a walk in the park."
+696,假期,假期,jiàqī,noun,holiday; vacation,Free time and festivals,假期里，他打算去国外旅游。,"Jiàqī lǐ, tā dǎsuàn qù guó wài lǚyóu.","During the vacation, he plans to travel abroad."
+625,放假,放假,fàngjià,verb,to have a holiday,Free time and festivals,星期六我们放假。,Xīngqī liù wǒmen fàngjià.,We have a holiday on Saturday.
+911,休假,休假,xiūjià,verb,to take leave; to be on holiday,Free time and festivals,爸爸已经休假回家了。,Bàba yǐjīng xiūjià huí jiā le.,Dad has already taken a vacation and returned home.
+808,请假,請假,qǐngjià,verb,to ask for leave,Free time and festivals,我明天想请假。,Wǒ míngtiān xiǎng qǐngjià.,I want to ask for leave tomorrow.
+710,节日,節日,jiérì,noun,holiday; festival,Free time and festivals,今天是一个节日。,Jīntiān shì yí gè jiérì.,Today is a holiday.
+659,过节,過節,guòjié,verb,to celebrate a festival,Free time and festivals,我们全家人在一起过节。,Wǒmen quán jiārén zài yìqǐ guòjié.,Our whole family celebrates the festival together.
+903,新年,新年,xīnnián,noun,New Year,Free time and festivals,我们全家人一起过新年。,Wǒmen quán jiārén yìqǐ guò xīnnián.,Our whole family spends the New Year together.
+728,开机,開機,kāijī,verb,to turn on (a device),Phones and the internet,医生开机工作。,Yīshēng kāijī gōngzuò.,The doctor turned on the machine to work.
+653,关机,關機,guānjī,verb,to turn off (a device),Phones and the internet,睡觉前记得关机。,Shuìjiào qián jìde guānjī.,Remember to turn off the device before sleeping.
+652,关,關,guān,verb/(noun),to close; to turn off,Phones and the internet,请把门关上。,Qǐng bǎ mén guān shàng.,Please close the door.
+613,耳机,耳機,ěrjī,noun,headphones; earphones; telephone receiver,Phones and the internet,我喜欢用耳机听歌。,Wǒ xǐhuan yòng ěrjī tīng gē.,I like using headphones to listen to music.
+873,网站,網站,wǎngzhàn,noun,website,Phones and the internet,他在这个网站上买东西。,Tā zài zhège wǎngzhàn shàng mǎi dōngxi.,He buys things on this website.
+942,邮件,郵件,yóujiàn,noun,email; mail,Phones and the internet,这封邮件是给你的。,Zhè fēng yóujiàn shì gěi nǐ de.,This piece of post is for you.
+943,邮箱,郵箱,yóuxiāng,noun,email inbox; mailbox,Phones and the internet,爸爸在邮箱旁边等我。,Bàba zài yóuxiāng pángbiān děng wǒ.,Dad is waiting for me next to the mailbox.
+666,号码,號碼,hàomǎ,noun,"number (phone, room)",Phones and the internet,我记不住他的房间号码。,Wǒ jì bú zhù tā de fángjiān hàomǎ.,I cannot remember his room number.
+595,电子书,電子書,diànzǐshū,noun,e-book,Phones and the internet,我用平板看电子书。,Wǒ yòng píng bǎn kàn diànzǐshū.,I read e-books on my tablet.
+593,电,電,diàn,noun/(verb),electricity,Phones and the internet,我的手机没电了。,Wǒ de shǒujī méi diàn le.,My phone is out of battery.
+657,关注,關注,guānzhù,verb,to follow; to pay attention to,Phones and the internet,请关注我们的网站。,Qǐng guānzhù wǒmen de wǎngzhàn.,Please pay attention to our website.
+836,收,收,shōu,verb,to receive; to put away,Phones and the internet,我收到你的邮件了。,Wǒ shōudào nǐ de yóujiàn le.,I have received your email.
+837,收到,收到,shōudào,verb,to receive,Phones and the internet,我刚才收到了一份重要的礼物。,Wǒ gāngcái shōudào le yí fèn zhòngyào de lǐwù.,I just received an important gift.
+614,发,發,fā,verb,to send,Phones and the internet,我给你发邮件。,Wǒ gěi nǐ fā yóujiàn.,I'll send you an email.
+578,带,帶,dài,verb/(noun),to bring; to take along,Everyday actions,别忘了带护照。,Bié wàng le dài hùzhào.,Don't forget to bring your passport.
+624,放,放,fàng,verb,to put,Everyday actions,把书放在桌子上。,Bǎ shū fàng zài zhuōzi shàng.,Put the book on the table.
+941,用,用,yòng,verb,to use,Everyday actions,我会用筷子。,Wǒ huì yòng kuàizi.,I can use chopsticks.
+715,借,借,jiè,verb,to borrow; to lend,Everyday actions,我能借一下你的笔吗？,Wǒ néng jiè yíxià nǐ de bǐ ma?,Can I borrow your pen?
+678,还,還,huán,verb,to give back; to return,Everyday actions,我去图书馆还书。,Wǒ qù túshūguǎn huán shū.,I'm going to the library to return a book.
+596,丢,丟,diū,verb,to lose; to throw,Everyday actions,我的手机丢了。,Wǒ de shǒujī diū le.,I've lost my phone.
+695,加,加,jiā,verb,to add,Everyday actions,咖啡里要加牛奶吗？,Kāfēi lǐ yào jiā niúnǎi ma?,Shall I add milk to the coffee?
+550,查,查,chá,verb,to look up; to check,Everyday actions,我查一下词典。,Wǒ chá yíxià cídiǎn.,Let me check the dictionary.
+628,分开,分開,fēnkāi,verb,to separate,Everyday actions,把这些衣服分开洗。,Bǎ zhèxiē yīfu fēnkāi xǐ.,Wash these clothes separately.
+966,站,站,zhàn,verb,to stand,Everyday actions,他站在门口。,Tā zhàn zài ménkǒu.,He is standing at the door.
+967,张,張,zhāng,verb/measure word,measure word for flat things; to open,Everyday actions,请给我一张纸。,Qǐng gěi wǒ yì zhāng zhǐ.,Please give me a sheet of paper.
+801,起,起,qǐ,verb/(measure word),to rise; to get up,Everyday actions,他每天起得很早。,Tā měi tiān qǐ de hěn zǎo.,He gets up early every day.
+908,行,行,xíng,verb/adjective,OK; to go; will do,Everyday actions,行，没问题！,"Xíng, méi wèntí!","OK, no problem!"
+898,小心,小心,xiǎoxīn,verb/adjective,careful; to be careful,Everyday actions,天冷了，多小心身体。,"Tiān lěng le, duō xiǎoxīn shēntǐ.","It's cold, take care of yourself."
+989,注意,注意,zhùyì,verb,to pay attention to,Everyday actions,过马路时，要注意车。,"Guò mǎlù shí, yào zhùyì chē.","When crossing the street, you need to pay attention to the cars."
+971,照顾,照顧,zhàogù,verb,to look after,Everyday actions,她终生照顾生病的家人。,Tā zhōngshēng zhàogù shēngbìng de jiārén.,She took care of her sick family members throughout her life.
+970,照,照,zhào,verb,to shine on; to take (a photo),Everyday actions,我想给你照一张相。,Wǒ xiǎng gěi nǐ zhào yì zhāng xiàng.,I want to take a photo of you.
+514,帮助,幫助,bāngzhù,verb,to help; help,Everyday actions,我需要你的帮助。,Wǒ xūyào nǐ de bāngzhù.,I need your assistance.
+868,完成,完成,wánchéng,verb,to complete,Everyday actions,老师叫我们完成这个练习。,Lǎoshī jiào wǒmen wánchéng zhège liànxí.,The teacher told us to complete this exercise.
+712,结束,結束,jiéshù,verb,to end; to finish,Everyday actions,考试在三点结束。,Kǎoshì zài sān diǎn jiéshù.,The exam ends at three o'clock.
+828,生活,生活,shēnghuó,noun/verb,life; to live,Everyday actions,你的生活习惯是什么？,Nǐ de shēnghuó xíguàn shì shénme?,What are your living habits?
+885,习惯,習慣,xíguàn,verb/noun,habit; to be used to,Everyday actions,他习惯在图书馆工作。,Tā xíguàn zài túshūguǎn gōngzuò.,It is his usual practice to work in the library.
+912,需要,需要,xūyào,verb/noun,to need,Everyday actions,学习汉语需要时间。,Xuéxí Hànyǔ xūyào shíjiān.,Learning Chinese needs time.
+920,要求,要求,yāoqiú,verb/noun,to require; requirement,Everyday actions,医生要求他多吃水果。,Yīshēng yāoqiú tā duō chī shuǐguǒ.,The doctor requires him to eat more fruit.
+957,愿意,願意,yuànyì,verb,to be willing to,Everyday actions,我愿意买这本书。,Wǒ yuànyì mǎi zhè běn shū.,I am ready to buy this book.
+697,坚持,堅持,jiānchí,verb,to keep at it; to insist,Everyday actions,他坚持要请我们吃饭。,Tā jiānchí yào qǐng wǒmen chī fàn.,He insists on treating us to a meal.
+852,提高,提高,tígāo,verb,to improve; to raise,Everyday actions,他想提高学习成绩。,Tā xiǎng tígāo xuéxí chéngjì.,He wants to improve his academic performance.
+617,发现,發現,fāxiàn,verb,to discover; to find,Everyday actions,这次发现对我们帮助很大。,Zhè cì fāxiàn duì wǒmen bāngzhù hěn dà.,This discovery is very helpful to us.
+616,发生,發生,fāshēng,verb,to happen,Everyday actions,发生了什么事？,Fāshēng le shénme shì?,What happened?
+618,发展,發展,fāzhǎn,verb,to develop,Everyday actions,中国的发展很快。,Zhōngguó de fāzhǎn hěn kuài.,China's development is very fast.
+940,影响,影響,yǐngxiǎng,verb/noun,to affect; influence,Everyday actions,天气有很大的影响。,Tiānqì yǒu hěn dà de yǐngxiǎng.,The weather has a big effect.
+526,变,變,biàn,verb,to change; to become,Everyday actions,天气变冷了。,Tiānqì biàn lěng le.,The weather has turned cold.
+527,变成,變成,biànchéng,verb,to turn into,Everyday actions,我不想变成坏人。,Wǒ bù xiǎng biànchéng huài rén.,I don't want to become a bad person.
+953,遇到,遇到,yùdào,verb,to run into; to come across,Everyday actions,我在学校门口遇到我的老师了。,Wǒ zài xuéxiào ménkǒu yùdào wǒ de lǎoshī le.,I met my teacher at the school gate.
+954,遇见,遇見,yùjiàn,verb,to meet (by chance),Everyday actions,昨天我在超市遇见了一位老朋友。,Zuótiān wǒ zài chāoshì yùjiàn le yí wèi lǎo péngyou.,I met an old friend at the supermarket yesterday.
+584,得到,得到,dédào,verb,to get; to obtain,Everyday actions,他得到了一份工作。,Tā dédào le yí fèn gōngzuò.,He got a job.
+583,得,得,dé,verb,to get; to receive,Everyday actions,他得了第一名。,Tā dé le dì yī míng.,He came first.
+838,受,受,shòu,verb,to receive; to suffer,Everyday actions,他受了很大的影响。,Tā shòu le hěn dà de yǐngxiǎng.,He was greatly affected.
+839,受到,受到,shòudào,verb,to be given; to be affected by,Everyday actions,我受到了一个礼物。,Wǒ shòudào le yí gè lǐwù.,I received a gift.
+637,感到,感到,gǎndào,verb,to feel,Everyday actions,他感到有些累。,Tā gǎndào yǒuxiē lèi.,He feels a bit tired.
+968,长,長,zhǎng,verb/suffix,to grow; to look (in appearance),Everyday actions,孩子长高了。,Háizi zhǎnggāo le.,The child has grown taller.
+539,不见,不見,bújiàn,verb,to have disappeared,Everyday actions,她很痛，因为猫不见了。,"Tā hěn tòng, yīnwèi māo bújiàn le.",She is in sorrow because her cat is missing.
+630,封,封,fēng,measure word/(verb),measure word for letters; to seal,Everyday actions,我收到一封信。,Wǒ shōudào yì fēng xìn.,I received a letter.
+806,前天,前天,qiántiān,noun,the day before yesterday,Time words,我前天晚上在饭店吃过晚饭。,Wǒ qiántiān wǎnshang zài fàndiàn chī guò wǎnfàn.,I had dinner at a restaurant the day before yesterday evening.
+673,后天,後天,hòutiān,noun,the day after tomorrow,Time words,后天是星期三。,Hòutiān shì xīngqī sān.,The day after tomorrow is Wednesday.
+805,前年,前年,qiánnián,noun,the year before last,Time words,我前年来中国。,Wǒ qiánnián lái Zhōngguó.,I came to China the year before last.
+672,后年,後年,hòunián,noun,the year after next,Time words,听说他后年要结婚了。,Tīngshuō tā hòunián yào jiéhūn le.,I heard he is going to get married the year after next.
+660,过去,過去,guòqù,noun,the past,Time words,请你帮我把书拿过去。,Qǐng nǐ bāng wǒ bǎ shū ná guòqù.,Please help me take the book over there.
+930,以前,以前,yǐqián,noun,before; previously,Time words,以前的书很好看。,Yǐqián de shū hěn hǎokàn.,The previous books were very good.
+929,以后,以後,yǐhòu,noun,after; later; in future,Time words,以后我有时间再去。,Yǐhòu wǒ yǒu shíjiān zài qù.,I will go later when I have time.
+641,刚,剛,gāng,adverb,just; only just,Time words,我刚到家。,Wǒ gāng dào jiā.,I have just got home.
+642,刚才,剛才,gāngcái,noun,just now; a moment ago,Time words,我刚才看见了老师。,Wǒ gāngcái kànjiàn le lǎoshī.,I saw the teacher a moment ago.
+643,刚刚,剛剛,gānggāng,adverb,just now,Time words,我刚刚开通了网上银行。,Wǒ gānggāng kāitōng le wǎngshang yínháng.,I just activated my online banking.
+671,后来,後來,hòulái,noun,afterwards; later on,Time words,他是后来到学校的学生。,Tā shì hòulái dào xuéxiào de xuéshēng.,He is a newly arrived student at the school.
+998,最近,最近,zuìjìn,noun,recently,Time words,你最近在忙什么？,Nǐ zuìjìn zài máng shénme?,What have you been busy with recently?
+997,最后,最後,zuìhòu,noun,finally; last,Time words,我们最后回家了。,Wǒmen zuìhòu huí jiā le.,We finally went home.
+983,终于,終於,zhōngyú,adverb,finally; at last,Time words,他终于坐下休息了。,Tā zhōngyú zuò xià xiūxi le.,He sat down to rest in the end.
+795,平时,平時,píngshí,noun,usually; in normal times,Time words,你平时怎么去学校？,Nǐ píngshí zěnme qù xuéxiào?,How do you ordinarily go to school?
+766,马上,馬上,mǎshàng,adverb,right away,Time words,现在马上走。,Xiànzài mǎshàng zǒu.,Leave immediately now.
+862,突然,突然,tūrán,adjective,suddenly; sudden,Time words,外面突然下起了大雨。,Wàimiàn tūrán xià qǐ le dà yǔ.,It suddenly started to rain heavily outside.
+513,半天,半天,bàntiān,numeral-measure word,half a day; a long time,Time words,我看了半天书。,Wǒ kàn le bàntiān shū.,I read books for half of the day.
+540,不久,不久,bùjiǔ,adjective,soon; before long,Time words,他不久就会回来的。,Tā bùjiǔ jiù huì huílái de.,He will come back before too long.
+664,好久,好久,hǎojiǔ,adjective,a long time,Time words,我们已经好久没有一起看电影了。,Wǒmen yǐjīng hǎojiǔ méiyǒu yìqǐ kàn diànyǐng le.,We haven't watched a movie together for a long time.
+719,久,久,jiǔ,adjective,long (time),Time words,好久不见！,Hǎojiǔ bújiàn!,Long time no see!
+735,刻,刻,kè,measure word/(verb),quarter of an hour,Time words,现在是三点一刻。,Xiànzài shì sān diǎn yí kè.,It is a quarter past three.
+974,直到,直到,zhídào,verb,until,Time words,直到明天，我也要学习。,"Zhídào míngtiān, wǒ yě yào xuéxí.",I will study until tomorrow.
+890,先,先,xiān,adverb,first,Time words,你先走吧。,Nǐ xiān zǒu ba.,You go first.
+813,然后,然後,ránhòu,conjunction,then; after that,Time words,我先吃饭，然后去学校。,"Wǒ xiān chī fàn, ránhòu qù xuéxiào.","I eat first, then go to school."
+554,常,常,cháng,adverb,often,"How, how much, how often",我常来这里吃饭。,Wǒ cháng lái zhèlǐ chī fàn.,I often come here to eat.
+555,常常,常常,chángcháng,adverb,often,"How, how much, how often",周末我们常常一起看电影。,Zhōumò wǒmen chángcháng yìqǐ kàn diànyǐng.,We frequently watch movies together on weekends.
+993,总,總,zǒng,adverb/(verb/adjective),always,"How, how much, how often",他总迟到。,Tā zǒng chídào.,He is always late.
+994,总是,總是,zǒngshì,adverb,always,"How, how much, how often",妹妹总是喜欢喝牛奶。,Mèimei zǒngshì xǐhuan hē niúnǎi.,My younger sister always likes drinking milk.
+928,一直,一直,yìzhí,adverb,always; straight ahead,"How, how much, how often",他一直宝贵着这份礼物。,Tā yìzhí bǎoguì zhe zhè fèn lǐwù.,He has always treasured this gift.
+924,一定,一定,yídìng,adjective/adverb,definitely; must,"How, how much, how often",遇到困难不一定是坏事。,Yùdào kùnnan bù yídìng shì huài shì.,Encountering difficulties is not necessarily a bad thing.
+581,当然,當然,dāngrán,adverb,of course,"How, how much, how often",学习汉语当然很重要。,Xuéxí Hànyǔ dāngrán hěn zhòngyào.,It is only natural that learning Chinese is important.
+525,必须,必須,bìxū,adverb,must; to have to,"How, how much, how often",买票是必须的。,Mǎi piào shì bìxū de.,Buying a ticket is compulsory.
+939,应该,應該,yīnggāi,verb,should; ought to,"How, how much, how often",你现在应该去学校。,Nǐ xiànzài yīnggāi qù xuéxiào.,You should go to school now.
+635,该,該,gāi,verb,should; to be someone's turn,"How, how much, how often",该你了。,Gāi nǐ le.,It's your turn.
+587,得,得,děi,verb,must; to have to,"How, how much, how often",我得走了。,Wǒ děi zǒu le.,I have to go.
+543,不用,不用,búyòng,adverb,no need to,"How, how much, how often",老师不用担忧他的学习。,Lǎoshī búyòng dānyōu tā de xuéxí.,The teacher doesn't need to worry about his studies.
+976,只能,只能,zhǐ néng,,can only; to have no choice but,"How, how much, how often",医生不在，我只能明天来。,"Yīshēng bú zài, wǒ zhǐ néng míngtiān lái.","The doctor is not here, I have no other choice but to come tomorrow."
+996,最好,最好,zuìhǎo,adverb,had better; best,"How, how much, how often",你最好现在去学校。,Nǐ zuìhǎo xiànzài qù xuéxiào.,You had better go to school now.
+646,更,更,gèng,adverb,even more,"How, how much, how often",今天比昨天更冷。,Jīntiān bǐ zuótiān gèng lěng.,Today is even colder than yesterday.
+851,特别,特別,tèbié,adjective/adverb,especially; special,"How, how much, how often",他是特别来找你的。,Tā shì tèbié lái zhǎo nǐ de.,He came here especially to look for you.
+858,挺,挺,tǐng,adverb/(verb),quite; rather,"How, how much, how often",这家饭馆挺不错。,Zhè jiā fànguǎn tǐng búcuò.,This restaurant is quite good.
+690,极,極,jí,adverb,extremely,"How, how much, how often",这个菜好吃极了！,Zhège cài hǎochī jí le!,This dish is extremely tasty!
+520,比较,比較,bǐjiào,verb/preposition/adverb,quite; to compare,"How, how much, how often",请你比较这两本书。,Qǐng nǐ bǐjiào zhè liǎng běn shū.,Please compare these two books.
+552,差不多,差不多,chàbuduō,adjective/adverb,almost; about the same,"How, how much, how often",他差不多五岁了。,Tā chàbuduō wǔ suì le.,He is nearly five years old.
+687,几乎,幾乎,jīhū,adverb,almost; nearly,"How, how much, how often",这件衣服几乎是新的。,Zhè jiàn yīfu jīhū shì xīn de.,This piece of clothing is almost new.
+573,大概,大概,dàgài,adjective/adverb/(noun),probably; roughly,"How, how much, how often",我大概要去学校。,Wǒ dàgài yào qù xuéxiào.,I will probably go to school.
+544,才,才,cái,adverb,only then; not until; only,"How, how much, how often",他十点才起床。,Tā shí diǎn cái qǐchuáng.,He didn't get up until ten.
+975,只,只,zhǐ,adverb,only,"How, how much, how often",我只有十块钱。,Wǒ zhǐyǒu shí kuài qián.,I only have ten yuan.
+977,只是,只是,zhǐshì,adverb/conjunction,only; just,"How, how much, how often",我只是一个学生。,Wǒ zhǐshì yí gè xuéshēng.,I am merely a student.
+949,又,又,yòu,adverb,again (it happened); and also,"How, how much, how often",他又迟到了。,Tā yòu chídào le.,He was late again.
+797,其实,其實,qíshí,adverb,actually; in fact,"How, how much, how often",其实，我不爱喝茶。,"Qíshí, wǒ bú ài hē chá.","Actually, I do not like drinking tea."
+925,一共,一共,yígòng,adverb,altogether; in total,"How, how much, how often",这个院子一共一百平方。,Zhège yuànzi yígòng yì bǎi píngfāng.,This courtyard is one hundred square meters in total.
+663,好多,好多,hǎoduō,numeral,a lot of,"How, how much, how often",他认识好多汉字。,Tā rènshi hǎoduō Hànzì.,He knows quite a lot of Chinese characters.
+582,到处,到處,dàochù,adverb,everywhere,"How, how much, how often",公园里到处是人。,Gōngyuán lǐ dàochù shì rén.,There are people everywhere in the park.
+926,一块儿,一塊兒,yíkuàir,noun/adverb,together,"How, how much, how often",我和我的朋友一块儿看电影。,Wǒ hé wǒ de péngyou yíkuàir kàn diànyǐng.,My friend and I are watching a movie together.
+923,一边,一邊,yìbiān,adverb,at the same time as; one side,"How, how much, how often",我一边喝茶，一边等你。,"Wǒ yìbiān hē chá, yìbiān děng nǐ.",I am drinking tea while waiting for you.
+959,越,越,yuè,adverb,the more… (越…越…),"How, how much, how often",雪越下越大。,Xuě yuè xià yuè dà.,The snow is getting heavier and heavier.
+504,安静,安靜,ānjìng,adjective,quiet,Describing things,他安静地看着书。,Tā ānjìng de kàn zhe shū.,He is reading a book calmly.
+505,安全,安全,ānquán,adjective,safe; safety,Describing things,这个系统非常安全。,Zhège xìtǒng fēicháng ānquán.,This system is very secure.
+619,方便,方便,fāngbiàn,adjective,convenient,Describing things,我坐地铁很方便。,Wǒ zuò dìtiě hěn fāngbiàn.,Taking the subway is very convenient for me.
+700,简单,簡單,jiǎndān,adjective,simple; easy,Describing things,我们需要用最简单的方法来解决这个问题。,Wǒmen xūyào yòng zuì jiǎndān de fāngfǎ lái jiějué zhège wèntí.,We need to use the simplest method to solve this problem.
+818,容易,容易,róngyì,adjective,easy,Describing things,生病了容易累。,Shēngbìng le róngyì lèi.,"If you are sick, you are likely to get tired."
+778,难,難,nán,adjective/(verb),difficult; hard,Describing things,汉语难不难？,Hànyǔ nán bù nán?,Is Chinese difficult?
+780,难看,難看,nánkàn,adjective,ugly; unpleasant to look at,Describing things,这种颜色真的很难看。,Zhè zhǒng yánsè zhēn de hěn nánkàn.,This color is really ugly.
+782,难听,難聽,nántīng,adjective,unpleasant to hear,Describing things,这里的音乐很难听。,Zhèlǐ de yīnyuè hěn nántīng.,The music here is unpleasant to hear.
+985,重要,重要,zhòngyào,adjective,important,Describing things,今天有个重要的会议。,Jīntiān yǒu gè zhòngyào de huìyì.,There is an important meeting today.
+987,主要,主要,zhǔyào,adjective,main,Describing things,我们主要的颜色是红色和蓝色。,Wǒmen zhǔyào de yánsè shì hóngsè hé lán sè.,Our main colors are red and blue.
+947,有名,有名,yǒumíng,adjective,famous,Describing things,他是很有名的老师。,Tā shì hěn yǒumíng de lǎoshī.,He is a famous teacher.
+948,有用,有用,yǒuyòng,adjective,useful,Describing things,我觉得这个方法很有用。,Wǒ juéde zhège fāngfǎ hěn yǒuyòng.,I think this method is very useful.
+807,清楚,清楚,qīngchu,adjective/verb,clear,Describing things,请说清楚你的名字。,Qǐng shuō qīngchu nǐ de míngzi.,Please say your name distinctly.
+605,短,短,duǎn,adjective,short (length),Describing things,这条裙子太短了。,Zhè tiáo qúnzi tài duǎn le.,This skirt is too short.
+745,老,老,lǎo,adjective/prefix/(adverb),old,Describing things,这座城市很老。,Zhè zuò chéngshì hěn lǎo.,This city is very old.
+551,差,差,chà,adjective/verb,poor; bad; to be short of,Describing things,他的成绩很差。,Tā de chéngjì hěn chà.,His grades are poor.
+541,不同,不同,bù tóng,,different,Describing things,这是两个不同的书。,Zhè shì liǎng gè bù tóng de shū.,These are two distinct books.
+927,一样,一樣,yíyàng,adjective,the same,Describing things,这儿的饭同那儿的一样。,Zhèr de fàn tóng nàr de yíyàng.,The food here is similar to that over there.
+922,一般,一般,yìbān,adjective,ordinary; so-so,Describing things,最近生意不好，行情一般。,"Zuìjìn shēngyi bù hǎo, hángqíng yìbān.",Business is not good recently; the market situation is average.
+556,常见,常見,cháng jiàn,,common; often seen,Describing things,我常见他去图书馆。,Wǒ cháng jiàn tā qù túshūguǎn.,I frequently see him go to the library.
+557,常用,常用,cháng yòng,,commonly used,Describing things,你要学习一些常用的汉字。,Nǐ yào xuéxí yìxiē cháng yòng de Hànzì.,You need to learn some commonly used Chinese characters.
+542,不行,不行,bùxíng,verb/adjective,not OK; won't do,Describing things,在这里唱歌不行。,Zài zhèlǐ chàng gē bùxíng.,Singing here is out of the question.
+896,像,像,xiàng,verb/(adverb)/(noun),to be like; to look like,Describing things,他长得像爸爸。,Tā zhǎng de xiàng bàba.,He looks like his dad.
+665,好像,好像,hǎoxiàng,verb/adverb,to seem; as if,Describing things,这好像是我家。,Zhè hǎoxiàng shì wǒ jiā.,This looks like my home.
+730,看来,看來,kànlái,verb,it seems that,Describing things,看来他已经准备好出发了。,Kànlái tā yǐjīng zhǔnbèi hǎo chūfā le.,"Apparently, he is ready to set off."
+575,大小,大小,dàxiǎo,noun,size,Describing things,大小都很喜欢喝茶。,Dàxiǎo dōu hěn xǐhuan hē chá.,Both adults and children like to drink tea.
+506,把,把,bǎ,measure word/preposition,marks the object that is moved or changed,Linking words,我把作业写完了。,Wǒ bǎ zuòyè xiěwán le.,I have finished my homework.
+519,被,被,bèi,preposition,by (marks the passive),Linking words,我的自行车被借走了。,Wǒ de zìxíngchē bèi jièzǒu le.,My bike has been borrowed.
+894,向,向,xiàng,verb/preposition,towards,Linking words,请向右看。,Qǐng xiàng yòu kàn.,Please look to the right.
+876,为,為,wèi,preposition,for,Linking words,我为你高兴。,Wǒ wèi nǐ gāoxìng.,I'm happy for you.
+877,为了,為了,wèile,preposition,in order to; for,Linking words,我为了你学习汉语。,Wǒ wèile nǐ xuéxí Hànyǔ.,I study Chinese for you.
+656,关于,關於,guānyú,preposition,about; concerning,Linking words,关于他，你想知道什么？,"Guānyú tā, nǐ xiǎng zhīdào shénme?","Concerning him, what do you want to know?"
+946,有关,有關,yǒuguān,verb/preposition,related to; about,Linking words,我想了解有关中国的历史。,Wǒ xiǎng liǎojiě yǒuguān Zhōngguó de lìshǐ.,I want to understand history relating to China.
+645,根据,根據,gēnjù,verb/preposition/(noun),according to; based on,Linking words,根据这个，这是我的。,"Gēnjù zhège, zhè shì wǒ de.","Based on this, this is mine."
+566,除了,除了,chúle,preposition,except; besides,Linking words,除了他，大家都来了。,"Chúle tā, dàjiā dōu lái le.","Apart from him, everyone has arrived."
+521,比如,比如,bǐrú,verb,for example,Linking words,他有很多爱好，比如看电影和听音乐。,"Tā yǒu hěn duō àihào, bǐrú kàn diànyǐng hé tīng yīnyuè.","He has many hobbies, for example, watching movies and listening to music."
+538,不但,不但,búdàn,conjunction,not only,Linking words,我不但喜欢他，还喜欢你。,"Wǒ búdàn xǐhuan tā, hái xǐhuan nǐ.","I not only like him, but also like you."
+611,而且,而且,érqiě,conjunction,and also; moreover,Linking words,他会说汉语，而且会写汉字。,"Tā huì shuō Hànyǔ, érqiě huì xiě Hànzì.","He can speak Chinese, and in addition he can write Chinese characters."
+733,可是,可是,kěshì,conjunction,but; however,Linking words,他可是我的好朋友。,Tā kěshì wǒ de hǎo péngyou.,He is indeed my good friend.
+731,可,可,kě,conjunction/(adverb),but; however,Linking words,我想去，可没有时间。,"Wǒ xiǎng qù, kě méiyǒu shíjiān.","I want to go, but I have no time."
+685,或,或,huò,conjunction/(adverb),or,Linking words,今天或明天都可以。,Jīntiān huò míngtiān dōu kěyǐ.,Today or tomorrow are both fine.
+686,或者,或者,huòzhě,conjunction,or (in statements),Linking words,喝茶或者喝水？,Hē chá huòzhě hē shuǐ?,Drink tea or drink water?
+819,如果,如果,rúguǒ,conjunction,if,Linking words,如果下雨，我就不去。,"Rúguǒ xià yǔ, wǒ jiù bú qù.","If it rains, I will not go."
+586,的话,的話,dehuà,particle,if (at the end of a clause),Linking words,你高兴的话，我就高兴。,"Nǐ gāoxìng dehuà, wǒ jiù gāoxìng.","If you are happy, then I am happy."
+978,只要,只要,zhǐyào,conjunction,as long as,Linking words,只要你喜欢，我就买。,"Zhǐyào nǐ xǐhuan, wǒ jiù mǎi.","So long as you like it, I will buy it."
+979,只有,只有,zhǐyǒu,conjunction,only if; only,Linking words,这里只有你会开车。,Zhèlǐ zhǐyǒu nǐ huì kāichē.,Only you can drive here.
+965,怎样,怎樣,zěnyàng,pronoun,how,Linking words,你喜欢怎样的衣服？,Nǐ xǐhuan zěnyàng de yīfu?,What kind of clothes do you like?
+964,怎么办,怎麼辦,zěnme bàn,,what to do,Linking words,我没有钱，怎么办？,"Wǒ méiyǒu qián, zěnme bàn?","I don't have money, what should I do?"
+640,干,幹,gàn,verb,to do,Linking words,你在干什么？,Nǐ zài gàn shénme?,What are you doing?
+902,心里,心裡,xīnlǐ,noun,in one's heart; in mind,Linking words,我心里不高兴，想发泄。,"Wǒ xīnlǐ bù gāoxìng, xiǎng fāxiè.",I am unhappy and want to vent.
+931,以上,以上,yǐshàng,noun,above; more than,Linking words,十岁以上的孩子可以看这个。,Shí suì yǐshàng de háizi kěyǐ kàn zhège.,Children aged ten and up can watch this.
+934,以下,以下,yǐxià,noun,below; less than,Linking words,这里十元以下的东西很多。,Zhèlǐ shí yuán yǐxià de dōngxi hěn duō.,There are many things here that cost ten yuan or less.
+932,以外,以外,yǐwài,noun,outside of; apart from,Linking words,他以外都没有去。,Tā yǐwài dōu méiyǒu qù.,"Other than him, no one went."
+770,面前,面前,miànqián,noun,in front of (someone),Linking words,我不喜欢在别人面前说话。,Wǒ bù xǐhuan zài biérén miànqián shuōhuà.,I don't like to speak in front of others.
+549,层,層,céng,measure word,floor; layer (measure word),Linking words,我家在第六层。,Wǒ jiā zài dì liù céng.,My home is on the sixth floor.
+769,米,米,mǐ,measure word,metre; rice,Linking words,他身高一米八。,Tā shēngāo yì mǐ bā.,He is 1.8 metres tall.
+768,毛,毛,máo,measure word/(noun),0.1 yuan (spoken); hair; feather,Linking words,这个本子三块五毛钱。,Zhège běnzi sān kuài wǔ máo qián.,This notebook is 3.5 yuan.
+984,种,種,zhǒng,measure word,kind; type (measure word),Linking words,你喜欢哪种茶？,Nǐ xǐhuan nǎ zhǒng chá?,Which kind of tea do you like?
+990,子,子,zi,suffix,noun ending (suffix),Linking words,桌子、椅子、杯子。,"Zhuōzi, yǐzi, bēizi.","Table, chair, cup: all three words end in 子."
+980,纸,紙,zhǐ,noun,paper,Linking words,我需要一张纸。,Wǒ xūyào yì zhāng zhǐ.,I need a sheet of paper.
