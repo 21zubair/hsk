@@ -1,6 +1,6 @@
 /* Offline support. The site itself and all word data are saved on the first visit; sound is saved as you play it,
    or a whole level at a time from "Snow and sound". Raise VERSION when you publish changes. */
-const VERSION = 'v4', SHELL = 'hsk-shell-' + VERSION, SOUND = 'hsk-audio';
+const VERSION = 'v5', SHELL = 'hsk-shell-' + VERSION, SOUND = 'hsk-audio';
 const LV = ['1', '2', '3', '4', '5', '6', '7-9'];
 const FILES = ['./', 'index.html', 'resources.html', ...LV.map(n => `hsk${n}.html`), 'manifest.webmanifest', 'assets/style.css', 'assets/app.js', 'assets/snow.js', 'assets/sound.js', 'assets/resources.js',
   'icons/icon-192.png', 'icons/icon-512.png', ...LV.map(n => `data/hsk${n}.js`), ...LV.map(n => `audio/hsk${n}.js`), 'audio/tones.mp3', 'data/course1.js', 'audio/course1.mp3'];
@@ -14,6 +14,7 @@ self.addEventListener('fetch', e => {
     return;
   }
   // Site files: newest from the network when online, the saved copy when not.
-  e.respondWith(fetch(e.request).then(r => { if (r.ok && r.status === 200) { const k = r.clone(); caches.open(SHELL).then(c => c.put(e.request, k)).catch(() => {}); } return r; })
+  // 'no-cache' asks GitHub whether a file changed instead of trusting the browser's 10-minute copy.
+  e.respondWith(fetch(e.request.url, { cache: 'no-cache' }).then(r => { if (r.ok && r.status === 200) { const k = r.clone(); caches.open(SHELL).then(c => c.put(e.request, k)).catch(() => {}); } return r; })
     .catch(async () => await caches.match(e.request, { ignoreSearch: true }) || (e.request.mode === 'navigate' ? caches.match('index.html') : Response.error())));
 });
